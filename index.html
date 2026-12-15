@@ -619,7 +619,7 @@ function rota(){const volta=!CL;CL=false;let h=decodeURI(location.hash.slice(1))
  document.body.dataset.p=a;$$('.pg').forEach(p=>p.classList.toggle('on',p.id===a));const nv='#'+a+(a==='divergencias'&&EX?'/'+b:'');$$('.nav a').forEach(x=>x.getAttribute('href')===(a==='tema'?'#divergencias':nv)?x.setAttribute('aria-current','page'):x.removeAttribute('aria-current'));
  $('#lado').classList.remove('on');$('#menu').textContent='Menu';$('#menu').setAttribute('aria-expanded','false');
  document.title=(a==='inicio'?'':($('#'+a+' h1').textContent+' · '))+'Observatório Previdenciário';
- const ch=location.hash||'#inicio';scrollTo({top:volta&&POSY[ch]||0,behavior:'instant'});ATUAL=ch;if(a==='prioridade'&&b&&!volta)$('#pr-plano').scrollIntoView({behavior:'instant'})}
+ const ch=location.hash||'#inicio';scrollTo({top:volta&&POSY[ch]||0,behavior:'instant'});ATUAL=ch;if(a==='prioridade'&&b&&!(volta&&POSY[ch]))$('#pr-plano').scrollIntoView({behavior:'instant'})}
 let ATUAL='',POSY={},CL=false;addEventListener('scroll',()=>{if(ATUAL===(location.hash||'#inicio'))POSY[ATUAL]=scrollY},{passive:true});document.addEventListener('click',()=>{CL=true;setTimeout(()=>CL=false,400)},true);
 addEventListener('hashchange',rota);
 funil();quiz();regiao();pintaPauta();rota();addEventListener('load',()=>setTimeout(()=>scrollTo({top:0,behavior:'instant'}),0));if('scrollRestoration'in history)history.scrollRestoration='manual';
