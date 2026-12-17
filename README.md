@@ -1,4 +1,4 @@
-# Uniformização previdenciária
+# Eixo 3 · Uniformização de entendimentos e dupla competência previdenciária
 
 Rol de divergências de entendimento em matéria previdenciária, processuais e de mérito, entre os juizados e os tribunais das seis regiões, com a indicação do caminho possível para cada uma.
 
