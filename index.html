@@ -39,7 +39,9 @@ button{cursor:pointer}
 .marca b{font-family:var(--serif);font-size:18px;line-height:1.15;display:block;font-weight:650}
 .marca span{font-size:14px;line-height:1.25;display:block;color:#B9D3EA;margin-top:3px}
 .nav{display:flex;flex-direction:column;gap:2px}
-.nav p{font-size:14px;color:#9DC0DF;padding:14px 12px 4px}
+.nav details{border-top:1px solid rgba(255,255,255,.14);margin-top:4px;padding-top:4px}.nav details a{margin-left:12px}
+.nav summary{list-style:none;cursor:pointer;padding:9px 12px;border-radius:8px;font-weight:600;display:flex;justify-content:space-between;align-items:center}.nav summary::-webkit-details-marker{display:none}.nav summary:hover{background:rgba(255,255,255,.09)}
+.nav summary::after{content:"";width:8px;height:8px;border-right:2px solid #9DC0DF;border-bottom:2px solid #9DC0DF;transform:rotate(45deg);margin:-4px 4px 0 0}.nav details[open]>summary::after{transform:rotate(-135deg);margin-top:4px}
 .nav a{color:#EAF2FA;text-decoration:none;padding:7px 12px;border-radius:8px;display:flex;justify-content:space-between;gap:8px;line-height:1.3}
 .nav a:hover{background:rgba(255,255,255,.09)}
 .nav a[aria-current]{background:#fff;color:var(--marinho);font-weight:650}
@@ -62,20 +64,13 @@ main{padding:40px clamp(20px,4vw,60px) 60px;max-width:1160px;width:100%}
 .faixa img{width:205px;height:auto;flex:none}
 .naof{background:#FFF3D6;color:#4A3300;font-size:15px;line-height:1.35;padding:8px clamp(18px,4vw,60px);border-bottom:1px solid #EBD9A8}
 
-/* funil do início: cada ponto é um tema */
-.funil{margin-top:30px;background:var(--papel);border:1px solid var(--linha);border-radius:14px;overflow:hidden}
-.via{display:grid;grid-template-columns:minmax(210px,270px) minmax(0,1fr) auto;gap:20px;align-items:center;padding:18px 22px;border-top:1px solid var(--linha)}
-.via:first-child{border-top:0}
-.via h3{font-size:18px;color:var(--c)}
-.via p{font-size:15.5px;color:var(--cinza);line-height:1.4;margin-top:3px}
-.pontos{position:relative;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
-.ponto{position:relative;width:30px;height:30px;border-radius:50%;border:0;background:var(--c);padding:0;transition:transform .15s}
-.ponto.vaz{background:#fff;border:3px solid var(--c)}
-.ponto:not(:last-child)::after{content:"";position:absolute;left:100%;top:50%;width:14px;height:2px;background:var(--c);opacity:.35;margin-top:-1px}
-.ponto.vaz:not(:last-child)::after{left:calc(100% + 3px)}
-.ponto:hover,.ponto:focus-visible{transform:scale(1.18)}
-.via .tot{font:650 34px/1 var(--serif);color:var(--c);min-width:44px;text-align:right}
-.lenda{padding:14px 22px;background:var(--claro);min-height:54px;font-size:16px;border-top:1px solid var(--linha)}
+/* quadro do início: uma linha por situação */
+.funil{margin-top:18px;background:var(--papel);border:1px solid var(--linha);border-radius:14px;overflow:hidden}
+.via{display:grid;grid-template-columns:56px minmax(0,1fr);gap:18px;align-items:center;padding:16px 22px;border-top:1px solid var(--linha);text-decoration:none;color:var(--tinta)}
+.via:first-child{border-top:0}.via:hover{background:var(--claro)}
+.via strong{display:block;font-size:18px;color:var(--c)}
+.via small{display:block;font-size:15.5px;color:var(--cinza);line-height:1.4;margin-top:2px}
+.via .tot{font:650 34px/1 var(--serif);color:var(--c);text-align:right}
 .c-aberta{--c:var(--aberta);--f:var(--aberta-f)}.c-espera{--c:var(--espera);--f:var(--espera-f)}.c-tese{--c:var(--tese);--f:var(--tese-f)}.c-confirmar{--c:var(--confirmar);--f:var(--confirmar-f)}
 
 .acoes{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
@@ -246,10 +241,9 @@ dialog::backdrop{background:rgba(8,28,48,.55)}
  .topo{display:flex;position:sticky;top:0;z-index:30;background:var(--marinho);color:#fff;padding:9px 14px;gap:10px;align-items:center}
  .topo .marca{flex:1;min-width:0}.topo .marca img{width:42px;height:42px}.topo .marca b{font-size:16px}.topo .marca span{font-size:13px}
  .topo button{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:8px;padding:8px 12px;min-height:42px}
- .lado{display:none;position:fixed;inset:62px 0 0;height:auto;z-index:29;padding-top:14px}
+ .lado{display:none;position:fixed;inset:62px 0 0;height:auto;z-index:29;padding-top:14px}.lado .busca-bt{display:none}
  .lado.on{display:flex}.lado>.marca{display:none}
  main{padding:26px 18px 50px}.faixa{padding:14px 18px}
- .via{grid-template-columns:minmax(0,1fr) auto}.via .pontos{grid-column:1/-1;grid-row:2}
  .quem,.pauta{grid-template-columns:minmax(0,1fr)}
 }
 @media(max-width:620px){
@@ -282,27 +276,27 @@ dialog::backdrop{background:rgba(8,28,48,.55)}
  <button class="busca-bt" type="button" data-busca>Buscar tema, processo ou tribunal</button>
  <nav class="nav" aria-label="Páginas">
   <a href="#inicio">Início</a>
-  <p>Divergências</p>
+  <details name="menu"><summary>Divergências</summary>
   <a href="#divergencias">Todas as divergências</a>
   <a href="#divergencias/processuais">Aspectos processuais</a>
-  <a href="#divergencias/materiais">Aspectos materiais</a>
-  <p>Para a reunião</p>
+  <a href="#divergencias/materiais">Aspectos materiais</a></details>
+  <details name="menu"><summary>Para a reunião</summary>
   <a href="#prioridade">Prioridade por TRF</a>
   <a href="#pauta">Pauta da reunião <i id="npauta" hidden></i></a>
   <a href="#triagem">Cabe IRDR ou IAC?</a>
   <a href="#andamento">Andamento dos temas</a>
-  <a href="#ficha">Informar uma divergência</a>
-  <p>Para pesquisar</p>
+  <a href="#ficha">Informar uma divergência</a></details>
+  <details name="menu"><summary>Para pesquisar</summary>
   <a href="#tribunais">Tribunal por tribunal</a>
   <a href="#incidentes">O que já foi tentado</a>
   <a href="#novidades">O que mudou em 2026</a>
   <a href="#tecnicos">Critérios técnicos</a>
   <a href="#numeros">Juizado e vara em números</a>
-  <a href="#mapa">28 temas da TNU</a>
-  <p>Ajuda</p>
+  <a href="#mapa">28 temas da TNU</a></details>
+  <details name="menu"><summary>Ajuda</summary>
   <a href="#glossario">Glossário</a>
   <a href="#perguntas">Perguntas frequentes</a>
-  <a href="#metodo">Método e fontes</a>
+  <a href="#metodo">Método e fontes</a></details>
  </nav>
  <small>Atualizado em <span data-data></span>.<br>Material de estudo, sem caráter oficial.</small>
 </aside>
@@ -312,13 +306,12 @@ dialog::backdrop{background:rgba(8,28,48,.55)}
 <section class="pg" id="inicio">
  <h1>O que ainda falta uniformizar no direito previdenciário</h1>
  <p>A mesma causa previdenciária pode correr no Juizado ou na vara, e cada sistema tem seus próprios precedentes. Este rol compara os dois em cada região e indica o caminho possível para cada divergência.</p>
- <div class="acoes"><a class="bt cheio" href="#divergencias">Ver todas as divergências</a><a class="bt" href="#prioridade">Ver a prioridade de cada TRF</a><a class="bt" href="#pauta">Montar a pauta da reunião</a></div>
- <div class="bloco" id="deliberacao"><h2>O que o Eixo 3 decidiu</h2><p>Na reunião de 15 de dezembro de 2026, ficou definido que cada tribunal escolherá três temas para IAC ou IRDR.</p><dl class="ficha"><dt>Primeira semana de fevereiro de 2027</dt><dd>OAB e Procuradoria-Geral Federal apresentam a exposição de motivos.</dd><dt>Terceira semana de fevereiro de 2027</dt><dd>Reunião do Eixo 3.</dd><dt>Depois da escolha</dt><dd>Cada região leva seus temas a IAC ou a IRDR, com audiência pública e participação da OAB, da advocacia pública e de instituições técnicas.</dd><dt>Ao final</dt><dd>As teses regionais abrem caminho para o exame do STJ.</dd></dl><div class="acoes"><a class="bt" href="#prioridade">Ver os candidatos de cada região</a></div></div>
+ <div class="acoes"><a class="bt cheio" href="#prioridade">Ver os candidatos de cada região</a><a class="bt" href="#divergencias">Ver todas as divergências</a></div>
+ <div class="bloco" id="deliberacao"><h2>O que o Eixo 3 decidiu</h2><p>Na reunião de 15 de dezembro de 2026, ficou definido que cada tribunal escolherá três temas para IAC ou IRDR.</p><dl class="ficha"><dt>Primeira semana de fevereiro de 2027</dt><dd>OAB e Procuradoria-Geral Federal apresentam a exposição de motivos.</dd><dt>Terceira semana de fevereiro de 2027</dt><dd>Reunião do Eixo 3.</dd><dt>Depois da escolha</dt><dd>Cada região leva seus temas a IAC ou a IRDR, com audiência pública e participação da OAB, da advocacia pública e de instituições técnicas.</dd><dt>Ao final</dt><dd>As teses regionais abrem caminho para o exame do STJ.</dd></dl></div>
  <div class="bloco"><h2>As divergências em aberto</h2><p>Questões sem tese do STF ou do STJ, com decisões opostas já localizadas ou incidente suscitado. Toque em uma para ler a explicação, um exemplo, os fundamentos de cada lado e a posição de cada região.</p><div id="abertas"></div></div>
- <div class="bloco"><h2>O rol inteiro em um quadro</h2><div class="funil" id="funil"></div></div>
+ <div class="bloco"><h2>O rol inteiro em um quadro</h2><p>Toque em uma linha para ver a lista dos temas.</p><div class="funil" id="funil"></div></div>
  <div class="bloco"><h2>Para que serve</h2>
-  <p>O rol prepara o diálogo com as Presidências das Seções que julgam matéria previdenciária nos seis Tribunais Regionais Federais. Cada tribunal escolherá três temas para IRDR ou IAC, entre os que não estão pacificados nos tribunais superiores.</p>
-  <div class="acoes"><a class="bt" href="#triagem">Testar se cabe IRDR ou IAC</a><a class="bt" href="#andamento">Ver o andamento</a></div></div>
+  <p>O rol prepara o diálogo com as Presidências das Seções que julgam matéria previdenciária nos seis Tribunais Regionais Federais. Cada tribunal escolherá três temas para IRDR ou IAC, entre os que não estão pacificados nos tribunais superiores.</p></div>
 </section>
 
 <section class="pg" id="novidades"><h1>O que mudou em 2026</h1><p>Decisões e normas nacionais que alteram a leitura das divergências.</p><div id="lista-marcos" class="bloco"></div></section>
@@ -422,10 +415,7 @@ function alterna(id){P=P.includes(id)?P.filter(x=>x!==id):[...P,id];guarda()}
 function brinde(m){const b=$('#brinde');b.textContent=m;b.classList.add('on');clearTimeout(b.t);b.t=setTimeout(()=>b.classList.remove('on'),2200)}
 
 /* início */
-function funil(){const o=['aberta','confirmar','espera','tese'];
- $('#funil').innerHTML=o.map(s=>{const l=D.temas.filter(t=>t.situacao===s);return `<div class="via c-${s}"><div><h3>${SIT[s][0]}</h3><p>${{aberta:'Podem ser discutidos para IRDR ou IAC',confirmar:'Pedem pesquisa antes da proposta',espera:'O tribunal superior vai decidir',tese:'Basta aplicar a tese'}[s]}</p></div><div class="pontos">${l.map(t=>`<button class="ponto ${t.eixo==='processual'?'vaz':''}" type="button" data-ir="${t.id}" aria-label="${e(t.titulo)}" title="${e(t.titulo)}"></button>`).join('')}</div><span class="tot num">${l.length}</span></div>`}).join('')+'<div class="lenda" id="lenda"></div>';
- const base='Cada ponto é um tema: cheio para aspecto material, vazado para processual. Toque para abrir.';$('#lenda').textContent=base;
- $$('.ponto').forEach(p=>{const t=T[p.dataset.ir];['mouseenter','focus'].forEach(v=>p.addEventListener(v,()=>$('#lenda').textContent=t.titulo+': '+t.pergunta));['mouseleave','blur'].forEach(v=>p.addEventListener(v,()=>$('#lenda').textContent=base))})}
+function funil(){$('#funil').innerHTML=['aberta','confirmar','espera','tese'].map(s=>{const n=D.temas.filter(t=>t.situacao===s).length;return `<a class="via c-${s}" href="#divergencias/${s}"><span class="tot num">${n}</span><span><strong>${SIT[s][0]}</strong><small>${{aberta:'Podem ser discutidos para IRDR ou IAC',confirmar:'Pedem pesquisa antes da proposta',espera:'O tribunal superior vai decidir',tese:'Basta aplicar a tese'}[s]}</small></span></a>`}).join('')}
 function btPauta(i){return `<button class="lev" type="button" data-pauta="${i}" aria-pressed="false">Levar à pauta</button>`}
 
 /* índice das divergências e página de cada uma */
@@ -436,7 +426,7 @@ const ncs=l=>l.length?l.map(x=>`<li>${x}</li>`).join(''):'<li class="nada">Sem d
 const ladoH=(t,k)=>`<div class="ld" style="--p:var(--p${k.toLowerCase()})"><b>${e(t['n'+k])}</b><ul class="qs">${ncs(lado(t,k))}</ul></div>`;
 const proc=s=>e(s).replace(/\d{7}-\d\d\.\d{4}\.\d\.\d\d\.\d{4}/g,'<span class="nb">$&</span>');
 function placa(t){const A=t.A&&t.B;
- return `<article class="placa"><h3><a href="#tema/${t.id}">${e(t.titulo)}</a></h3><p class="q">${e(t.pergunta)}</p>${A?`<div class="lds">${ladoH(t,'A')}${ladoH(t,'B')}</div>`:`<p class="rs">${e(t.superior)}</p>`}<div class="pe"><a class="ler" href="#tema/${t.id}" aria-label="Ler a divergência: ${e(t.titulo)}">Ler a explicação completa</a>${ORD.indexOf(t.situacao)<2||t.alcance?btPauta(t.id):''}</div></article>`}
+ return `<article class="placa"><h3><a href="#tema/${t.id}">${e(t.titulo)}</a></h3><p class="q">${e(t.pergunta)}</p>${A?`<div class="lds">${ladoH(t,'A')}${ladoH(t,'B')}</div>`:`<p class="rs">${e(t.superior)}</p>`}<div class="pe"><a class="ler" href="#tema/${t.id}" aria-label="Ler a divergência: ${e(t.titulo)}">Ler a explicação completa</a></div></article>`}
 $('#abertas').innerHTML=D.temas.filter(t=>t.situacao==='aberta').sort((a,b)=>qtd(b)-qtd(a)).map(placa).join('');
 let EX='';
 const EXI={'':['Todas as divergências','As divergências vêm primeiro. No fim estão os temas que já têm tese ou que aguardam o STF ou o STJ.'],processual:['Aspectos processuais','Competência, valor da causa, coisa julgada e relação entre precedentes. A TNU só uniformiza direito material. Por isso, estas questões dependem dos tribunais.'],material:['Aspectos materiais','Requisitos dos benefícios e, sobretudo, o tempo especial, que concentra a maior parte das divergências.']};
@@ -612,11 +602,11 @@ $$('[data-busca]').forEach(b=>b.onclick=abreBusca);$('#q').oninput=acha;$('#fech
 document.addEventListener('keydown',ev=>{if(ev.key==='/'&&!/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName)&&!dlg.open){ev.preventDefault();abreBusca()}});
 
 /* navegação */
-$('#menu').onclick=()=>{const on=$('#lado').classList.toggle('on');$('#menu').setAttribute('aria-expanded',on);$('#menu').textContent=on?'Fechar':'Menu'};
+$('#menu').onclick=()=>{$('#lado').style.top=$('.topo').offsetHeight+'px';const on=$('#lado').classList.toggle('on');$('#menu').setAttribute('aria-expanded',on);$('#menu').textContent=on?'Fechar':'Menu'};
 function rota(){const volta=!CL;CL=false;let h=decodeURI(location.hash.slice(1))||'inicio';if(h==='conteudo')return;let[a,...resto]=h.split('/'),b=resto.join('/');
  if(a==='tema'){if(T[b])pagina(b);else a='divergencias'}
  if(a==='processuais'||a==='materiais'){b=a;a='divergencias'}
- if(a==='divergencias'){EX={processuais:'processual',materiais:'material'}[b]||'';if(!volta)['#dq','#ds','#dr'].forEach(x=>$(x).value='');lista()}
+ if(a==='divergencias'){EX={processuais:'processual',materiais:'material'}[b]||'';if(!volta)['#dq','#ds','#dr'].forEach(x=>$(x).value='');if(ORD.includes(b))$('#ds').value=b;lista()}
  if(a==='ficha'&&T[b]){$('#frm [name=q]').value=T[b].pergunta;pintaF()}
  if(a==='tribunais'){if(TR.includes(b))reg=b;regiao()}
  if(a==='prioridade'){if(TR.includes(b))prg=b;prio()}
@@ -624,7 +614,7 @@ function rota(){const volta=!CL;CL=false;let h=decodeURI(location.hash.slice(1))
  if(a==='incidentes'&&b){const[t,n]=resto;$('#it').value=t;$('#is').value='';$('#iq').value=n||'';$('#f-inc').dispatchEvent(new Event('input'))}
  if(a==='mapa'&&b){const c=$$('#grade .cel').find(x=>x.dataset.k.startsWith(b));if(c)c.click()}
  if(!document.getElementById(a)?.classList.contains('pg'))a='inicio';
- document.body.dataset.p=a;$$('.pg').forEach(p=>p.classList.toggle('on',p.id===a));const nv='#'+a+(a==='divergencias'&&EX?'/'+b:'');$$('.nav a').forEach(x=>x.getAttribute('href')===(a==='tema'?'#divergencias':nv)?x.setAttribute('aria-current','page'):x.removeAttribute('aria-current'));
+ document.body.dataset.p=a;$$('.pg').forEach(p=>p.classList.toggle('on',p.id===a));const nv='#'+a+(a==='divergencias'&&EX?'/'+b:'');$$('.nav a').forEach(x=>x.getAttribute('href')===(a==='tema'?'#divergencias':nv)?x.setAttribute('aria-current','page'):x.removeAttribute('aria-current'));const gm=$('.nav a[aria-current]')?.closest('details');$$('.nav details').forEach(d=>d.open=d===gm);
  $('#lado').classList.remove('on');$('#menu').textContent='Menu';$('#menu').setAttribute('aria-expanded','false');
  document.title=(a==='inicio'?'':($('#'+a+' h1').textContent+' · '))+'Observatório Previdenciário';
  const ch=location.hash||'#inicio';scrollTo({top:volta&&POSY[ch]||0,behavior:'instant'});ATUAL=ch;if(a==='prioridade'&&b&&!(volta&&POSY[ch]))$('#pr-plano').scrollIntoView({behavior:'instant'})}
