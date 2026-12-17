@@ -121,7 +121,8 @@ main{padding:40px clamp(20px,4vw,60px) 60px;max-width:1160px;width:100%}
 .gr{margin-top:38px;color:var(--c);font-size:25px}.gr span{font-weight:400}
 .volta{display:inline-block;margin-bottom:16px;font-weight:600}.volta::before{content:"← "}
 #tema h1{margin-top:12px;max-width:24ch}.perg{font-size:21px;line-height:1.45;max-width:62ch;margin-top:14px}
-#tema .tx{color:var(--tinta);max-width:70ch;margin-top:10px}
+#sobre details.item{margin-top:18px;border:0}#sobre summary{cursor:pointer;font-weight:650;color:var(--azul)}
+#sobre .tx,#tema .tx{color:var(--tinta);max-width:70ch;margin-top:10px}
 .caso{border:1px solid var(--linha);background:var(--papel);border-radius:12px;padding:18px 20px;margin-top:18px}.caso>p{margin-top:4px;max-width:74ch}
 .crs{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px;align-items:start}
 .cr{background:var(--papel);border:1px solid var(--linha);border-top:6px solid var(--p);border-radius:0 0 12px 12px;padding:18px 20px 22px}
@@ -276,6 +277,7 @@ dialog::backdrop{background:rgba(8,28,48,.55)}
  <button class="busca-bt" type="button" data-busca>Buscar tema, processo ou tribunal</button>
  <nav class="nav" aria-label="Páginas">
   <a href="#inicio">Início</a>
+  <a href="#sobre">Sobre o Eixo 3</a>
   <details name="menu"><summary>Divergências</summary>
   <a href="#divergencias">Todas as divergências</a>
   <a href="#divergencias/processuais">Aspectos processuais</a>
@@ -310,12 +312,26 @@ dialog::backdrop{background:rgba(8,28,48,.55)}
  <div class="bloco" id="deliberacao"><h2>O que o Eixo 3 decidiu</h2><p>Na reunião de 15 de dezembro de 2026, ficou definido que cada tribunal escolherá três temas para IAC ou IRDR.</p><dl class="ficha"><dt>Primeira semana de fevereiro de 2027</dt><dd>OAB e Procuradoria-Geral Federal apresentam a exposição de motivos.</dd><dt>Terceira semana de fevereiro de 2027</dt><dd>Reunião do Eixo 3.</dd><dt>Depois da escolha</dt><dd>Cada região leva seus temas a IAC ou a IRDR, com audiência pública e participação da OAB, da advocacia pública e de instituições técnicas.</dd><dt>Ao final</dt><dd>As teses regionais abrem caminho para o exame do STJ.</dd></dl></div>
  <div class="bloco"><h2>As divergências em aberto</h2><p>Questões sem tese do STF ou do STJ, com decisões opostas já localizadas ou incidente suscitado. Toque em uma para ler a explicação, um exemplo, os fundamentos de cada lado e a posição de cada região.</p><div id="abertas"></div></div>
  <div class="bloco"><h2>O rol inteiro em um quadro</h2><p>Toque em uma linha para ver a lista dos temas.</p><div class="funil" id="funil"></div></div>
- <div class="bloco"><h2>Para que serve</h2>
-  <p>O rol prepara o diálogo com as Presidências das Seções que julgam matéria previdenciária nos seis Tribunais Regionais Federais. Cada tribunal escolherá três temas para IRDR ou IAC, entre os que não estão pacificados nos tribunais superiores.</p></div>
 </section>
 
 <section class="pg" id="novidades"><h1>O que mudou em 2026</h1><p>Decisões e normas nacionais que alteram a leitura das divergências.</p><div id="lista-marcos" class="bloco"></div></section>
 
+<section class="pg" id="sobre"><h1>Sobre o Eixo 3</h1><p>De onde vem este painel, quem participa do eixo e o que se espera do trabalho.</p>
+ <div class="bloco"><h2>O Observatório</h2>
+  <p class="tx">O Observatório de Inteligência e Monitoramento do Sistema Previdenciário foi instituído pela Portaria CJF 601, de 10 de setembro de 2026. É um colegiado permanente, consultivo e propositivo, vinculado à Presidência do Conselho da Justiça Federal. Acompanha a litigiosidade previdenciária, produz estudos e aproxima as instituições que atuam na matéria. O trabalho está dividido em sete eixos.</p>
+  <p class="tx">A portaria registra 4.508.390 processos previdenciários pendentes no país em 30 de abril de 2026. Cerca de 77% deles tramitam na Justiça Federal.</p></div>
+ <div class="bloco"><h2>O que cabe ao Eixo 3</h2>
+  <p class="tx">O eixo cuida da uniformização de entendimentos, incluída a dupla competência previdenciária. Uma mesma questão pode ser decidida no Juizado ou na vara, com caminhos de uniformização diferentes, e receber respostas opostas. A portaria encarrega o Observatório de identificar essas divergências e de propor medidas.</p>
+  <p class="tx">O trabalho começa dentro de cada região, por IRDR ou IAC, e prepara o exame das questões pelo STJ. A divisão da competência entre Juizados e varas é discussão própria, que não se resolve neste painel.</p></div>
+ <div class="bloco"><h2>Quem participa do eixo</h2>
+  <dl class="ficha"><dt>Coordenação</dt><dd>Desembargador Federal Miguel Ângelo de Alvarenga Lopes, do TRF6, e Desembargador Federal Marcelo Velasco Nascimento Albernaz, do TRF1.</dd><dt>Apoio à coordenação</dt><dd>Juiz Federal Hugo Abas Frazão, do TRF1, e Juiz Federal Ivanir César Ireno Júnior, do TRF6.</dd><dt>Advocacia pública</dt><dd>Dora Maynart, da Procuradoria-Geral Federal.</dd><dt>Advocacia</dt><dd>Shynaide Mafra e Gisele Kravchychyn, da OAB.</dd><dt>Ministério Público Federal</dt><dd>Vinicius Cabeleira, Procurador da República.</dd><dt>Pesquisa</dt><dd>Aline Vianna, do Departamento de Pesquisas da Justiça Federal.</dd></dl>
+  <details class="item"><summary>Quem compõe o Observatório inteiro</summary><p>Cada um dos seis Tribunais Regionais Federais indica um desembargador e um juiz. Também integram o colegiado a Ajufe, a Corregedoria-Geral da Justiça Federal, a AGU, a DPU, o MPF, a Comissão Nacional de Direito Previdenciário, a OAB, o Ministério da Previdência Social, o INSS, a Dataprev e o Departamento de Pesquisas do CJF. A coordenação é da Secretaria de Estratégia e Projetos do CJF (Portaria CJF 601/2026, arts. 4º e 5º).</p></details></div>
+ <div class="bloco"><h2>Como se chegou aqui</h2>
+  <dl class="ficha"><dt>17 de novembro de 2025</dt><dd>A Portaria CJF 640 institui o grupo de trabalho interinstitucional que antecedeu o Observatório.</dd><dt>22 de junho de 2026</dt><dd>A Recomendação CJF 4 trata da distribuição das causas entre Juizados e varas e prevê o uso de IRDR e IAC.</dd><dt>Agosto de 2026</dt><dd>É divulgada a Nota Técnica Conjunta 2/2026, que incentiva os tribunais a identificar temas para IRDR e IAC.</dd><dt>10 de setembro de 2026</dt><dd>A Portaria CJF 601 institui o Observatório.</dd><dt>15 de dezembro de 2026</dt><dd>O Eixo 3 define que cada tribunal escolherá três temas para IAC ou IRDR.</dd><dt>Fevereiro de 2027</dt><dd>OAB e Procuradoria-Geral Federal apresentam a exposição de motivos na primeira semana. O eixo se reúne na terceira.</dd></dl></div>
+ <div class="bloco"><h2>Para que serve este painel</h2>
+  <p class="tx">O painel reúne as divergências localizadas e prepara o diálogo com as Presidências das Seções que julgam matéria previdenciária nos seis tribunais. Serve para comparar as regiões e escolher os temas, entre os que ainda não estão pacificados nos tribunais superiores.</p>
+  <div class="aviso"><p>Este é um material de estudo, sem caráter oficial. Não se confunde com o Painel da Judicialização Previdenciária, que é a ferramenta oficial de dados do CJF. <a href="#metodo">Ver o método e as fontes</a>.</p></div></div>
+</section>
 <section class="pg" id="divergencias"><h1 id="dv-h">Todas as divergências</h1><p id="dv-p"></p><div class="filtros" id="dv-f"></div><p class="conta" id="dv-c" aria-live="polite"></p><div id="dv-l"></div></section>
 <section class="pg" id="tema"><div id="tm"></div></section>
 
@@ -382,7 +398,6 @@ dialog::backdrop{background:rgba(8,28,48,.55)}
   <div class="item"><h3>Rol de divergências</h3><p>Pesquisa de 15 a 17/12/2026 no Juribase, que reproduz ementas oficiais, e em páginas dos tribunais. As decisões de 2025 e 2026 citadas com número e turma foram lidas na ementa completa, com estas ressalvas. Foram lidas só no cabeçalho da ementa as do TRF2 (outubro) e do TRF4 (maio) sobre PPP contestado, as do TRF5 sobre vigilante e as das Turmas Recursais de Alagoas e de Pernambuco sobre coisa julgada citadas sem número. A do TRF3 sobre aeronauta foi lida em trecho do acórdão. As razões de cada tribunal resumem as ementas, e a página avisa quando faltam. Um acórdão mostra como a turma aplicou a tese, e não que todo o tribunal a aplica assim. As teses da TNU estão no texto oficial. Os exemplos são hipotéticos.</p></div>
   <div class="item"><h3>Incidentes</h3><p>Listas oficiais do TRF1, de dezembro de 2026, do TRF2, de outubro de 2026, e do TRF3, de junho de 2026. A lista do TRF2 informa o assunto e a situação, sem a questão nem o motivo da recusa. Os dados do TRF4 e do TRF6 são do levantamento de 25/11/2026 e podem estar incompletos. Falta a lista do TRF5.</p></div></div>
  <div class="bloco"><h2>Tribunal e juizados</h2><p>Cada decisão está na linha do órgão que a proferiu. Turma Recursal e Turma Regional de Uniformização são juizados. Turma, Seção, Órgão Especial e IRDR são tribunal. Na matriz dos 28 temas, parte das decisões chegou sem o órgão, e isso está marcado na célula.</p></div>
- <div class="bloco"><h2>O contexto institucional</h2><p>O tema corresponde ao Eixo 3 do Observatório de Inteligência e Monitoramento do Sistema Previdenciário, instituído pela Portaria CJF 601/2026: uniformização de entendimentos, incluída a dupla competência previdenciária.</p></div>
  <div class="bloco"><h2>Limites</h2><p>Uma decisão mostra que a posição existe, e não que ela predomina no tribunal. Os temas do STF e do STJ foram conferidos em notícias oficiais, ementas e repertórios, porque a página de temas do STJ não permite consulta automatizada. Antes de qualquer proposta, cada tema pede leitura do inteiro teor.</p></div></section>
 
 <footer class="rodape">Observatório Previdenciário do Conselho da Justiça Federal · Eixo 3: uniformização de entendimentos e dupla competência previdenciária. Material de estudo, sem caráter oficial. Atualizado em <span data-data></span>.</footer>
@@ -595,7 +610,7 @@ document.addEventListener('click',ev=>{const p=ev.target.closest('[data-pauta]')
  const i=ev.target.closest('[data-ir]');if(i){location.hash='tema/'+i.dataset.ir;return}});
 
 /* busca */
-const IDX=[...D.temas.map(t=>[t.titulo,'Rol · '+SIT[t.situacao][0],'tema/'+t.id,sem(JSON.stringify(t))]),...D.incidentes.map(i=>[`${i.trf}, ${i.especie} ${i.numero}`,i.questao+' · '+i.situacao,'incidentes/'+i.trf+'/'+i.numero,sem(Object.values(i).join(' '))]),...D.explicacoes.map(x=>[x.tema,'Mapa dos 28 temas','mapa/'+x.tema,sem(x.tema+x.o_que_a_tnu_decidiu)]),...D.glossario.map(g=>[g[0],'Glossário · '+g[1],'glossario',sem(g.join(' '))]),...D.faq.map(g=>[g[0],'Perguntas frequentes','perguntas',sem(g.join(' '))]),...D.marcos.map(m=>[m.marco,m.o_que_mudou,'novidades',sem(Object.values(m).join(' '))]),...TR.map(t=>[t+', '+D.secoes[t].orgao,'Tribunal por tribunal','tribunais/'+t,sem(t+JSON.stringify(D.secoes[t]))])];
+const IDX=[['Sobre o Eixo 3','O Observatório, a composição do eixo e o calendário','sobre',sem($('#sobre').textContent)],...D.temas.map(t=>[t.titulo,'Rol · '+SIT[t.situacao][0],'tema/'+t.id,sem(JSON.stringify(t))]),...D.incidentes.map(i=>[`${i.trf}, ${i.especie} ${i.numero}`,i.questao+' · '+i.situacao,'incidentes/'+i.trf+'/'+i.numero,sem(Object.values(i).join(' '))]),...D.explicacoes.map(x=>[x.tema,'Mapa dos 28 temas','mapa/'+x.tema,sem(x.tema+x.o_que_a_tnu_decidiu)]),...D.glossario.map(g=>[g[0],'Glossário · '+g[1],'glossario',sem(g.join(' '))]),...D.faq.map(g=>[g[0],'Perguntas frequentes','perguntas',sem(g.join(' '))]),...D.marcos.map(m=>[m.marco,m.o_que_mudou,'novidades',sem(Object.values(m).join(' '))]),...TR.map(t=>[t+', '+D.secoes[t].orgao,'Tribunal por tribunal','tribunais/'+t,sem(t+JSON.stringify(D.secoes[t]))])];
 const dlg=$('#dlg');function abreBusca(){dlg.showModal();$('#q').value='';acha();$('#q').focus()}
 function acha(){const q=sem($('#q').value.trim()),w=q.split(/\s+/);$('#res').innerHTML=q.length<2?'<p class="vazio">Digite ao menos duas letras.</p>':(IDX.filter(x=>w.every(p=>x[3].includes(p)||sem(x[0]).includes(p))).sort((a,b)=>sem(b[0]).includes(q)-sem(a[0]).includes(q)).slice(0,30).map(x=>`<a href="#${encodeURI(x[2])}">${e(x[0])}<small>${e(x[1].slice(0,140))}</small></a>`).join('')||'<p class="vazio">Nada encontrado. Tente outra palavra ou só o número do tema.</p>')}
 $$('[data-busca]').forEach(b=>b.onclick=abreBusca);$('#q').oninput=acha;$('#fecha').onclick=()=>dlg.close();$('#res').onclick=ev=>{if(ev.target.closest('a'))dlg.close()};dlg.onclick=ev=>{if(ev.target===dlg)dlg.close()};
