@@ -99,6 +99,9 @@ details.sx ol{padding-left:22px}
 .lst li{margin-top:6px}
 .irb{display:inline-block;height:12px;background:var(--azul);border-radius:3px;vertical-align:middle;margin-right:6px}
 #impacto p.tx+p.tx,#custo p.tx+p.tx{margin-top:12px}
+#custo{margin-top:26px}
+#custo h2{margin-bottom:8px}
+#inicio h2+p.abre2{margin-top:8px}
 .selo.pd{background:#F3E8FA;color:#5B2A86;margin-left:8px}
 .selo{display:inline-block;background:var(--f);color:var(--c);font-size:14.5px;font-weight:650;border-radius:6px;padding:3px 9px;line-height:1.35}
 .meta{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin-top:10px;font-size:15px;color:var(--cinza)}
@@ -311,9 +314,9 @@ dialog::backdrop{background:rgba(8,28,48,.55)}
   <a href="#divergencias">Todas as divergências</a>
   <a href="#divergencias/processuais">Aspectos processuais</a>
   <a href="#divergencias/materiais">Aspectos materiais</a></details>
-  <details name="menu"><summary>Para a reunião</summary>
-  <a href="#prioridade">Prioridade por TRF</a>
   <a href="#impacto">Índice de divergência (IDJP)</a>
+  <details name="menu"><summary>Escolha dos temas</summary>
+  <a href="#prioridade">Prioridade por TRF</a>
   <a href="#pauta">Pauta da reunião <i id="npauta" hidden></i></a>
   <a href="#triagem">Cabe IRDR ou IAC?</a>
   <a href="#andamento">Andamento dos temas</a>
@@ -337,13 +340,14 @@ dialog::backdrop{background:rgba(8,28,48,.55)}
 
 <section class="pg" id="inicio">
  <h1>O que ainda falta uniformizar no direito previdenciário</h1>
- <p>Este painel consiste em um rol das questões previdenciárias que tribunais e juizados federais decidem de modos diferentes. Para cada questão, mostra a posição do tribunal e a dos juizados em cada uma das seis regiões, as decisões que a demonstram e o caminho possível para uniformizá-la. Foi preparado no Eixo 3 do Observatório para apoiar a escolha dos temas que cada tribunal poderá levar a IRDR ou IAC.</p><p class="abre2">A mesma causa pode correr no Juizado ou na vara, e cada sistema segue seus próprios precedentes. Por isso a mesma pergunta pode receber respostas opostas.</p>
- <div class="acoes"><a class="bt cheio" href="#prioridade">Ver os candidatos de cada região</a><a class="bt" href="#divergencias">Ver todas as divergências</a></div>
- <div class="bloco" id="custo"><h2>Quem suporta o custo da divergência previdenciária</h2>
+ <div id="custo"><h2>Quem suporta o custo da divergência previdenciária</h2>
 <p class="tx">A divergência de entendimentos tem custo, e esse custo recai, antes de tudo, sobre o segurado. Quando a mesma questão de direito recebe respostas opostas conforme a ação tramite no Juizado ou na vara, ou numa região e não em outra, o resultado passa a depender do caminho processual, e não do direito aplicável. Duas pessoas com o mesmo histórico de trabalho e o mesmo documento podem, assim, obter respostas contrárias. Ficam comprometidos a igualdade perante a lei, prevista no art. 5º da Constituição, e o dever, imposto pelo art. 926 do CPC, de manter a jurisprudência estável, íntegra e coerente.</p>
 <p class="tx">O custo alcança, em seguida, a Administração. O INSS executa uma política pública de alcance nacional e, como registrou a AGU na 2ª reunião do eixo, não leva à via administrativa o entendimento de uma só região, salvo quando obrigado por ação civil pública; nesses casos, cumprir orientações regionais distintas exige tratamento individualizado. Sem tese nacional, por isso, o indeferimento administrativo se repete e devolve ao Judiciário a mesma controvérsia. O Comitê EFETIVA-PREV, criado em novembro de 2026 para levar ao INSS os entendimentos firmados na Justiça, depende da existência de entendimento consolidado.</p>
 <p class="tx">A divergência tem, além disso, repercussão fiscal. Na mesma reunião, a OAB observou que a aposentadoria especial concentra as maiores divergências e os maiores impactos financeiros, inclusive nos precatórios de valor mais alto. Enquanto a questão de direito não se resolve, o valor desse passivo não se pode estimar.</p>
 <p class="tx">No sistema de justiça, por fim, a divergência atua como incentivo à litigância. Estimula recursos, novas ações depois da improcedência e a escolha do foro mais favorável, que a competência delegada ainda permite. O Des. Federal Marcelo Albernaz advertiu, nesse sentido, que jurisprudências regionais diversas e estagnadas favorecem o uso alternativo de juízos concorrentes e até a litigância abusiva. A uniformização, ao contrário, oferece à advocacia parâmetros para orientar o cliente antes do processo.</p></div>
+ <h2>O que este painel oferece</h2><p class="abre2">Este painel consiste em um rol das questões previdenciárias que tribunais e juizados federais decidem de modos diferentes. Para cada questão, mostra a posição do tribunal e a dos juizados em cada uma das seis regiões, as decisões que a demonstram e o caminho possível para uniformizá-la. Foi preparado no Eixo 3 do Observatório para apoiar a escolha dos temas que cada tribunal poderá levar a IRDR ou IAC.</p><p class="abre2">A mesma causa pode correr no Juizado ou na vara, e cada sistema segue seus próprios precedentes. Por isso a mesma pergunta pode receber respostas opostas.</p>
+ <div class="acoes"><a class="bt cheio" href="#prioridade">Ver os candidatos de cada região</a><a class="bt" href="#divergencias">Ver todas as divergências</a></div>
+ 
 <div class="bloco" id="ini-idjp-b"><h2>Índice de Divergência Jurisprudencial Previdenciária (IDJP)</h2><p class="tx">Quanto cada região diverge, de 0 a 10, nos temas já pesquisados. Quanto maior, mais divergência dentro do tribunal, entre o tribunal e os juizados e em relação às demais regiões.</p><div id="ini-idjp"></div><p class="tx"><a href="#impacto">Ver como o índice é calculado, a dispersão por tema e a divergência entre a TNU e o STJ ou o STF</a></p></div>
 <div class="bloco" id="sintese"><h2>O Eixo 3 em síntese</h2>
 <details class="sx" open><summary>O objetivo</summary><p>Reduzir a divergência de entendimentos entre os dois sistemas que julgam as mesmas causas previdenciárias na Justiça Federal. Os Juizados se uniformizam pela Turma Regional e pela TNU. As varas, pelo tribunal e pelo STJ. O eixo identifica onde as duas vias respondem de modo diferente, propõe aos tribunais os temas para IRDR ou IAC e prepara o caminho para que as teses cheguem ao STJ.</p></details>
