@@ -309,6 +309,22 @@ dialog::backdrop{background:rgba(8,28,48,.55)}
  .moldura,.pauta{display:block}main{padding:0;max-width:none}body{background:#fff;font-size:11.5pt}
  .folha{border:0;box-shadow:none;padding:0}.folha h3,.folha h3+p{break-after:avoid}
 }
+
+/* faixa nas páginas internas e abertura no Início */
+.faixa .eixo{font-family:var(--serif);color:var(--azul);font-size:16px}.faixa .lema{display:block}.vias{display:none}
+body[data-p=inicio] .faixa{position:relative;overflow:hidden;background:#082C4F;color:#fff;border:0;padding:clamp(40px,6vw,76px) clamp(20px,4vw,60px) clamp(36px,5vw,64px);justify-content:flex-start}
+body[data-p=inicio] .faixa p{position:relative;z-index:1;max-width:min(620px,62%)}
+body[data-p=inicio] .faixa .eixo{display:block;color:#F0C27A;font-size:clamp(20px,2vw,24px);line-height:1.2;margin-bottom:12px}
+body[data-p=inicio] .faixa b{color:#fff;font-size:clamp(29px,3.7vw,45px);line-height:1.14;letter-spacing:-.012em;text-wrap:balance}
+body[data-p=inicio] .faixa .lema{margin-top:20px;font-size:clamp(17px,1.5vw,20px);line-height:1.45;color:#D3E3F1;max-width:44ch}
+body[data-p=inicio] .vias{display:block;position:absolute;right:0;top:0;height:100%;width:37%;fill:none;stroke-width:1.4;-webkit-mask-image:linear-gradient(90deg,transparent,#000 30%);mask-image:linear-gradient(90deg,transparent,#000 30%)}
+.vias path{stroke:#5E8DB8}.vias .j{stroke-dasharray:5 6;opacity:.75}.vias path{vector-effect:non-scaling-stroke}.vias .u{stroke:#F0C27A;stroke-width:3}.vias .no{stroke:#F0C27A;stroke-width:11;stroke-linecap:round}
+body[data-p=inicio] .naof{background:#082C4F;color:#E6EFF7;border:0;text-align:left;padding:0 clamp(20px,4vw,60px) 22px;max-width:none;font-size:15.5px}
+body[data-p=inicio] .naof::before{content:"";display:block;border-top:1px solid rgba(255,255,255,.24);margin-bottom:16px}
+#inicio>h1{font-size:clamp(27px,3.2vw,36px)}
+@media(max-width:960px){body[data-p=inicio] .faixa,body[data-p=inicio] .naof{padding-left:18px;padding-right:18px}}
+@media(max-width:760px){body[data-p=inicio] .faixa{display:block;padding:34px 18px 0}body[data-p=inicio] .faixa p{max-width:none}body[data-p=inicio] .vias{position:static;width:calc(100% + 36px);margin:22px -18px 18px;height:112px}body[data-p=inicio] .naof{padding:0 18px 20px}}
+@media print{.vias{display:none!important}}
 </style>
 </head>
 <body>
@@ -329,7 +345,7 @@ dialog::backdrop{background:rgba(8,28,48,.55)}
  </nav>
  <small>Atualizado em <span data-data></span>.<br>Material de estudo, sem caráter oficial.</small>
 </aside>
-<div class="corpo-site"><header class="faixa"><p><b>Eixo 3 · Uniformização de entendimentos e dupla competência previdenciária</b>Aspectos processuais e materiais em que juizados e tribunais ainda divergem</p></header><p class="naof">Material de estudo, sem caráter oficial. Não representa posição do Conselho da Justiça Federal nem dos tribunais.</p>
+<div class="corpo-site"><header class="faixa"><p><span class="eixo">Eixo 3</span> <b>Uniformização de entendimentos e dupla competência previdenciária</b><span class="lema">Aspectos processuais e materiais em que juizados e tribunais ainda divergem</span></p><svg class="vias" viewBox="0 0 600 320" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path class="t" d="M0 13H70C250 13 270 160 430 160"/><path class="j" d="M0 31H70C250 31 270 160 430 160"/><path class="t" d="M0 64H76C250 64 270 160 430 160"/><path class="j" d="M0 82H76C250 82 270 160 430 160"/><path class="t" d="M0 115H82C250 115 270 160 430 160"/><path class="j" d="M0 133H82C250 133 270 160 430 160"/><path class="t" d="M0 166H88C250 166 270 160 430 160"/><path class="j" d="M0 184H88C250 184 270 160 430 160"/><path class="t" d="M0 217H94C250 217 270 160 430 160"/><path class="j" d="M0 235H94C250 235 270 160 430 160"/><path class="t" d="M0 268H100C250 268 270 160 430 160"/><path class="j" d="M0 286H100C250 286 270 160 430 160"/><path class="u" d="M430 160H600"/><path class="no" d="M430 160h.01"/></svg></header><p class="naof">Material de estudo, sem caráter oficial. Não representa posição do Conselho da Justiça Federal nem dos tribunais.</p>
 <main id="conteudo" tabindex="-1">
 
 <section class="pg" id="inicio">
