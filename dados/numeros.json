@@ -1,0 +1,106 @@
+{
+ "fonte": [
+  "Painel do Observatório Previdenciário, aba Judicialização",
+  "https://eixo6-painel-previdenciario.cjf.jus.br/#aba=judicializacao"
+ ],
+ "familias": [
+  [
+   "Aposentadoria especial",
+   48.9
+  ],
+  [
+   "Tempo especial (todas as ações)",
+   46.7
+  ],
+  [
+   "Aposentadoria da pessoa com deficiência",
+   44.9
+  ],
+  [
+   "Aposentadoria por tempo de contribuição",
+   43.9
+  ],
+  [
+   "BPC da pessoa idosa",
+   22
+  ],
+  [
+   "Auxílio-acidente",
+   14.6
+  ],
+  [
+   "Pensão por morte",
+   11.9
+  ],
+  [
+   "Aposentadoria por idade",
+   6.3
+  ],
+  [
+   "Incapacidade temporária",
+   5.5
+  ],
+  [
+   "BPC da pessoa com deficiência",
+   5.2
+  ],
+  [
+   "Incapacidade permanente",
+   4.5
+  ],
+  [
+   "Salário-maternidade",
+   1.2
+  ]
+ ],
+ "trf": [
+  [
+   "TRF1",
+   7482,
+   30.8,
+   5023,
+   1672,
+   33.1
+  ],
+  [
+   "TRF2",
+   4658,
+   28.3,
+   3272,
+   658,
+   22.2
+  ],
+  [
+   "TRF3",
+   25832,
+   54.4,
+   11596,
+   4972,
+   47.3
+  ],
+  [
+   "TRF4",
+   21812,
+   54.3,
+   9813,
+   5566,
+   52.5
+  ],
+  [
+   "TRF5",
+   4546,
+   17,
+   3586,
+   1086,
+   58.5
+  ],
+  [
+   "TRF6",
+   4056,
+   41,
+   2364,
+   1744,
+   24.7
+  ]
+ ]
+}

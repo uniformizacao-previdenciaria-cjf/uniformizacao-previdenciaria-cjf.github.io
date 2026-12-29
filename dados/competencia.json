@@ -1,0 +1,92 @@
+[
+ {
+  "ordem": "1",
+  "ambito": "TRF1",
+  "orgao_que_julga": "1ª Seção",
+  "orientacao": "Perícia complexa de tempo especial afasta o JEF e leva a ação à vara; sinais de divergência na aposentadoria da pessoa com deficiência",
+  "instrumento": "Acórdãos em conflito de competência",
+  "forca": "Persuasiva: a Seção não é plenário nem órgão especial (art. 927, V)",
+  "verificacao": "Notícias e ementário; inteiro teor a conferir",
+  "referencia": "CC 1000764-32.2022.4.01.0000 (SJAM); caso de Rondonópolis/MT"
+ },
+ {
+  "ordem": "2",
+  "ambito": "TRF2",
+  "orgao_que_julga": "Turmas Especializadas; Órgão Especial para natureza da matéria",
+  "orientacao": "Divergência interna: ora a complexidade não afasta o JEF; ora a perícia complexa afasta",
+  "instrumento": "Acórdãos em conflito de competência",
+  "forca": "Persuasiva",
+  "verificacao": "Ementas em repositórios",
+  "referencia": "CC 5004725-41.2026.4.02.0000; CC 5006183-30.2025.4.02.0000"
+ },
+ {
+  "ordem": "3",
+  "ambito": "TRF3",
+  "orgao_que_julga": "3ª Seção (JEF x vara previdenciária); Órgão Especial (cível x previdenciária)",
+  "orientacao": "Predomina o valor da causa; perícia por si só não afasta o JEF",
+  "instrumento": "Acórdãos em conflito de competência",
+  "forca": "Persuasiva na 3ª Seção; obrigatória (art. 927 V) no que decide o Órgão Especial",
+  "verificacao": "Acórdãos oficiais",
+  "referencia": "CC 5003544-51.2021.4.03.0000; CC 5024743-66.2020.4.03.0000 (OE)"
+ },
+ {
+  "ordem": "4",
+  "ambito": "TRF4",
+  "orgao_que_julga": "3ª Seção e Corte Especial",
+  "orientacao": "Valor da causa com regras próprias de cálculo e renúncia; competência por procedimento em discussão",
+  "instrumento": "IRDR 2; IAC 9; IAC 15 suscitado; Súmulas 115 e 135",
+  "forca": "Obrigatória (IRDR e IAC); súmulas persuasivas conforme o órgão",
+  "verificacao": "Página oficial e Pangea",
+  "referencia": "IRDR 2; IAC 9; IAC 15; Súmulas 115 e 135"
+ },
+ {
+  "ordem": "5",
+  "ambito": "TRF5",
+  "orgao_que_julga": "Pleno",
+  "orientacao": "Valor da causa como regra; só a complexidade elevada afasta o JEF",
+  "instrumento": "Acórdãos do Pleno em conflito de competência",
+  "forca": "Obrigatória (art. 927, V): orientação do plenário",
+  "verificacao": "Acórdão do Pleno",
+  "referencia": "CC 0801268-55.2015.4.05.0000; CC 0800987-02.2015.4.05.0000"
+ },
+ {
+  "ordem": "6",
+  "ambito": "TRF6",
+  "orgao_que_julga": "1ª Seção (IRDR)",
+  "orientacao": "Perícia complexa de tempo especial leva à vara comum; mera perícia não afasta o JEF; divergência entre Seções persiste",
+  "instrumento": "IRDR 1 (16/04/2024; por maioria)",
+  "forca": "Obrigatória para varas e JEFs da região (art. 985 I)",
+  "verificacao": "Nota Técnica 1/2024 do Centro Local de Inteligência da SJMG",
+  "referencia": "IRDR 1003201-08.2022.4.06.0000"
+ },
+ {
+  "ordem": "7",
+  "ambito": "STJ",
+  "orgao_que_julga": "1ª e 4ª Turmas",
+  "orientacao": "Complexidade e perícia não afastam o JEF; competência absoluta pelo valor da causa",
+  "instrumento": "Recursos especiais",
+  "forca": "Persuasiva; pode reformar acórdãos dos TRFs",
+  "verificacao": "Juribase (inteiro teor oficial)",
+  "referencia": "AgInt no REsp 2.189.457 (09/06/2025); AREsp 3.229.825 (31/08/2026)"
+ },
+ {
+  "ordem": "8",
+  "ambito": "STF",
+  "orgao_que_julga": "Plenário (repercussão geral)",
+  "orientacao": "Competência absoluta dos JEFs restringe-se ao valor da causa; foro facultativo (art. 109 § 2º)",
+  "instrumento": "Tema 1.277 (RE 1.426.083; 25/08/2025)",
+  "forca": "Vinculante; o caso tratava do foro e não da complexidade",
+  "verificacao": "Juribase (portal do STF)",
+  "referencia": "Tema 1.277"
+ },
+ {
+  "ordem": "9",
+  "ambito": "CJF",
+  "orgao_que_julga": "Corregedoria-Geral da Justiça Federal",
+  "orientacao": "Recomenda considerar a menor complexidade; admite reservar às varas o tempo especial e a pessoa com deficiência; autoriza IRDR e IAC",
+  "instrumento": "Recomendação CJF 4/2026 (22/06/2026)",
+  "forca": "Recomendação: não vincula a jurisdição",
+  "verificacao": "Texto oficial",
+  "referencia": "Arts. 1º a 6º"
+ }
+]

@@ -1,0 +1,142 @@
+[
+ {
+  "tema": "Auxílio-reclusão: prazo de 180 dias",
+  "o_que_a_tnu_decidiu": "O filho menor de 16 anos que pede o auxílio-reclusão depois de 180 dias da prisão só recebe a partir do pedido, e não desde a prisão. A regra nova (Lei 13.846/2019) não alcança fatos anteriores.",
+  "onde_esta_a_divergencia": "Não há divergência: as regiões que se manifestaram seguem a TNU, e o STJ confirmou a mesma linha no Tema 1.421. O tema está resolvido."
+ },
+ {
+  "tema": "Tema 298: hidrocarbonetos genéricos",
+  "o_que_a_tnu_decidiu": "Para contar tempo especial depois de 1997, não basta o PPP dizer \"hidrocarbonetos\" ou \"óleos e graxas\". É preciso dizer qual é a substância (benzeno, tolueno etc.).",
+  "onde_esta_a_divergencia": "Turmas do TRF2 e do TRF4 reconheceram tempo especial com a menção genérica, avaliando o risco de forma qualitativa. As Turmas Recursais de Goiás e o TRF3 exigiram a substância, como manda a TNU."
+ },
+ {
+  "tema": "Tema 354: atividade têxtil (Parecer 85/78)",
+  "o_que_a_tnu_decidiu": "O trabalho em indústria têxtil não pode ser contado como especial só com base no \"Parecer 85/78\", porque esse parecer não existe. Continua possível provar exposição real a ruído ou outro agente.",
+  "onde_esta_a_divergencia": "Não foi achada divergência. Só o TRF3 tem decisão aplicando a tese; nas demais regiões a pesquisa não encontrou decisão posterior a 2024."
+ },
+ {
+  "tema": "Tema 122: BPC, renda < 1/4",
+  "o_que_a_tnu_decidiu": "Renda familiar por pessoa abaixo de 1/4 do salário mínimo faz presumir a miserabilidade, mas essa presunção pode ser afastada por outras provas (presunção relativa).",
+  "onde_esta_a_divergencia": "O TRF4 fixou, em IRDR que obriga seus juizados, que essa presunção não admite prova em contrário (presunção absoluta). É a divergência mais clara do mapa: o mesmo segurado teria resultado diferente conforme a região."
+ },
+ {
+  "tema": "PUIL: vibração de corpo inteiro",
+  "o_que_a_tnu_decidiu": "Desde outubro de 2025, a TNU exige medição para motorista e cobrador a partir de 06/03/1997, com limite de 0,86 m/s² até 13/08/2014. A avaliação sem medição vale só para perfuratrizes e marteletes.",
+  "onde_esta_a_divergencia": "Acórdão do TRF2, de outubro de 2026, aceitou a avaliação sem medição até 13/08/2014. A Turma Regional de Uniformização da 2ª Região, como a TNU, exige a medição."
+ },
+ {
+  "tema": "Tema 157: frentista",
+  "o_que_a_tnu_decidiu": "Ser frentista, por si só, não garante tempo especial. É preciso provar, por formulário ou laudo, o contato com agentes nocivos.",
+  "onde_esta_a_divergencia": "Notícia de acórdão da 2ª Turma do TRF1 reconheceu período anterior a 1995 só pela profissão. É um indício de tensão, que depende de conferir o inteiro teor."
+ },
+ {
+  "tema": "Tema 317: metodologia do ruído",
+  "o_que_a_tnu_decidiu": "O PPP que só fala em \"dose\" ou \"dosimetria\" não prova que o ruído foi medido corretamente. A norma usada (NHO-01 ou NR-15) tem de estar escrita no documento.",
+  "onde_esta_a_divergencia": "A tese é de 2025 e a pesquisa vai até 2025: não houve tempo para decisões regionais aplicando-a. É tema a acompanhar."
+ },
+ {
+  "tema": "Tema 208: responsável técnico no PPP",
+  "o_que_a_tnu_decidiu": "O PPP só vale como prova se indicar o responsável técnico pelas medições em todo o período. A falta pode ser suprida por laudo, desde que se mostre que o ambiente não mudou.",
+  "onde_esta_a_divergencia": "A matriz, com recorte até 2025, não registra divergência. A pesquisa de dezembro de 2026 localizou turmas do TRF5 e do TRF4 em sentido diverso."
+ },
+ {
+  "tema": "Tema 14: laudo extemporâneo",
+  "o_que_a_tnu_decidiu": "Laudo feito em data posterior ao trabalho vale como prova, se as condições do ambiente não mudaram.",
+  "onde_esta_a_divergencia": "Não há divergência: cinco regiões aplicam a tese."
+ },
+ {
+  "tema": "Tema 33: ruído e empresário",
+  "o_que_a_tnu_decidiu": "Para o sócio ou empresário que contribui por conta própria, provada a exposição ao ruído por laudo, presume-se que ela era habitual e permanente.",
+  "onde_esta_a_divergencia": "Não foi achada divergência. O único caso localizado (TRF3) negou o pedido por falta de prova confiável, e não por discordar da tese."
+ },
+ {
+  "tema": "Tema 41: fator 1,4 antes de 1991",
+  "o_que_a_tnu_decidiu": "Na conversão de tempo especial em comum, para homens, usa-se o fator 1,4 em qualquer período, inclusive antes da Lei 8.213/1991.",
+  "onde_esta_a_divergencia": "Não há divergência: TRF2 e TRF3 aplicam; nas demais regiões a pesquisa não achou decisão sobre esse período específico."
+ },
+ {
+  "tema": "Tema 13: revisão e omissão do INSS",
+  "o_que_a_tnu_decidiu": "Se o INSS tinha os documentos e deixou de analisar o tempo especial ao conceder a aposentadoria, o segurado pode pedir a revisão direto na Justiça, sem novo pedido administrativo.",
+  "onde_esta_a_divergencia": "Não foi achada divergência, mas também quase nenhuma decisão regional que aplique exatamente essa hipótese."
+ },
+ {
+  "tema": "Tema 68: tratorista",
+  "o_que_a_tnu_decidiu": "O tratorista pode ser equiparado ao motorista de caminhão para contar tempo especial pela profissão, até 1995, se provar que exercia a função.",
+  "onde_esta_a_divergencia": "Não há divergência: TRF3, TRF4 e TRF5 aplicam a tese. No TRF1, um acórdão negou a equiparação no trabalho rural, o que é distinção de fato, e não discordância."
+ },
+ {
+  "tema": "Tema 56: engenheiro mecânico",
+  "o_que_a_tnu_decidiu": "O engenheiro mecânico tem direito a contar como especial o tempo trabalhado até 1995 só pela profissão, que consta do Decreto 83.080/1979.",
+  "onde_esta_a_divergencia": "Acórdãos do TRF2 e do TRF3 negaram o enquadramento por entender que a profissão não constava dos decretos, ao contrário da TNU. No TRF3 há decisões nos dois sentidos."
+ },
+ {
+  "tema": "Temas 100/238: limpeza hospitalar",
+  "o_que_a_tnu_decidiu": "A limpeza em hospital está entre as atividades que podem ser especiais, mas a função, sozinha, não basta: é preciso provar a exposição a agentes biológicos.",
+  "onde_esta_a_divergencia": "Não há divergência: só o TRF3 tem decisão de mérito aplicando os temas; nas demais regiões a pesquisa achou apenas boletins."
+ },
+ {
+  "tema": "Tema 159: eletricidade pós-1997",
+  "o_que_a_tnu_decidiu": "Mesmo depois de 1997, a exposição à eletricidade acima de 250 volts pode ser especial, se provada no trabalho concreto. O cargo de eletricista não basta. A própria TNU registra a tese como em revisão, por causa do Tema de Relevância 1.475 do STJ.",
+  "onde_esta_a_divergencia": "Não há divergência, mas o STJ suspendeu os processos sobre o tema (Tema de Relevância 1.475). Aguarda o julgamento."
+ },
+ {
+  "tema": "Tema 93: DIB na DER",
+  "o_que_a_tnu_decidiu": "Se o segurado já tinha direito quando fez o pedido ao INSS, o benefício começa nessa data, ainda que o tempo especial só tenha sido reconhecido na Justiça.",
+  "onde_esta_a_divergencia": "Não há divergência. O Tema 1.124 do STJ detalhou depois quando a data pode ser outra, conforme as provas levadas ao INSS."
+ },
+ {
+  "tema": "Tema 268: técnico agrícola",
+  "o_que_a_tnu_decidiu": "O técnico agrícola não se equipara automaticamente ao \"trabalhador na agropecuária\" para contar tempo especial pela profissão. Ainda pode provar exposição real.",
+  "onde_esta_a_divergencia": "Não há divergência: o TRF5 aplica a tese; nas demais regiões os casos dependem da prova e não discutem a tese."
+ },
+ {
+  "tema": "Tema 165: auxílio-doença como especial",
+  "o_que_a_tnu_decidiu": "O período em auxílio-doença conta como especial se o segurado trabalhava em atividade especial antes de se afastar, mesmo que a doença não tenha relação com o trabalho.",
+  "onde_esta_a_divergencia": "Não há divergência: as regiões que se manifestaram aplicam a tese, confirmada pelo STJ no Tema 998."
+ },
+ {
+  "tema": "Tema 170: cancerígenos LINACH",
+  "o_que_a_tnu_decidiu": "Para agentes comprovadamente cancerígenos (Grupo 1 da LINACH), não se exige medição da quantidade e o EPI não afasta o tempo especial. Mas o agente tem de ser identificado.",
+  "onde_esta_a_divergencia": "Não há divergência: TRF3, TRF4 e TRF5 aplicam a tese."
+ },
+ {
+  "tema": "Tema 188: contribuinte individual e EPI",
+  "o_que_a_tnu_decidiu": "O contribuinte individual não pode contar tempo especial depois de 1998 só por não ter usado EPI, salvo ruído, agentes cancerígenos ou prova de que não havia EPI eficaz.",
+  "onde_esta_a_divergencia": "Não há divergência: TRF3 e TRF4 aplicam a tese, inclusive as exceções."
+ },
+ {
+  "tema": "Tema 198: enquadramento por analogia",
+  "o_que_a_tnu_decidiu": "Antes de 1995, uma atividade que não está na lista dos decretos pode ser contada como especial por semelhança com outra que está, desde que o juiz explique a semelhança.",
+  "onde_esta_a_divergencia": "Não há divergência: TRF3, TRF4 e TRF5 aplicam a tese; os resultados diferentes vêm da prova de cada caso."
+ },
+ {
+  "tema": "Temas 205/211: agentes biológicos",
+  "o_que_a_tnu_decidiu": "A lista de profissões expostas a agentes biológicos é só exemplo. Exige-se risco concreto de contaminação maior que o comum, mas não contato o dia inteiro nem tempo mínimo.",
+  "onde_esta_a_divergencia": "Não há divergência sobre a tese. As decisões variam conforme a avaliação das tarefas de cada trabalhador."
+ },
+ {
+  "tema": "Tema 213: impugnação do EPI",
+  "o_que_a_tnu_decidiu": "O segurado pode contestar o PPP que diz que o EPI era eficaz, mas precisa apontar o problema concreto (EPI inadequado, sem certificado, sem troca ou sem treinamento).",
+  "onde_esta_a_divergencia": "Não há divergência direta com a TNU nos casos achados. Mas o TRF4 tem tese própria em IRDR sobre a prova da eficácia do EPI, e isso já gerou reclamação discutindo qual das duas teses prevalece."
+ },
+ {
+  "tema": "Tema 210: eletricidade > 250 V",
+  "o_que_a_tnu_decidiu": "Para eletricidade acima de 250 volts, basta que o risco faça parte das tarefas; não se exige exposição durante toda a jornada.",
+  "onde_esta_a_divergencia": "Não há divergência: TRF1, TRF2 e TRF3 aplicam a tese. O tema também fica suspenso pelo STJ (Tema de Relevância 1.475)."
+ },
+ {
+  "tema": "Tema 287: amianto (fator 1,75)",
+  "o_que_a_tnu_decidiu": "Para pedidos feitos a partir de 1997, o tempo de exposição ao amianto é convertido com fator 1,75 para homem e 1,50 para mulher.",
+  "onde_esta_a_divergencia": "Não há divergência: TRF3 e TRF4 aplicam a tese."
+ },
+ {
+  "tema": "Tema 323: calor",
+  "o_que_a_tnu_decidiu": "A TNU definiu quais informações técnicas o PPP precisa ter para provar exposição ao calor, conforme o período e o tipo de tarefa.",
+  "onde_esta_a_divergencia": "Não há divergência: a tese é recente e só o TRF3 tem decisão aplicando-a."
+ },
+ {
+  "tema": "Tema 174: metodologia do ruído",
+  "o_que_a_tnu_decidiu": "Desde 2003, o ruído deve ser medido pela NHO-01 ou pela NR-15, considerando toda a jornada; medição pontual não vale. O PPP deve indicar a norma.",
+  "onde_esta_a_divergencia": "Não há divergência: quatro regiões aplicam a tese. O cuidado é com o Tema 317 de 2025, que endureceu a exigência de indicar a norma."
+ }
+]

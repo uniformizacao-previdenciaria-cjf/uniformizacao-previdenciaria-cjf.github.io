@@ -1,0 +1,63 @@
+{
+ "TRF1": [
+  [
+   "IRDR",
+   "Lista oficial de IRDR do TRF1",
+   "https://app.trf1.jus.br/e-sisgab/file-export-pdf-irdr",
+   "dezembro de 2026",
+   "Cada incidente tem página própria no tribunal."
+  ]
+ ],
+ "TRF2": [
+  [
+   "IRDR",
+   "Lista oficial de IRDR do TRF2",
+   "https://static.trf2.jus.br/nas-internet/documento/consultas/precedentes/incidentes/controle-de-irdr-suscitados-2026-12-17.pdf",
+   "17/12/2026",
+   "Informa o assunto cadastrado, e não a questão."
+  ]
+ ],
+ "TRF3": [
+  [
+   "IRDR",
+   "Lista oficial de IRDR do TRF3",
+   "https://www.trf3.jus.br/documentos/nuge/DR/IRDR/IRDRparaINTERNET2026_12-18.pdf",
+   "18/12/2026",
+   "O IAC não consta dessa lista."
+  ]
+ ],
+ "TRF4": [
+  [
+   "IRDR",
+   "Lista oficial de IRDR do TRF4",
+   "https://www.trf4.jus.br/trf4/controlador.php?acao=irdr_listar",
+   "29/12/2026",
+   "Não se localizaram recusas nessa lista, o que aumenta a proporção de julgados."
+  ],
+  [
+   "IAC",
+   "Lista oficial de IAC do TRF4",
+   "https://www.trf4.jus.br/trf4/controlador.php?acao=iac_listar",
+   "25/11/2026",
+   ""
+  ]
+ ],
+ "TRF5": [
+  [
+   "IRDR",
+   "Página oficial de IRDR e IAC do TRF5",
+   "https://www.trf5.jus.br/index.php/nugepnac/irdr-e-iac",
+   "06/05/2024",
+   "Levantamento do tribunal, com acréscimos de buscas posteriores."
+  ]
+ ],
+ "TRF6": [
+  [
+   "IRDR",
+   "Página de IRDR e IAC do TRF6",
+   "https://portal.trf6.jus.br/irdr-e-iac/",
+   "dezembro de 2026",
+   "A página ainda não traz a lista. Os dados vêm da base de jurisprudência."
+  ]
+ ]
+}

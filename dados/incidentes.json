@@ -1,0 +1,981 @@
+[
+ {
+  "trf": "TRF1",
+  "especie": "IRDR",
+  "numero": "9",
+  "questao": "Tempo especial por óleo mineral e solventes organoclorados",
+  "situacao": "Cancelado, remetido ao TRF6",
+  "grupo_situacao": "Cancelado",
+  "tema": "Tempo especial"
+ },
+ {
+  "trf": "TRF1",
+  "especie": "IRDR",
+  "numero": "14",
+  "questao": "Aposentadoria especial e eficácia do EPI informada no PPP",
+  "situacao": "Cancelado, remetido à Turma Regional de Uniformização",
+  "grupo_situacao": "Cancelado",
+  "tema": "Tempo especial"
+ },
+ {
+  "trf": "TRF1",
+  "especie": "IRDR",
+  "numero": "21",
+  "questao": "Tratamento processual do início de prova material para cômputo de tempo rural",
+  "situacao": "Não admitido",
+  "grupo_situacao": "Não admitido",
+  "tema": "Prova do trabalho rural",
+  "motivo": "Exigia exame de fatos, sem risco demonstrado de decisões conflitantes. A resolução do CJF que se atacava foi revogada.",
+  "mt": [
+   "fato",
+   "rep",
+   "obj"
+  ]
+ },
+ {
+  "trf": "TRF1",
+  "especie": "IRDR",
+  "numero": "25",
+  "questao": "Aposentadoria por tempo de contribuição do professor sem fator previdenciário",
+  "situacao": "Não admitido",
+  "grupo_situacao": "Não admitido",
+  "tema": "Mérito previdenciário sem tese regional"
+ },
+ {
+  "trf": "TRF1",
+  "especie": "IRDR",
+  "numero": "36",
+  "questao": "Pensão por morte a filho inválido",
+  "situacao": "Não admitido",
+  "grupo_situacao": "Não admitido",
+  "tema": "Mérito previdenciário"
+ },
+ {
+  "trf": "TRF1",
+  "especie": "IRDR",
+  "numero": "44",
+  "questao": "Tempo especial: aferição do ruído pela NR-15, PPP e dosimetria",
+  "situacao": "Indeferido de plano; o recurso foi remetido ao TRF6 (IRDR 5)",
+  "grupo_situacao": "Cancelado",
+  "tema": "Ruído, Temas 174 e 317/TNU"
+ },
+ {
+  "trf": "TRF1",
+  "especie": "IRDR",
+  "numero": "50",
+  "questao": "Natureza jurídica do auxílio emergencial",
+  "situacao": "Não admitido",
+  "grupo_situacao": "Não admitido",
+  "tema": "Matéria lateral",
+  "motivo": "Perda do objeto.",
+  "mt": [
+   "obj"
+  ]
+ },
+ {
+  "trf": "TRF1",
+  "especie": "IRDR",
+  "numero": "64",
+  "questao": "Competência dos JEFs para auxílio emergencial (conflitos JEF x vara na SJPA)",
+  "situacao": "Transitado em julgado",
+  "grupo_situacao": "Julgado",
+  "tema": "Competência JEF x vara"
+ },
+ {
+  "trf": "TRF1",
+  "especie": "IRDR",
+  "numero": "69",
+  "questao": "Validade do art. 101 III da Lei 8.213/1991",
+  "situacao": "Não admitido",
+  "grupo_situacao": "Não admitido",
+  "tema": "Mérito previdenciário sem tese regional",
+  "motivo": "A resposta varia conforme a prova de cada caso. A repetição não foi demonstrada, e a causa de origem já tinha sido julgada.",
+  "mt": [
+   "fato",
+   "rep",
+   "pend"
+  ]
+ },
+ {
+  "trf": "TRF1",
+  "especie": "IRDR",
+  "numero": "78",
+  "questao": "Honorários contratuais de 30% em demandas previdenciárias",
+  "situacao": "Aguardando admissão",
+  "grupo_situacao": "Aguardando admissão",
+  "tema": "Processo previdenciário"
+ },
+ {
+  "trf": "TRF1",
+  "especie": "IRDR",
+  "numero": "81",
+  "questao": "Efeitos prescricionais no seguro-defeso",
+  "situacao": "Acórdão publicado",
+  "grupo_situacao": "Julgado",
+  "tema": "Matéria lateral",
+  "processo": "1050144-87.2023.4.01.0000"
+ },
+ {
+  "trf": "TRF1",
+  "especie": "IRDR",
+  "numero": "82",
+  "questao": "Salário-maternidade: prova do desemprego involuntário",
+  "situacao": "Não admitido",
+  "grupo_situacao": "Não admitido",
+  "tema": "Mérito previdenciário",
+  "motivo": "O processo corria no Juizado, a TNU já tem orientação (Tema 19 e Súmula 27) e o pedido discutia a leitura da prova.",
+  "mt": [
+   "fato"
+  ]
+ },
+ {
+  "trf": "TRF1",
+  "especie": "IRDR",
+  "numero": "83",
+  "questao": "Seguro-defeso e exigência do REAP",
+  "situacao": "Cancelado, remetido à Turma Regional de Uniformização",
+  "grupo_situacao": "Cancelado",
+  "tema": "Relação entre tribunal e juizados"
+ },
+ {
+  "trf": "TRF1",
+  "especie": "IRDR",
+  "numero": "84",
+  "questao": "Revisão de decisão da 3ª Turma Recursal da Bahia",
+  "situacao": "Não admitido",
+  "grupo_situacao": "Não admitido",
+  "tema": "Relação Turma Recursal x Tribunal",
+  "motivo": "O processo corria no Juizado, e o pedido discutia a leitura da prova.",
+  "mt": [
+   "fato"
+  ]
+ },
+ {
+  "trf": "TRF1",
+  "especie": "IRDR",
+  "numero": "87",
+  "questao": "Descaracterização da condição de trabalhador em regime de economia familiar",
+  "situacao": "Não admitido",
+  "grupo_situacao": "Não admitido",
+  "tema": "Prova do trabalho rural"
+ },
+ {
+  "trf": "TRF1",
+  "especie": "IRDR",
+  "numero": "91",
+  "questao": "Astreintes contra o INSS",
+  "situacao": "Aguardando admissão, com baixa registrada em 05/11/2025",
+  "grupo_situacao": "Aguardando admissão",
+  "tema": "Processo previdenciário"
+ },
+ {
+  "trf": "TRF1",
+  "especie": "IRDR",
+  "numero": "92",
+  "questao": "Validade do PPP sem carimbo ou assinatura da empresa",
+  "situacao": "Aguardando admissão",
+  "grupo_situacao": "Aguardando admissão",
+  "tema": "Tempo especial"
+ },
+ {
+  "trf": "TRF1",
+  "especie": "IRDR",
+  "numero": "107",
+  "questao": "Coisa julgada na improcedência por insuficiência de provas",
+  "situacao": "Aguardando admissão",
+  "grupo_situacao": "Aguardando admissão",
+  "tema": "Coisa julgada"
+ },
+ {
+  "trf": "TRF2",
+  "especie": "IRDR",
+  "numero": "3",
+  "questao": "Assunto cadastrado: reajustes e renda mensal inicial (0008457-67.2016)",
+  "situacao": "Não admitido",
+  "grupo_situacao": "Não admitido",
+  "tema": "Cálculo do benefício",
+  "processo": "0008457-67.2016.4.02.0000"
+ },
+ {
+  "trf": "TRF2",
+  "especie": "IRDR",
+  "numero": "4",
+  "questao": "Assunto cadastrado: reajustes e renda mensal inicial (0008799-78.2016)",
+  "situacao": "Não admitido",
+  "grupo_situacao": "Não admitido",
+  "tema": "Cálculo do benefício",
+  "processo": "0008799-78.2016.4.02.0000"
+ },
+ {
+  "trf": "TRF2",
+  "especie": "IRDR",
+  "numero": "5",
+  "questao": "Assunto cadastrado: reajustes e renda mensal inicial (0008459-37.2016)",
+  "situacao": "Não admitido",
+  "grupo_situacao": "Não admitido",
+  "tema": "Cálculo do benefício",
+  "processo": "0008459-37.2016.4.02.0000"
+ },
+ {
+  "trf": "TRF2",
+  "especie": "IRDR",
+  "numero": "6",
+  "questao": "Assunto cadastrado: reajustes e renda mensal inicial (0008458-52.2016)",
+  "situacao": "Não admitido",
+  "grupo_situacao": "Não admitido",
+  "tema": "Cálculo do benefício",
+  "processo": "0008458-52.2016.4.02.0000"
+ },
+ {
+  "trf": "TRF2",
+  "especie": "IRDR",
+  "numero": "7",
+  "questao": "Assunto cadastrado: reajustes e renda mensal inicial (0008794-56.2016)",
+  "situacao": "Não admitido",
+  "grupo_situacao": "Não admitido",
+  "tema": "Cálculo do benefício",
+  "processo": "0008794-56.2016.4.02.0000"
+ },
+ {
+  "trf": "TRF2",
+  "especie": "IRDR",
+  "numero": "9",
+  "questao": "Assunto cadastrado: auxílio-acidente (0005215-66.2017)",
+  "situacao": "Não admitido",
+  "grupo_situacao": "Não admitido",
+  "tema": "Mérito previdenciário",
+  "processo": "0005215-66.2017.4.02.0000"
+ },
+ {
+  "trf": "TRF2",
+  "especie": "IRDR",
+  "numero": "11",
+  "questao": "Assunto cadastrado: reajustes e renda mensal inicial (0005462-47.2017)",
+  "situacao": "Não admitido",
+  "grupo_situacao": "Não admitido",
+  "tema": "Cálculo do benefício",
+  "processo": "0005462-47.2017.4.02.0000"
+ },
+ {
+  "trf": "TRF2",
+  "especie": "IRDR",
+  "numero": "15",
+  "questao": "Assunto cadastrado: reajustes e renda mensal inicial (0100451-45.2017)",
+  "situacao": "Não admitido",
+  "grupo_situacao": "Não admitido",
+  "tema": "Cálculo do benefício",
+  "processo": "0100451-45.2017.4.02.0000"
+ },
+ {
+  "trf": "TRF2",
+  "especie": "IRDR",
+  "numero": "28",
+  "questao": "Assunto cadastrado: pensão por morte (0005490-78.2018)",
+  "situacao": "Não admitido",
+  "grupo_situacao": "Não admitido",
+  "tema": "Mérito previdenciário",
+  "processo": "0005490-78.2018.4.02.0000"
+ },
+ {
+  "trf": "TRF2",
+  "especie": "IRDR",
+  "numero": "31",
+  "questao": "Assunto cadastrado: benefícios em espécie (0100862-54.2018)",
+  "situacao": "Não admitido",
+  "grupo_situacao": "Não admitido",
+  "tema": "Mérito previdenciário",
+  "processo": "0100862-54.2018.4.02.0000"
+ },
+ {
+  "trf": "TRF2",
+  "especie": "IRDR",
+  "numero": "37",
+  "questao": "Assunto cadastrado: pensão por morte (0002396-88.2019)",
+  "situacao": "Não admitido",
+  "grupo_situacao": "Não admitido",
+  "tema": "Mérito previdenciário",
+  "motivo": "A causa de origem não estava pendente de julgamento.",
+  "mt": [
+   "pend"
+  ],
+  "processo": "0002396-88.2019.4.02.0000"
+ },
+ {
+  "trf": "TRF2",
+  "especie": "IRDR",
+  "numero": "52",
+  "questao": "Competência para o mandado de segurança contra a demora do INSS (5005875-67.2020)",
+  "situacao": "Não admitido",
+  "grupo_situacao": "Não admitido",
+  "tema": "Mérito previdenciário",
+  "motivo": "A divergência estava no modo de ler os fatos e os pedidos. O Órgão Especial já havia recusado IRDR igual. Decisão por maioria.",
+  "mt": [
+   "fato"
+  ],
+  "processo": "5005875-67.2020.4.02.0000"
+ },
+ {
+  "trf": "TRF2",
+  "especie": "IRDR",
+  "numero": "53",
+  "questao": "Assunto cadastrado: benefício assistencial (5005876-52.2020)",
+  "situacao": "Cancelado",
+  "grupo_situacao": "Cancelado",
+  "tema": "Mérito previdenciário",
+  "processo": "5005876-52.2020.4.02.0000"
+ },
+ {
+  "trf": "TRF2",
+  "especie": "IRDR",
+  "numero": "56",
+  "questao": "Assunto cadastrado: auxílio-reclusão (5005900-80.2020)",
+  "situacao": "Cancelado",
+  "grupo_situacao": "Cancelado",
+  "tema": "Mérito previdenciário",
+  "processo": "5005900-80.2020.4.02.0000"
+ },
+ {
+  "trf": "TRF2",
+  "especie": "IRDR",
+  "numero": "81",
+  "questao": "Prescrição na execução individual da ação civil pública do IRSM (5016294-49.2020)",
+  "situacao": "Não admitido",
+  "grupo_situacao": "Não admitido",
+  "tema": "Cálculo do benefício",
+  "motivo": "Requisitos considerados não preenchidos, embora houvesse julgados divergentes.",
+  "mt": [
+   "rep"
+  ],
+  "processo": "5016294-49.2020.4.02.0000"
+ },
+ {
+  "trf": "TRF2",
+  "especie": "IRDR",
+  "numero": "92",
+  "questao": "Assunto cadastrado: pensão por morte (5001470-17.2022)",
+  "situacao": "Não admitido",
+  "grupo_situacao": "Não admitido",
+  "tema": "Mérito previdenciário",
+  "motivo": "A apelação já tinha sido julgada quando o incidente foi suscitado.",
+  "mt": [
+   "pend"
+  ],
+  "processo": "5001470-17.2022.4.02.0000"
+ },
+ {
+  "trf": "TRF2",
+  "especie": "IRDR",
+  "numero": "105",
+  "questao": "PPP emitido por sindicato de trabalhadores portuários (5001198-52.2024)",
+  "situacao": "Não admitido",
+  "grupo_situacao": "Não admitido",
+  "tema": "Tempo especial",
+  "motivo": "Os acórdãos apontados como divergentes não discutiam a questão e já estavam encerrados. Havia sinais de uso como novo recurso.",
+  "mt": [
+   "rep"
+  ],
+  "processo": "5001198-52.2024.4.02.0000"
+ },
+ {
+  "trf": "TRF2",
+  "especie": "IRDR",
+  "numero": "107",
+  "questao": "PPP emitido por sindicato ou por órgão gestor de mão de obra (5011563-68.2024)",
+  "situacao": "Não admitido",
+  "grupo_situacao": "Não admitido",
+  "tema": "Tempo especial",
+  "motivo": "Os acórdãos apontados não enfrentavam a tese, não havia processos pendentes e a apelação de origem já estava julgada.",
+  "mt": [
+   "rep",
+   "pend"
+  ],
+  "processo": "5011563-68.2024.4.02.0000"
+ },
+ {
+  "trf": "TRF2",
+  "especie": "IRDR",
+  "numero": "115",
+  "questao": "Assunto cadastrado: aposentadoria especial (5003153-50.2026)",
+  "situacao": "Suscitado em março de 2026",
+  "grupo_situacao": "Aguardando admissão",
+  "tema": "Tempo especial",
+  "processo": "5003153-50.2026.4.02.0000"
+ },
+ {
+  "trf": "TRF2",
+  "especie": "IRDR",
+  "numero": "116",
+  "questao": "Assunto cadastrado: aposentadoria especial (5003158-72.2026)",
+  "situacao": "Suscitado em março de 2026",
+  "grupo_situacao": "Aguardando admissão",
+  "tema": "Tempo especial",
+  "processo": "5003158-72.2026.4.02.0000"
+ },
+ {
+  "trf": "TRF2",
+  "especie": "IRDR",
+  "numero": "117",
+  "questao": "Assunto cadastrado: aposentadoria especial (5003652-34.2026)",
+  "situacao": "Cancelado",
+  "grupo_situacao": "Cancelado",
+  "tema": "Tempo especial",
+  "processo": "5003652-34.2026.4.02.0000"
+ },
+ {
+  "trf": "TRF3",
+  "especie": "IRDR",
+  "numero": "0000055-62.2019",
+  "questao": "Base de cálculo dos honorários e Súmula 111 do STJ",
+  "situacao": "Não admitido",
+  "grupo_situacao": "Não admitido",
+  "tema": "Processo previdenciário",
+  "processo": "0000055-62.2019.4.03.0000"
+ },
+ {
+  "trf": "TRF3",
+  "especie": "IRDR",
+  "numero": "0000269-87.2018",
+  "questao": "Divisor mínimo do art. 3º da Lei 9.876/1999",
+  "situacao": "Não admitido",
+  "grupo_situacao": "Não admitido",
+  "tema": "Cálculo do benefício",
+  "processo": "0000269-87.2018.4.03.0000"
+ },
+ {
+  "trf": "TRF3",
+  "especie": "IRDR",
+  "numero": "0000291-48.2018",
+  "questao": "Litispendência e coisa julgada em atividade rural",
+  "situacao": "Não admitido",
+  "grupo_situacao": "Não admitido",
+  "tema": "Coisa julgada",
+  "motivo": "A repetição de processos não foi demonstrada.",
+  "mt": [
+   "rep"
+  ],
+  "processo": "0000291-48.2018.4.03.0000"
+ },
+ {
+  "trf": "TRF3",
+  "especie": "IRDR",
+  "numero": "0002477-78.2017",
+  "questao": "Perícia técnica para provar insalubridade em indústrias de calçados",
+  "situacao": "Não admitido",
+  "grupo_situacao": "Não admitido",
+  "tema": "Tempo especial",
+  "processo": "0002477-78.2017.4.03.0000"
+ },
+ {
+  "trf": "TRF3",
+  "especie": "IRDR",
+  "numero": "0002478-63.2017",
+  "questao": "Perícia técnica para provar insalubridade em indústrias de calçados (mesma questão)",
+  "situacao": "Não admitido",
+  "grupo_situacao": "Não admitido",
+  "tema": "Tempo especial",
+  "processo": "0002478-63.2017.4.03.0000"
+ },
+ {
+  "trf": "TRF3",
+  "especie": "IRDR",
+  "numero": "0004063-53.2017",
+  "questao": "Qualidade de segurado quando a doença surge durante a filiação",
+  "situacao": "Não admitido",
+  "grupo_situacao": "Não admitido",
+  "tema": "Mérito previdenciário",
+  "motivo": "Exigia exame do conjunto da prova e das condições pessoais do segurado.",
+  "mt": [
+   "fato"
+  ],
+  "processo": "0004063-53.2017.4.03.0000"
+ },
+ {
+  "trf": "TRF3",
+  "especie": "IRDR",
+  "numero": "5000147-17.2021",
+  "questao": "Aposentadoria especial: EPI e câmara fria",
+  "situacao": "Não admitido",
+  "grupo_situacao": "Não admitido",
+  "tema": "Tempo especial",
+  "processo": "5000147-17.2021.4.03.9301"
+ },
+ {
+  "trf": "TRF3",
+  "especie": "IRDR",
+  "numero": "5009461-12.2025",
+  "questao": "Regra definitiva do art. 29 da Lei 8.213/1991 quando mais favorável",
+  "situacao": "Não admitido",
+  "grupo_situacao": "Não admitido",
+  "tema": "Cálculo do benefício",
+  "processo": "5009461-12.2025.4.03.0000"
+ },
+ {
+  "trf": "TRF3",
+  "especie": "IRDR",
+  "numero": "5011093-83.2019",
+  "questao": "Cálculo do fator previdenciário",
+  "situacao": "Não admitido",
+  "grupo_situacao": "Não admitido",
+  "tema": "Cálculo do benefício",
+  "processo": "5011093-83.2019.4.03.0000"
+ },
+ {
+  "trf": "TRF3",
+  "especie": "IRDR",
+  "numero": "5013251-04.2025",
+  "questao": "Renúncia à aposentadoria para obter benefício mais vantajoso",
+  "situacao": "Não admitido",
+  "grupo_situacao": "Não admitido",
+  "tema": "Mérito previdenciário",
+  "processo": "5013251-04.2025.4.03.0000"
+ },
+ {
+  "trf": "TRF3",
+  "especie": "IRDR",
+  "numero": "5013480-37.2020",
+  "questao": "Legitimidade da pensionista para revisar a renda inicial",
+  "situacao": "Não admitido",
+  "grupo_situacao": "Não admitido",
+  "tema": "Processo previdenciário",
+  "motivo": "O STJ havia afetado o Tema 1.057, sobre a mesma questão.",
+  "mt": [
+   "sup"
+  ],
+  "processo": "5013480-37.2020.4.03.0000"
+ },
+ {
+  "trf": "TRF3",
+  "especie": "IRDR",
+  "numero": "5019589-33.2021",
+  "questao": "IRSM de fevereiro de 1994 em aposentadoria por idade",
+  "situacao": "Não admitido",
+  "grupo_situacao": "Não admitido",
+  "tema": "Cálculo do benefício",
+  "motivo": "As turmas já convergiam, e o STJ tinha decidido a questão no Tema 1.057.",
+  "mt": [
+   "rep",
+   "sup"
+  ],
+  "processo": "5019589-33.2021.4.03.0000"
+ },
+ {
+  "trf": "TRF3",
+  "especie": "IRDR",
+  "numero": "5020148-82.2024",
+  "questao": "Tolueno e xileno: avaliação qualitativa ou quantitativa",
+  "situacao": "Não admitido",
+  "grupo_situacao": "Não admitido",
+  "tema": "Tempo especial",
+  "motivo": "A apelação de origem já tinha sido julgada, e só pendiam embargos de declaração. O mérito não foi examinado.",
+  "mt": [
+   "pend"
+  ],
+  "processo": "5020148-82.2024.4.03.0000"
+ },
+ {
+  "trf": "TRF3",
+  "especie": "IRDR",
+  "numero": "5022820-39.2019",
+  "questao": "Readequação aos tetos de benefícios anteriores à Constituição",
+  "situacao": "Sobrestado (Tema 1.140/STJ)",
+  "grupo_situacao": "Sobrestado",
+  "tema": "Cálculo do benefício",
+  "processo": "5022820-39.2019.4.03.0000"
+ },
+ {
+  "trf": "TRF3",
+  "especie": "IRDR",
+  "numero": "5028925-32.2019",
+  "questao": "Restabelecimento de aposentadoria por invalidez",
+  "situacao": "Não admitido",
+  "grupo_situacao": "Não admitido",
+  "tema": "Mérito previdenciário",
+  "processo": "5028925-32.2019.4.03.0000"
+ },
+ {
+  "trf": "TRF3",
+  "especie": "IRDR",
+  "numero": "5031417-26.2021",
+  "questao": "Critério econômico do auxílio-reclusão",
+  "situacao": "Não admitido",
+  "grupo_situacao": "Não admitido",
+  "tema": "Mérito previdenciário",
+  "motivo": "A causa de origem já tinha transitado em julgado, e a resposta dependia do caso concreto.",
+  "mt": [
+   "pend",
+   "fato"
+  ],
+  "processo": "5031417-26.2021.4.03.0000"
+ },
+ {
+  "trf": "TRF3",
+  "especie": "IRDR",
+  "numero": "5032192-70.2023",
+  "questao": "Data de início da incapacidade anterior ao laudo",
+  "situacao": "Não admitido",
+  "grupo_situacao": "Não admitido",
+  "tema": "Prova",
+  "motivo": "A apelação de origem já tinha sido julgada, e a data da incapacidade depende da prova de cada processo.",
+  "mt": [
+   "pend",
+   "fato"
+  ],
+  "processo": "5032192-70.2023.4.03.0000"
+ },
+ {
+  "trf": "TRF3",
+  "especie": "IRDR",
+  "numero": "5032662-43.2019",
+  "questao": "Pensão por morte e doença mental congênita",
+  "situacao": "Não admitido",
+  "grupo_situacao": "Não admitido",
+  "tema": "Mérito previdenciário",
+  "processo": "5032662-43.2019.4.03.0000"
+ },
+ {
+  "trf": "TRF3",
+  "especie": "IRDR",
+  "numero": "5036777-63.2026",
+  "questao": "Tempo especial: uso de laudo judicial de outro processo como prova emprestada, sobretudo quando o PPP é omisso, genérico ou contraditório",
+  "situacao": "Suscitado, aguardando admissão",
+  "grupo_situacao": "Aguardando admissão",
+  "tema": "Tempo especial",
+  "processo": "5036777-63.2026.4.03.0000"
+ },
+ {
+  "trf": "TRF3",
+  "especie": "IAC",
+  "numero": "8",
+  "questao": "Novo julgamento pela turma de origem com reconhecimento de período",
+  "situacao": "Não admitido",
+  "grupo_situacao": "Não admitido",
+  "tema": "Processo previdenciário"
+ },
+ {
+  "trf": "TRF4",
+  "especie": "IRDR",
+  "numero": "2",
+  "questao": "Parcelas vincendas no valor da causa e renúncia para competência dos JEFs",
+  "situacao": "Transitado em julgado",
+  "grupo_situacao": "Julgado",
+  "tema": "Competência JEF x vara",
+  "processo": "5033207-91.2016.4.04.0000"
+ },
+ {
+  "trf": "TRF4",
+  "especie": "IRDR",
+  "numero": "8",
+  "questao": "Cômputo de período como tempo de serviço especial",
+  "situacao": "Transitado em julgado",
+  "grupo_situacao": "Julgado",
+  "tema": "Tempo especial",
+  "processo": "5017896-60.2016.4.04.0000"
+ },
+ {
+  "trf": "TRF4",
+  "especie": "IRDR",
+  "numero": "12",
+  "questao": "Renda per capita inferior a 1/4 do salário mínimo: presunção absoluta ou relativa",
+  "situacao": "Transitado em julgado",
+  "grupo_situacao": "Julgado",
+  "tema": "Diverge do Tema 122/TNU",
+  "processo": "5013036-79.2017.4.04.0000"
+ },
+ {
+  "trf": "TRF4",
+  "especie": "IRDR",
+  "numero": "14",
+  "questao": "Desconto de benefícios inacumuláveis",
+  "situacao": "Transitado em julgado",
+  "grupo_situacao": "Julgado",
+  "tema": "Processo previdenciário",
+  "processo": "5023872-14.2017.4.04.0000"
+ },
+ {
+  "trf": "TRF4",
+  "especie": "IRDR",
+  "numero": "15",
+  "questao": "Prova da eficácia do EPI e neutralização do agente nocivo",
+  "situacao": "Transitado em julgado",
+  "grupo_situacao": "Julgado",
+  "tema": "Tensão com o Tema 213/TNU",
+  "processo": "5054341-77.2016.4.04.0000"
+ },
+ {
+  "trf": "TRF4",
+  "especie": "IRDR",
+  "numero": "17",
+  "questao": "Dispensa de prova testemunhal em juízo quando houve justificação administrativa (rural)",
+  "situacao": "Transitado em julgado",
+  "grupo_situacao": "Julgado",
+  "tema": "Prova do trabalho rural",
+  "processo": "5045418-62.2016.4.04.0000"
+ },
+ {
+  "trf": "TRF4",
+  "especie": "IRDR",
+  "numero": "21",
+  "questao": "Início de prova material do trabalho rural",
+  "situacao": "Transitado em julgado",
+  "grupo_situacao": "Julgado",
+  "tema": "Prova do trabalho rural",
+  "processo": "5032883-33.2018.4.04.0000"
+ },
+ {
+  "trf": "TRF4",
+  "especie": "IRDR",
+  "numero": "34",
+  "questao": "Cessão de créditos previdenciários",
+  "situacao": "Sobrestado (Tema 1.418/STJ)",
+  "grupo_situacao": "Sobrestado",
+  "tema": "Processo previdenciário",
+  "processo": "5023975-11.2023.4.04.0000"
+ },
+ {
+  "trf": "TRF4",
+  "especie": "IRDR",
+  "numero": "35",
+  "questao": "Auxílio-reclusão: prazo de 180 dias para filho menor de 16 anos",
+  "situacao": "Transitado em julgado",
+  "grupo_situacao": "Julgado",
+  "tema": "Absorvido pelo Tema 1.421/STJ",
+  "processo": "5044350-33.2023.4.04.0000"
+ },
+ {
+  "trf": "TRF4",
+  "especie": "IRDR",
+  "numero": "37",
+  "questao": "Auxílio-acidente ao contribuinte individual",
+  "situacao": "Acórdão publicado",
+  "grupo_situacao": "Julgado",
+  "tema": "Mérito previdenciário",
+  "processo": "5027228-70.2024.4.04.0000"
+ },
+ {
+  "trf": "TRF4",
+  "especie": "IAC",
+  "numero": "1",
+  "questao": "Interesse processual na revisão de benefício complementado por previdência complementar",
+  "situacao": "Transitado em julgado",
+  "grupo_situacao": "Julgado",
+  "tema": "Processo previdenciário",
+  "processo": "5051417-59.2017.4.04.0000"
+ },
+ {
+  "trf": "TRF4",
+  "especie": "IAC",
+  "numero": "2",
+  "questao": "Aplicação do art. 112 da Lei 8.213/1991",
+  "situacao": "Transitado em julgado",
+  "grupo_situacao": "Julgado",
+  "tema": "Processo previdenciário",
+  "processo": "5051425-36.2017.4.04.0000"
+ },
+ {
+  "trf": "TRF4",
+  "especie": "IAC",
+  "numero": "3",
+  "questao": "Alcance da implantação imediata de benefício",
+  "situacao": "Transitado em julgado",
+  "grupo_situacao": "Julgado",
+  "tema": "Processo previdenciário",
+  "processo": "5044256-14.2012.4.04.7100"
+ },
+ {
+  "trf": "TRF4",
+  "especie": "IAC",
+  "numero": "4",
+  "questao": "Reafirmação da DER com tempo posterior ao ajuizamento",
+  "situacao": "Transitado em julgado",
+  "grupo_situacao": "Julgado",
+  "tema": "Processo previdenciário",
+  "processo": "5007975-25.2013.4.04.7003"
+ },
+ {
+  "trf": "TRF4",
+  "especie": "IAC",
+  "numero": "5",
+  "questao": "Caráter especial das atividades de cobrador",
+  "situacao": "Sobrestado por tema do STJ",
+  "grupo_situacao": "Sobrestado",
+  "tema": "Tempo especial",
+  "processo": "5033888-90.2018.4.04.0000"
+ },
+ {
+  "trf": "TRF4",
+  "especie": "IAC",
+  "numero": "6",
+  "questao": "Alterações no teto dos benefícios",
+  "situacao": "Sobrestado (Tema 1.140/STJ)",
+  "grupo_situacao": "Sobrestado",
+  "tema": "Mérito previdenciário",
+  "processo": "5037799-76.2019.4.04.0000"
+ },
+ {
+  "trf": "TRF4",
+  "especie": "IAC",
+  "numero": "9",
+  "questao": "Dano moral no valor da causa para definir a competência",
+  "situacao": "Transitado em julgado",
+  "grupo_situacao": "Julgado",
+  "tema": "Competência JEF x vara",
+  "processo": "5050013-65.2020.4.04.0000"
+ },
+ {
+  "trf": "TRF4",
+  "especie": "IAC",
+  "numero": "11",
+  "questao": "Pedido administrativo de revisão do ato de concessão",
+  "situacao": "Acórdão publicado",
+  "grupo_situacao": "Julgado",
+  "tema": "Superado pelo Tema 1.370/STJ (03/12/2026), segundo a AGU",
+  "processo": "5031598-97.2021.4.04.0000"
+ },
+ {
+  "trf": "TRF4",
+  "especie": "IAC",
+  "numero": "14",
+  "questao": "Natureza jurídica da indenização do período rural posterior",
+  "situacao": "Suscitado",
+  "grupo_situacao": "Aguardando admissão",
+  "tema": "Prova do trabalho rural"
+ },
+ {
+  "trf": "TRF4",
+  "especie": "IAC",
+  "numero": "15",
+  "questao": "Competência para ação de procedimento comum",
+  "situacao": "Suscitado",
+  "grupo_situacao": "Aguardando admissão",
+  "tema": "Competência JEF x vara"
+ },
+ {
+  "trf": "TRF6",
+  "especie": "IRDR",
+  "numero": "1",
+  "questao": "Competência JEF x vara quando a perícia de condições de trabalho é necessária para tempo especial",
+  "situacao": "Transitado em julgado",
+  "grupo_situacao": "Julgado",
+  "tema": "Competência JEF x vara"
+ },
+ {
+  "trf": "TRF6",
+  "especie": "IRDR",
+  "numero": "4",
+  "questao": "Demora do INSS na análise de requerimentos",
+  "situacao": "Não admitido",
+  "grupo_situacao": "Não admitido",
+  "tema": "Processo previdenciário"
+ },
+ {
+  "trf": "TRF6",
+  "especie": "IRDR",
+  "numero": "5",
+  "questao": "Metodologia de aferição do ruído (1035311-69.2020, vindo do TRF1, onde era o IRDR 44)",
+  "situacao": "Não admitido",
+  "grupo_situacao": "Não admitido",
+  "tema": "Temas 174 e 317/TNU",
+  "motivo": "O IRDR não serve para divergência entre Turmas Recursais e tribunal, que têm sistemas próprios de uniformização. Também faltava processo pendente no tribunal (1ª Seção, 18/08/2026).",
+  "mt": [
+   "sist",
+   "pend"
+  ],
+  "processo": "1035311-69.2020.4.01.0000"
+ },
+ {
+  "trf": "TRF6",
+  "especie": "IRDR",
+  "numero": "9",
+  "questao": "Mesma questão do IRDR 1 (competência por perícia de tempo especial)",
+  "situacao": "Não admitido",
+  "grupo_situacao": "Não admitido",
+  "tema": "Competência JEF x vara",
+  "motivo": "O IRDR 1 já havia pacificado a questão, e faltavam processos representativos.",
+  "mt": [
+   "reg"
+  ]
+ },
+ {
+  "trf": "TRF6",
+  "especie": "IRDR",
+  "numero": "11",
+  "questao": "Tempo especial por agentes oleosos",
+  "situacao": "Não admitido",
+  "grupo_situacao": "Não admitido",
+  "tema": "Tema 298/TNU",
+  "motivo": "O STJ havia afetado o Tema 1.090, já julgado. A questão voltou em 2026, em IRDR admitido.",
+  "mt": [
+   "sup"
+  ]
+ },
+ {
+  "trf": "TRF5",
+  "especie": "IRDR",
+  "numero": "0804985-07.2015",
+  "questao": "Fator previdenciário na aposentadoria do professor",
+  "situacao": "Julgado em 07/07/2017, com trânsito em 08/11/2021",
+  "grupo_situacao": "Julgado",
+  "tema": "Cálculo do benefício"
+ },
+ {
+  "trf": "TRF5",
+  "especie": "IRDR",
+  "numero": "0800603-34.2018",
+  "questao": "Pensão por morte a filho maior de 21 anos com deficiência mental",
+  "situacao": "Não conhecido, por perda do objeto",
+  "grupo_situacao": "Não admitido",
+  "tema": "Mérito previdenciário",
+  "motivo": "Perda do objeto.",
+  "mt": [
+   "obj"
+  ]
+ },
+ {
+  "trf": "TRF5",
+  "especie": "IRDR",
+  "numero": "0806182-55.2021",
+  "questao": "Competência do Juizado para anular ato administrativo",
+  "situacao": "Não admitido em 2022",
+  "grupo_situacao": "Não admitido",
+  "tema": "Competência JEF x vara",
+  "motivo": "Nove ações não demonstram repetição, e não havia causa pendente no tribunal.",
+  "mt": [
+   "rep",
+   "pend"
+  ]
+ },
+ {
+  "trf": "TRF5",
+  "especie": "IRDR",
+  "numero": "0808688-67.2022",
+  "questao": "Valor da causa no Juizado quando há renúncia ao excedente",
+  "situacao": "Não admitido em 2022",
+  "grupo_situacao": "Não admitido",
+  "tema": "Competência JEF x vara",
+  "motivo": "Não foram juntadas decisões divergentes da região, e o STJ já tinha tese (Tema 1.030).",
+  "mt": [
+   "rep",
+   "sup"
+  ]
+ },
+ {
+  "trf": "TRF5",
+  "especie": "IRDR",
+  "numero": "0004091-49.2026",
+  "questao": "Validade do PPP sem assinatura do responsável técnico pelos registros ambientais",
+  "situacao": "Aguardando admissão (suscitado em 17/03/2026)",
+  "grupo_situacao": "Aguardando admissão",
+  "tema": "Tempo especial",
+  "processo": "0004091-49.2026.4.05.0000"
+ },
+ {
+  "trf": "TRF6",
+  "especie": "IRDR",
+  "numero": "6007141-51.2026",
+  "questao": "Hidrocarbonetos, óleos e graxas: menção genérica no PPP, composição química e EPI eficaz",
+  "situacao": "Admitido em 13/10/2026",
+  "grupo_situacao": "Em curso",
+  "tema": "Tema 298/TNU",
+  "processo": "6007141-51.2026.4.06.0000"
+ }
+]

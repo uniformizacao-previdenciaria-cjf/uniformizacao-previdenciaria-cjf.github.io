@@ -1,0 +1,62 @@
+{
+ "TRF1": {
+  "nome": "1ª Região",
+  "ufs": "AC, AM, AP, BA, DF, GO, MA, MT, PA, PI, RO, RR e TO",
+  "orgao": "1ª Seção",
+  "texto": "Julga a matéria previdenciária e os conflitos de competência a ela ligados. O Regimento dá às Seções os IRDR de sua matéria e à Corte Especial os que envolvem mais de uma Seção.",
+  "fonte": [
+   "Regimento Interno do TRF1, art. 357",
+   "https://www.trf1.jus.br/trf1/conteudo/files/RIweb.pdf"
+  ]
+ },
+ "TRF2": {
+  "nome": "2ª Região",
+  "ufs": "ES e RJ",
+  "orgao": "1ª Seção Especializada",
+  "texto": "Reúne a 1ª e a 2ª Turmas Especializadas. Julga as matérias penal, previdenciária e de propriedade intelectual.",
+  "fonte": [
+   "Regimento Interno do TRF2, art. 13, I (texto consolidado em 20/05/2026)",
+   "https://static.trf2.jus.br/nas-internet/documento/institucional/publicacoes/regimento-interno-consolidado-2026-05-20.pdf"
+  ]
+ },
+ "TRF3": {
+  "nome": "3ª Região",
+  "ufs": "MS e SP",
+  "orgao": "3ª Seção",
+  "texto": "Reúne os feitos de Previdência e Assistência Social, salvo os da 1ª Seção.",
+  "fonte": [
+   "Acórdão do TRF3 sobre a competência das Seções",
+   "https://web.trf3.jus.br/acordaos/Acordao/BuscarDocumentoPje/156443902"
+  ]
+ },
+ "TRF4": {
+  "nome": "4ª Região",
+  "ufs": "PR, RS e SC",
+  "orgao": "3ª Seção",
+  "texto": "Fixou o IRDR 12, o IRDR 35 e o IAC 9 e julga as reclamações que garantem essas teses.",
+  "fonte": [
+   "TRF4, Rcl 5014350-79.2025.4.04.0000, 3ª Seção, 23/10/2025",
+   "https://jurisprudencia.trf4.jus.br/eproc2trf4/externo_controlador.php?acao=jurisprudencia@jurisprudencia/download_inteiro_teor&id_jurisprudencia=41761340657377964289979166244"
+  ]
+ },
+ "TRF5": {
+  "nome": "5ª Região",
+  "ufs": "AL, CE, PB, PE, RN e SE",
+  "orgao": "Três Seções, sem divisão por matéria",
+  "texto": "As Seções são formadas por antiguidade e julgam conflitos de competência. Não há Seção só previdenciária. O convite alcança as três Presidências de Seção, e convém ouvir também a Presidência do Tribunal.",
+  "fonte": [
+   "Regimento Interno do TRF5",
+   "https://arquivos.trf5.jus.br/TRF5/Legislacao_Regimento_Interno/2024/11/13/20241113_E8A768_Regimento_Interno.PDF"
+  ]
+ },
+ "TRF6": {
+  "nome": "6ª Região",
+  "ufs": "MG",
+  "orgao": "1ª Seção",
+  "texto": "Julgou o IRDR 1, sobre competência e perícia complexa de tempo especial. Em outubro de 2026, admitiu IRDR sobre hidrocarbonetos, óleos e graxas.",
+  "fonte": [
+   "Nota Técnica 1/2024, Centro Local de Inteligência da SJMG",
+   "https://portal.trf6.jus.br/wp-content/uploads/2024/06/Nota_Tecnica-01-2024.pdf"
+  ]
+ }
+}

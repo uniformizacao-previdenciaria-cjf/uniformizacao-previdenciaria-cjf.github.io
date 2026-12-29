@@ -1,0 +1,90 @@
+[
+ [
+  "IRDR",
+  "Incidente de resolução de demandas repetitivas. O tribunal fixa tese sobre questão só de direito que se repete em muitos processos. A tese obriga a região, inclusive os juizados (arts. 976 a 987 do CPC)."
+ ],
+ [
+  "IAC",
+  "Incidente de assunção de competência. Serve para relevante questão de direito, com grande repercussão social e sem repetição em múltiplos processos, e também para prevenir ou compor divergência entre turmas (art. 947 do CPC)."
+ ],
+ [
+  "TNU",
+  "Turma Nacional de Uniformização. Unifica a interpretação da lei federal nos juizados especiais federais, só em direito material."
+ ],
+ [
+  "TRU",
+  "Turma Regional de Uniformização. Resolve divergências entre Turmas Recursais da mesma região."
+ ],
+ [
+  "PUIL",
+  "Pedido de uniformização de interpretação de lei federal, previsto no art. 14 da Lei 10.259/2001."
+ ],
+ [
+  "Causa-piloto",
+  "Processo concreto que o tribunal julga junto com o incidente. Sem ele, o acórdão só fixa a tese em abstrato, e contra essa parte não cabe recurso especial (REsp 1.798.374, Corte Especial)."
+ ],
+ [
+  "Dupla competência",
+  "Situação em que a mesma matéria previdenciária é julgada por dois sistemas: juizados, Turmas Recursais e TNU, de um lado; varas, tribunais e STJ, de outro."
+ ],
+ [
+  "Tese vinculante",
+  "Entendimento que juízes e tribunais devem seguir por força do art. 927 do CPC, como os temas do STF e do STJ e as teses de IRDR e IAC."
+ ],
+ [
+  "PPP",
+  "Perfil Profissiográfico Previdenciário. Documento da empresa que descreve as atividades do trabalhador e os agentes a que esteve exposto."
+ ],
+ [
+  "LTCAT",
+  "Laudo técnico das condições ambientais do trabalho, que serve de base ao PPP."
+ ],
+ [
+  "Tempo especial",
+  "Período de trabalho com exposição a agentes nocivos, que reduz o tempo exigido para a aposentadoria."
+ ],
+ [
+  "NEN",
+  "Nível de Exposição Normalizado. Média do ruído ponderada pelo tempo e ajustada à jornada de oito horas."
+ ],
+ [
+  "LINACH",
+  "Lista Nacional de Agentes Cancerígenos para Humanos."
+ ],
+ [
+  "BPC",
+  "Benefício de prestação continuada, de um salário mínimo, à pessoa idosa ou com deficiência em situação de miserabilidade."
+ ],
+ [
+  "Reclamação",
+  "Ação que garante a autoridade de decisões do tribunal, inclusive a aplicação de tese de IRDR ou IAC (art. 988 do CPC)."
+ ],
+ [
+  "Relevância",
+  "Filtro do recurso especial criado pela Emenda Constitucional 125/2022 e regulado pela Lei 15.484/2026. O STJ o utiliza para formar teses."
+ ],
+ [
+  "Recurso representativo da controvérsia",
+  "Recurso especial ou extraordinário que o presidente ou o vice-presidente do tribunal regional escolhe, com pelo menos outro, e envia ao STJ ou ao STF para julgamento como repetitivo. Os processos sobre a mesma questão ficam suspensos na região (art. 1.036, § 1º, do CPC)."
+ ],
+ [
+  "Recurso contra o IRDR",
+  "Do julgamento de mérito do IRDR cabe recurso especial ou extraordinário, com efeito suspensivo e repercussão geral presumida. A tese que o STJ ou o STF fixar vale em todo o país (art. 987 do CPC)."
+ ],
+ [
+  "Divergência vertical",
+  "Divergência entre a TNU, que uniformiza os Juizados, e o STJ ou o STF. Pode ser levada ao STJ por pedido de uniformização quando a TNU contraria súmula ou jurisprudência dominante daquele tribunal (art. 14, § 4º, da Lei 10.259/2001)."
+ ],
+ [
+  "Juizado Especial Federal",
+  "Parte da Justiça Federal que julga as causas de até 60 salários mínimos, com procedimento mais simples."
+ ],
+ [
+  "Vara comum",
+  "Onde começam as causas federais que não vão para o Juizado. O recurso é julgado pelo Tribunal Regional Federal."
+ ],
+ [
+  "Turma Recursal",
+  "Grupo de juízes que julga os recursos contra as decisões do Juizado."
+ ]
+]

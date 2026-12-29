@@ -1,0 +1,92 @@
+[
+ [
+  "Ruído",
+  "Que metodologia vale e o que o PPP precisa dizer",
+  "Tema 1.083/STJ (níveis variáveis); Temas 174 e 317/TNU",
+  "Se o PPP precisa citar a norma: cinco tribunais dispensam, a TNU exige e o TRF5 está dividido",
+  "NHO-01 e NR-15, Anexos 1 e 2",
+  "ruido-norma",
+  "aberta"
+ ],
+ [
+  "Agentes químicos",
+  "Avaliação qualitativa ou quantitativa e grau de especificação",
+  "Temas 170, 298 e 382/TNU",
+  "Se a menção genérica basta depois de 1997; tolueno e xileno",
+  "NR-15, Anexos 11 e 13; LINACH",
+  "hidrocarbonetos",
+  "aberta"
+ ],
+ [
+  "Inflamáveis",
+  "Risco inerente à função ou risco provado",
+  "Tema 157/TNU",
+  "Se a operação em posto é especial por si; efeito do Tema 1.209/STF",
+  "NR-16, Anexo 2",
+  "frentista",
+  "aberta"
+ ],
+ [
+  "Pressão atmosférica",
+  "Se a pressão reduzida a bordo é agente nocivo",
+  "Tema 337/TNU",
+  "Se o agente basta, com prova técnica",
+  "NR-15, Anexo 6",
+  "aeronauta",
+  "aberta"
+ ],
+ [
+  "Vibração",
+  "Quando a medição numérica é exigida",
+  "PUIL da TNU; Tema 1.307/STJ (penosidade)",
+  "Se a medição é exigida entre 06/03/1997 e 13/08/2014",
+  "NHO-09; NR-15, Anexo 8; Portaria MTE 1.297/2014",
+  "vibracao",
+  "aberta"
+ ],
+ [
+  "Eletricidade",
+  "Se a periculosidade subsiste depois de 1997",
+  "Temas 159 e 210/TNU",
+  "Aguarda o Tema 1.475/STJ",
+  "Decreto 2.172/1997; tensão acima de 250 volts",
+  "eletricidade",
+  "espera"
+ ],
+ [
+  "EPI",
+  "Prova da eficácia e quem deve produzi-la",
+  "Tema 1.090/STJ; Tema 213/TNU; IRDR 15/TRF4",
+  "Ajustar as teses regionais e da TNU à do STJ",
+  "Anotações do PPP e certificado de aprovação",
+  "epi",
+  "tese"
+ ],
+ [
+  "Agentes biológicos",
+  "Risco de contaminação e alcance do EPI",
+  "Temas 205, 211, 238 e 383/TNU",
+  "Cotejar o Tema 383 com as seis regiões",
+  "NR-15, Anexo 14",
+  null,
+  "confirmar"
+ ],
+ [
+  "Calor",
+  "Dados técnicos que o PPP precisa trazer",
+  "Tema 323/TNU",
+  "Cotejar com as seis regiões",
+  "NR-15, Anexo 3; NHO-06",
+  null,
+  "confirmar"
+ ],
+ [
+  "Responsável técnico",
+  "Validade do PPP sem responsável em todo o período",
+  "Tema 208/TNU",
+  "Se a falta invalida o PPP: a TNU e quatro tribunais exigem a indicação ou prova que a supra, e o TRF4 e o TRF5 estão divididos",
+  "LTCAT e PPP",
+  "ppp-responsavel",
+  "aberta"
+ ]
+]

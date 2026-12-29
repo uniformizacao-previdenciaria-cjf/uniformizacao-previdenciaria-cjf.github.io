@@ -1,0 +1,926 @@
+{
+ "criterios": [
+  [
+   "Juizados e tribunal em conflito",
+   3,
+   "3 se decidem em sentidos opostos. 2 se um dos dois está dividido. 1 se o tribunal contraria a tese da TNU e os juizados da região ainda não foram pesquisados."
+  ],
+  [
+   "Tribunal dividido",
+   2,
+   "2 se turmas do mesmo tribunal decidem em sentidos diferentes."
+  ],
+  [
+   "Divergência com outra região",
+   1,
+   "1 se outro tribunal decide de modo diferente."
+  ],
+  [
+   "Espaço para o incidente",
+   2,
+   "2 se não há sinal de tribunal superior sobre o ponto. 1 se há risco de o STF ou o STJ absorver a questão. 0 se já existe tese e só o alcance é discutido."
+  ],
+  [
+   "Caminho livre na região",
+   1,
+   "1 se o tribunal ainda não recusou incidente sobre a mesma questão."
+  ],
+  [
+   "Questão atual",
+   1,
+   "1 se ela surge em períodos de trabalho recentes. 0 se trata só de períodos anteriores a 1998."
+  ]
+ ],
+ "regioes": {
+  "TRF1": {
+   "fila": [
+    {
+     "id": "hidrocarbonetos",
+     "c": [
+      2,
+      2,
+      1,
+      2,
+      1,
+      1
+     ],
+     "n": 9,
+     "nivel": "alta",
+     "medida": "IAC para compor as turmas. Depois, comparar o resultado com a posição dos juizados.",
+     "nota": "",
+     "sobe": 0
+    },
+    {
+     "id": "ppp-impugnado",
+     "c": [
+      2,
+      2,
+      1,
+      2,
+      1,
+      1
+     ],
+     "n": 9,
+     "nivel": "alta",
+     "medida": "IAC para compor as turmas do tribunal.",
+     "nota": "",
+     "sobe": 0
+    },
+    {
+     "id": "frentista",
+     "c": [
+      2,
+      2,
+      1,
+      1,
+      1,
+      0
+     ],
+     "n": 7,
+     "nivel": "alta",
+     "medida": "IAC para compor as turmas do tribunal.",
+     "nota": "O conflito localizado trata só de períodos até 28/04/1995. Os embargos no Tema 1.209 do STF podem mudar o quadro.",
+     "sobe": 0
+    },
+    {
+     "id": "ruido-norma",
+     "c": [
+      2,
+      0,
+      1,
+      2,
+      0,
+      1
+     ],
+     "n": 6,
+     "nivel": "media",
+     "medida": "Uniformizar primeiro os juizados, divididos sobre o ponto. Se persistir o conflito com o tribunal, propor IRDR.",
+     "nota": "Antes, ler por que o IRDR 44 não foi admitido.",
+     "sobe": 0
+    },
+    {
+     "id": "pcd-jef",
+     "c": [
+      3,
+      0,
+      0,
+      1,
+      1,
+      1
+     ],
+     "n": 6,
+     "nivel": "media",
+     "medida": "Acompanhar. O tribunal já corrige a divergência nos conflitos de competência. IRDR se a resistência dos juizados continuar.",
+     "nota": "A posição dos juizados vem de decisões do Distrito Federal de 2022 e 2024.",
+     "sobe": 0
+    },
+    {
+     "id": "tolueno",
+     "c": [
+      3,
+      0,
+      1,
+      2,
+      1,
+      1
+     ],
+     "n": 8,
+     "nivel": "alta",
+     "medida": "IRDR, com consulta prévia às Turmas Recursais e à TNU.",
+     "nota": "O tribunal contraria o Tema 382 da TNU, que os juizados da região aplicam.",
+     "sobe": 0
+    },
+    {
+     "id": "aeronauta",
+     "sobe": 0,
+     "c": [
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "n": 5,
+     "nivel": "media",
+     "medida": "IRDR, com consulta prévia às Turmas Recursais e à TNU.",
+     "nota": "O tribunal contraria o Tema 337 da TNU. Falta a posição dos juizados da região. O Tema 1.366 do STJ pode atingir a matéria."
+    }
+   ],
+   "curso": [
+    [
+     "coisa-julgada",
+     "IRDR 107, que aguarda admissão"
+    ],
+    [
+     "ppp-assinatura",
+     "IRDR 92, que aguarda admissão"
+    ]
+   ],
+   "outras": [
+    [
+     "pericia-jef"
+    ],
+    [
+     "engenheiro"
+    ],
+    [
+     "vigilante-intervalo"
+    ],
+    [
+     "ppp-responsavel"
+    ],
+    [
+     "vibracao"
+    ],
+    [
+     "bpc"
+    ],
+    [
+     "dano-moral"
+    ]
+   ],
+   "falta": [
+    [
+     "desistencia-pericia"
+    ]
+   ]
+  },
+  "TRF2": {
+   "fila": [
+    {
+     "id": "vibracao",
+     "c": [
+      3,
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "n": 7,
+     "nivel": "alta",
+     "medida": "IRDR, com consulta prévia às Turmas Recursais e à TNU.",
+     "nota": "O Tema 1.307 do STJ pode absorver parte dos casos.",
+     "sobe": 0
+    },
+    {
+     "id": "hidrocarbonetos",
+     "c": [
+      2,
+      2,
+      1,
+      2,
+      1,
+      1
+     ],
+     "n": 9,
+     "nivel": "alta",
+     "medida": "IAC para compor as turmas do tribunal.",
+     "nota": "A 1ª e a 2ª Turmas Especializadas decidiram em sentidos opostos em dezembro de 2026.",
+     "sobe": 0
+    },
+    {
+     "id": "ruido-norma",
+     "c": [
+      3,
+      0,
+      1,
+      2,
+      1,
+      1
+     ],
+     "n": 8,
+     "nivel": "alta",
+     "medida": "IRDR, com consulta prévia às Turmas Recursais e à TNU.",
+     "nota": "",
+     "sobe": 0
+    },
+    {
+     "id": "pericia-jef",
+     "c": [
+      2,
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "n": 6,
+     "nivel": "media",
+     "medida": "Acompanhar. Verificar se os juizados, hoje divididos, seguem a posição que a 2ª Turma Especializada adotou em junho de 2026.",
+     "nota": "Turmas do STJ já decidem pelo valor da causa.",
+     "sobe": 0
+    },
+    {
+     "id": "engenheiro",
+     "c": [
+      3,
+      0,
+      1,
+      2,
+      1,
+      0
+     ],
+     "n": 7,
+     "nivel": "alta",
+     "medida": "IRDR, com consulta prévia às Turmas Recursais e à TNU.",
+     "nota": "A questão alcança só períodos até 28/04/1995. A semelhança das funções pode ser vista como matéria de fato.",
+     "sobe": 0
+    },
+    {
+     "id": "aeronauta",
+     "c": [
+      3,
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "n": 7,
+     "nivel": "alta",
+     "medida": "IRDR, com consulta prévia às Turmas Recursais e à TNU.",
+     "nota": "O Tema 1.366 do STJ pode atingir a matéria.",
+     "sobe": 0
+    },
+    {
+     "id": "vigilante-intervalo",
+     "c": [
+      2,
+      2,
+      1,
+      0,
+      1,
+      0
+     ],
+     "n": 6,
+     "nivel": "media",
+     "medida": "Acompanhar os embargos no STF. Se o ponto não for resolvido, IAC para compor as turmas.",
+     "nota": "",
+     "sobe": 0
+    }
+   ],
+   "curso": [],
+   "outras": [
+    [
+     "dano-moral"
+    ],
+    [
+     "ppp-impugnado"
+    ],
+    [
+     "frentista"
+    ],
+    [
+     "ppp-responsavel"
+    ],
+    [
+     "tolueno"
+    ],
+    [
+     "bpc"
+    ],
+    [
+     "coisa-julgada"
+    ],
+    [
+     "ppp-assinatura"
+    ],
+    [
+     "pcd-jef"
+    ]
+   ],
+   "falta": []
+  },
+  "TRF3": {
+   "fila": [
+    {
+     "id": "hidrocarbonetos",
+     "c": [
+      3,
+      0,
+      1,
+      2,
+      1,
+      1
+     ],
+     "n": 8,
+     "nivel": "alta",
+     "medida": "IRDR, com consulta prévia às Turmas Recursais e à TNU.",
+     "nota": "",
+     "sobe": 0
+    },
+    {
+     "id": "ruido-norma",
+     "c": [
+      3,
+      0,
+      1,
+      2,
+      1,
+      1
+     ],
+     "n": 8,
+     "nivel": "alta",
+     "medida": "IRDR, com consulta prévia às Turmas Recursais e à TNU.",
+     "nota": "",
+     "sobe": 0
+    },
+    {
+     "id": "engenheiro",
+     "c": [
+      2,
+      2,
+      1,
+      2,
+      1,
+      0
+     ],
+     "n": 8,
+     "nivel": "alta",
+     "medida": "IAC para compor as turmas do tribunal.",
+     "nota": "A questão alcança só períodos até 28/04/1995.",
+     "sobe": 0
+    },
+    {
+     "id": "aeronauta",
+     "c": [
+      3,
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "n": 7,
+     "nivel": "alta",
+     "medida": "IRDR, com consulta prévia às Turmas Recursais e à TNU.",
+     "nota": "O Tema 1.366 do STJ pode atingir a matéria.",
+     "sobe": 0
+    },
+    {
+     "id": "tolueno",
+     "c": [
+      2,
+      2,
+      1,
+      2,
+      0,
+      1
+     ],
+     "n": 8,
+     "nivel": "alta",
+     "medida": "IAC para compor as turmas do tribunal.",
+     "nota": "O IRDR de 2024 foi recusado porque a apelação já tinha sido julgada, sem exame do mérito. Convém partir de apelação pendente.",
+     "sobe": 0
+    }
+   ],
+   "curso": [],
+   "outras": [
+    [
+     "pericia-jef"
+    ],
+    [
+     "dano-moral"
+    ],
+    [
+     "ppp-impugnado"
+    ],
+    [
+     "coisa-julgada"
+    ],
+    [
+     "frentista"
+    ],
+    [
+     "vigilante-intervalo"
+    ],
+    [
+     "ppp-responsavel"
+    ],
+    [
+     "vibracao"
+    ],
+    [
+     "ppp-assinatura"
+    ],
+    [
+     "pcd-jef"
+    ],
+    [
+     "bpc"
+    ]
+   ],
+   "falta": []
+  },
+  "TRF4": {
+   "fila": [
+    {
+     "id": "ppp-impugnado",
+     "c": [
+      2,
+      2,
+      1,
+      2,
+      1,
+      1
+     ],
+     "n": 9,
+     "nivel": "alta",
+     "medida": "IAC para compor as turmas do tribunal.",
+     "nota": "",
+     "sobe": 0
+    },
+    {
+     "id": "ppp-responsavel",
+     "c": [
+      2,
+      2,
+      1,
+      2,
+      1,
+      1
+     ],
+     "n": 9,
+     "nivel": "alta",
+     "medida": "IAC para compor as turmas do tribunal.",
+     "nota": "A 5ª Turma tem decisões nos dois sentidos. Convém confirmar a posição das demais.",
+     "sobe": 0
+    },
+    {
+     "id": "hidrocarbonetos",
+     "c": [
+      3,
+      0,
+      1,
+      2,
+      1,
+      1
+     ],
+     "n": 8,
+     "nivel": "alta",
+     "medida": "IRDR, com consulta prévia às Turmas Recursais e à TNU.",
+     "nota": "",
+     "sobe": 0
+    },
+    {
+     "id": "ruido-norma",
+     "c": [
+      3,
+      0,
+      1,
+      2,
+      1,
+      1
+     ],
+     "n": 8,
+     "nivel": "alta",
+     "medida": "IRDR, com consulta prévia às Turmas Recursais e à TNU.",
+     "nota": "",
+     "sobe": 0
+    },
+    {
+     "id": "coisa-julgada",
+     "c": [
+      2,
+      2,
+      1,
+      1,
+      1,
+      1
+     ],
+     "n": 8,
+     "nivel": "alta",
+     "medida": "IAC para compor as turmas do tribunal.",
+     "nota": "O tribunal pode entender que o Tema 629 do STJ já resolve.",
+     "sobe": 0
+    },
+    {
+     "id": "bpc",
+     "c": [
+      3,
+      0,
+      1,
+      0,
+      1,
+      1
+     ],
+     "n": 6,
+     "nivel": "media",
+     "medida": "Levar o ponto à TNU, para revisão do Tema 122, ou ao STJ.",
+     "nota": "",
+     "sobe": 0
+    },
+    {
+     "id": "frentista",
+     "c": [
+      3,
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "n": 7,
+     "nivel": "alta",
+     "medida": "IRDR, com consulta prévia às Turmas Recursais e à TNU.",
+     "nota": "Os embargos no Tema 1.209 do STF podem mudar o quadro.",
+     "sobe": 0
+    },
+    {
+     "id": "tolueno",
+     "c": [
+      3,
+      0,
+      1,
+      2,
+      1,
+      1
+     ],
+     "n": 8,
+     "nivel": "alta",
+     "medida": "IRDR, com consulta prévia às Turmas Recursais e à TNU.",
+     "nota": "",
+     "sobe": 0
+    },
+    {
+     "id": "aeronauta",
+     "c": [
+      3,
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "n": 7,
+     "nivel": "alta",
+     "medida": "IRDR, com consulta prévia às Turmas Recursais e à TNU.",
+     "nota": "O Tema 1.366 do STJ pode atingir a matéria.",
+     "sobe": 0
+    }
+   ],
+   "curso": [
+    [
+     "pericia-jef",
+     "IAC 15, já suscitado"
+    ],
+    [
+     "vibracao",
+     "IAC 5, sobrestado"
+    ]
+   ],
+   "outras": [
+    [
+     "dano-moral"
+    ],
+    [
+     "engenheiro"
+    ],
+    [
+     "vigilante-intervalo"
+    ],
+    [
+     "ppp-assinatura"
+    ],
+    [
+     "pcd-jef"
+    ]
+   ],
+   "falta": []
+  },
+  "TRF5": {
+   "fila": [
+    {
+     "id": "ruido-norma",
+     "c": [
+      2,
+      2,
+      1,
+      2,
+      1,
+      1
+     ],
+     "n": 9,
+     "nivel": "alta",
+     "medida": "IAC para compor as turmas do tribunal.",
+     "nota": "Boa parte da discussão está em norma técnica, o que dificulta o recurso ao STJ.",
+     "sobe": 0
+    },
+    {
+     "id": "coisa-julgada",
+     "c": [
+      2,
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "n": 6,
+     "nivel": "media",
+     "medida": "Uniformizar primeiro os juizados, na Turma Regional de Uniformização. Depois, avaliar o IRDR.",
+     "nota": "O tribunal pode entender que o Tema 629 do STJ já resolve.",
+     "sobe": 0
+    },
+    {
+     "id": "ppp-impugnado",
+     "c": [
+      2,
+      2,
+      1,
+      2,
+      1,
+      1
+     ],
+     "n": 9,
+     "nivel": "alta",
+     "medida": "IAC para compor as turmas do tribunal.",
+     "nota": "",
+     "sobe": 0
+    },
+    {
+     "id": "frentista",
+     "c": [
+      2,
+      2,
+      1,
+      1,
+      1,
+      0
+     ],
+     "n": 7,
+     "nivel": "alta",
+     "medida": "IAC para compor as turmas do tribunal.",
+     "nota": "Os embargos no Tema 1.209 do STF podem mudar o quadro.",
+     "sobe": 0
+    },
+    {
+     "id": "dano-moral",
+     "c": [
+      0,
+      2,
+      1,
+      1,
+      1,
+      1
+     ],
+     "n": 6,
+     "nivel": "media",
+     "medida": "IAC para compor as turmas do tribunal.",
+     "nota": "A 2ª Turma do STJ já admite a redução do valor, o que pode absorver a questão.",
+     "sobe": 0
+    },
+    {
+     "id": "tolueno",
+     "sobe": 0,
+     "c": [
+      3,
+      0,
+      1,
+      2,
+      1,
+      1
+     ],
+     "n": 8,
+     "nivel": "alta",
+     "medida": "IRDR, com consulta prévia às Turmas Recursais e à TNU.",
+     "nota": "O tribunal contraria o Tema 382 da TNU, que os juizados de Pernambuco aplicam."
+    },
+    {
+     "id": "aeronauta",
+     "sobe": 0,
+     "c": [
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "n": 5,
+     "nivel": "media",
+     "medida": "IRDR, com consulta prévia às Turmas Recursais e à TNU.",
+     "nota": "O tribunal contraria o Tema 337 da TNU. Falta a posição dos juizados da região. O Tema 1.366 do STJ pode atingir a matéria."
+    },
+    {
+     "id": "engenheiro",
+     "c": [
+      2,
+      0,
+      1,
+      2,
+      1,
+      0
+     ],
+     "n": 6,
+     "nivel": "media",
+     "medida": "Uniformizar primeiro os juizados, na Turma Regional de Uniformização. Depois, avaliar o IRDR.",
+     "nota": "A questão alcança só períodos até 28/04/1995.",
+     "sobe": 0
+    }
+   ],
+   "curso": [
+    [
+     "ppp-responsavel",
+     "IRDR 0004091-49.2026, que aguarda admissão"
+    ]
+   ],
+   "outras": [
+    [
+     "pericia-jef"
+    ],
+    [
+     "hidrocarbonetos"
+    ],
+    [
+     "vigilante-intervalo"
+    ],
+    [
+     "ppp-assinatura"
+    ],
+    [
+     "vibracao"
+    ],
+    [
+     "bpc"
+    ]
+   ],
+   "falta": [
+    [
+     "pcd-jef"
+    ]
+   ],
+   "obs": "O próprio TRF5 já tem IRDR suscitado, em março de 2026, sobre o PPP sem responsável técnico. A pesquisa de 21/12/2026 achou turmas do tribunal em sentidos opostos em três temas (PPP contestado, frentista e dano moral no valor da causa), que entram na fila. A admissão do IRDR já suscitado, com audiência pública, continua a ser candidata natural a um dos três temas do tribunal."
+  },
+  "TRF6": {
+   "fila": [
+    {
+     "id": "ruido-norma",
+     "c": [
+      3,
+      0,
+      1,
+      2,
+      0,
+      1
+     ],
+     "n": 7,
+     "nivel": "alta",
+     "medida": "IRDR só se houver divergência entre turmas do tribunal, com apelação pendente. Sem isso, envio de recurso especial representativo ao STJ (art. 1.036, § 1º, do CPC).",
+     "nota": "A 1ª Seção recusou, em agosto de 2026, IRDR fundado só na divergência com os juizados.",
+     "sobe": 0
+    },
+    {
+     "id": "tolueno",
+     "c": [
+      3,
+      0,
+      1,
+      2,
+      1,
+      1
+     ],
+     "n": 8,
+     "nivel": "alta",
+     "medida": "IRDR só se houver divergência entre turmas do tribunal, com apelação pendente. Sem isso, envio de recurso especial representativo ao STJ (art. 1.036, § 1º, do CPC).",
+     "nota": "A 1ª Seção recusou, em agosto de 2026, IRDR fundado só na divergência com os juizados.",
+     "sobe": 0
+    },
+    {
+     "id": "vibracao",
+     "c": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "n": 4,
+     "nivel": "baixa",
+     "medida": "Acompanhar. Tribunal e juizados já exigem a medição. O que os separa é o limite: 0,63 m/s² no acórdão do tribunal e 0,86 m/s² na TNU e nos juizados.",
+     "nota": "O Tema 1.307 do STJ pode absorver parte dos casos.",
+     "sobe": 0
+    },
+    {
+     "id": "vigilante-intervalo",
+     "c": [
+      3,
+      0,
+      1,
+      0,
+      1,
+      0
+     ],
+     "n": 5,
+     "nivel": "media",
+     "medida": "Acompanhar os embargos no STF. Depois, verificar se há divergência entre turmas do tribunal que permita o incidente.",
+     "nota": "O tribunal pode entender que o Tema 1.209 do STF já resolve o ponto. A questão alcança só o intervalo de 1995 a 1997.",
+     "sobe": 0
+    },
+    {
+     "id": "bpc",
+     "c": [
+      3,
+      0,
+      1,
+      0,
+      1,
+      1
+     ],
+     "n": 6,
+     "nivel": "media",
+     "medida": "Levar o ponto à TNU, para revisão do Tema 122, ou ao STJ.",
+     "nota": "O tribunal enuncia a presunção absoluta como premissa. Falta caso em que ela tenha prevalecido contra outras provas.",
+     "sobe": 0
+    }
+   ],
+   "curso": [
+    [
+     "hidrocarbonetos",
+     "IRDR 6007141-51.2026.4.06.0000, admitido em 13/10/2026"
+    ]
+   ],
+   "outras": [
+    [
+     "pericia-jef"
+    ],
+    [
+     "dano-moral"
+    ],
+    [
+     "ppp-impugnado"
+    ],
+    [
+     "coisa-julgada"
+    ],
+    [
+     "frentista"
+    ],
+    [
+     "engenheiro"
+    ],
+    [
+     "ppp-responsavel"
+    ],
+    [
+     "ppp-assinatura"
+    ],
+    [
+     "aeronauta"
+    ],
+    [
+     "pcd-jef"
+    ]
+   ],
+   "falta": [
+    [
+     "desistencia-pericia"
+    ]
+   ],
+   "obs": "O TRF6 já resolveu a perícia complexa no IRDR 1 e admitiu, em outubro de 2026, IRDR sobre hidrocarbonetos. Em agosto, recusou o do ruído, por entender que o IRDR não compõe divergência entre tribunal e juizados. Ruído e tolueno dependem, por isso, de divergência entre as próprias turmas ou de envio ao STJ."
+  }
+ }
+}
