@@ -483,7 +483,7 @@ details.faq{max-width:none}details.faq>p{margin-top:2px}
  
  .tx:not(ul):not(ol),.bloco>p:not([class]),#sintese p,.item>p,details.faq>p,#inicio .ln p{text-align:justify;hyphens:auto;-webkit-hyphens:auto;hyphenate-limit-chars:7 3 3}
 }
-@media(min-width:1100px),print{
+@media(min-width:1100px),(min-width:780px) and (max-width:960px),print{
  #sobre>.bloco,#observatorio>.bloco{display:grid;grid-template-columns:var(--col) minmax(0,1fr);border-top:2px solid var(--regua);padding-top:22px;max-width:906px}
  #sobre>.bloco>*,#observatorio>.bloco>*{grid-column:2;min-width:0}
  #sobre>.bloco>h2,#observatorio>.bloco>h2{grid-column:1;grid-row:span 5;font-size:24px;line-height:1.22;padding-right:28px;margin:0}
@@ -510,6 +510,8 @@ details.faq{max-width:none}details.faq>p{margin-top:2px}
 @media(max-width:700px){.topo .marca b{font-size:13.5px;line-height:1.2}.topo .marca span.cjf{font-size:12px}
  .tx,#sintese p,#sintese ol,.lst,.item>p,.item>ul,.item>ol,details.faq>p,#inicio .ln p,.caso>p:not([class]),.bloco>p:not([class]){font-size:17px!important;line-height:1.55!important}
  .mz tbody td{padding-top:7px;padding-bottom:7px;line-height:1.25}}
+@media(min-width:780px) and (max-width:960px){:root{--col:200px}}
+@media screen and (max-width:960px){body:not([data-p=inicio]) .naof{padding-left:18px;padding-right:18px;max-width:none}}
 </style>
 </head>
 <body>
