@@ -36,10 +36,10 @@ button{cursor:pointer}
 .lado{background:var(--marinho);color:#EAF2FA;padding:26px 18px 20px;position:sticky;top:0;height:100vh;overflow-y:auto;display:flex;flex-direction:column;gap:20px}
 .marca{display:flex;gap:12px;align-items:center;color:inherit;text-decoration:none}
 .marca img{width:60px;height:60px;border-radius:50%;background:#fff;flex:none}
-.marca b{font-family:var(--serif);font-size:15.5px;line-height:1.15;display:block;font-weight:650}
+.marca b{font-family:var(--serif);font-size:15px;line-height:1.15;display:block;font-weight:650}
 .marca span{font-size:14px;line-height:1.25;display:block;color:#B9D3EA;margin-top:3px}
-@media(max-width:700px){.marca{gap:8px}.marca img{width:42px;height:42px}.marca b{font-size:13.5px;line-height:1.2}.marca span:not(.cjf){display:none}.marca span.cjf{font-size:12px;white-space:nowrap}}
-@media(max-width:380px){.marca b{font-size:12.5px}}
+@media(max-width:700px){.marca{gap:8px}.marca img{width:42px;height:42px}.marca b{font-size:14px;line-height:1.2}.marca span:not(.cjf){display:none}.marca span.cjf{font-size:13px;white-space:nowrap}}
+@media(max-width:380px){.marca b{font-size:13px}}
 .marca span.cjf{color:#fff;font-weight:600;letter-spacing:.02em;margin-top:2px}
 .nav{display:flex;flex-direction:column;gap:2px}
 .nav details{border-top:1px solid rgba(255,255,255,.14);margin-top:4px;padding-top:4px}.nav details a{margin-left:12px}
@@ -50,21 +50,21 @@ button{cursor:pointer}
 .nav a[aria-current]{background:#fff;color:var(--marinho);font-weight:650}
 .nav a i{font-style:normal;font-size:14px;min-width:22px;text-align:center;border-radius:11px;background:#F0A63A;color:#2B1A00;padding:0 6px;font-weight:650}
 .nav a i[hidden]{display:none}
-.lado small{font-size:13.5px;color:#B9D3EA;line-height:1.4;margin-top:auto}
+.lado small{font-size:14px;color:#B9D3EA;line-height:1.4;margin-top:auto}
 .busca-bt{display:flex;align-items:center;gap:9px;width:100%;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);color:#fff;border-radius:8px;padding:9px 12px;text-align:left}
 .busca-bt:hover{background:rgba(255,255,255,.18)}
 .topo{display:none}
 main{padding:40px clamp(20px,4vw,60px) 60px;max-width:1160px;width:100%}
 .pg{display:none}.pg.on{display:block}
-.pg>p.abre2{font-size:19px;color:var(--cinza);max-width:66ch;margin-top:12px}
-.pg>h1+p,.pg>h2+p.abre{font-size:19px;color:var(--cinza);max-width:66ch;margin-top:10px}
+.pg>p.abre2{font-size:20px;color:var(--cinza);max-width:66ch;margin-top:12px}
+.pg>h1+p,.pg>h2+p.abre{font-size:20px;color:var(--cinza);max-width:66ch;margin-top:10px}
 .bloco{margin-top:44px}
 .bloco>h2{margin-bottom:8px}
 .bloco>p{max-width:70ch;color:var(--cinza)}
 
 /* faixa institucional */
 .faixa{display:flex;justify-content:space-between;align-items:center;gap:28px;background:#fff;border-bottom:1px solid var(--linha);padding:16px clamp(20px,4vw,60px)}
-.faixa p{font-size:17px;line-height:1.35;max-width:84ch}.faixa b{font-family:var(--serif);font-weight:650;display:block;font-size:19px;color:var(--marinho)}
+.faixa p{font-size:17px;line-height:1.35;max-width:84ch}.faixa b{font-family:var(--serif);font-weight:650;display:block;font-size:20px;color:var(--marinho)}
 .faixa img{width:205px;height:auto;flex:none}
 .naof{background:#EDF3F9;color:#3F5468;font-size:15px;line-height:1.35;padding:8px clamp(18px,4vw,60px);border-bottom:1px solid var(--linha)}
 
@@ -73,7 +73,7 @@ main{padding:40px clamp(20px,4vw,60px) 60px;max-width:1160px;width:100%}
 .via{display:grid;grid-template-columns:56px minmax(0,1fr);gap:18px;align-items:center;padding:16px 22px;border-top:1px solid var(--linha);text-decoration:none;color:var(--tinta)}
 .via:first-child{border-top:0}.via:hover{background:var(--claro)}
 .via strong{display:block;font-size:18px;color:var(--c)}
-.via small{display:block;font-size:15.5px;color:var(--cinza);line-height:1.4;margin-top:2px}
+.via small{display:block;font-size:15px;color:var(--cinza);line-height:1.4;margin-top:2px}
 .via .tot{font:650 34px/1 var(--serif);color:var(--c);text-align:right}
 .c-aberta{--c:var(--aberta);--f:var(--aberta-f)}.c-espera{--c:var(--espera);--f:var(--espera-f)}.c-tese{--c:var(--tese);--f:var(--tese-f)}.c-confirmar{--c:var(--confirmar);--f:var(--confirmar-f)}
 
@@ -89,7 +89,7 @@ main{padding:40px clamp(20px,4vw,60px) 60px;max-width:1160px;width:100%}
 .filtros label{font-size:15px;color:var(--cinza);display:flex;flex-direction:column;gap:4px}
 .filtros input,.filtros select{background:#fff;border:1px solid #9FB3C6;border-radius:8px;padding:8px 11px;min-height:42px;max-width:100%}
 .filtros .cresce{flex:1 1 220px}
-.conta{font-size:15.5px;color:var(--cinza);margin-bottom:10px}
+.conta{font-size:15px;color:var(--cinza);margin-bottom:10px}
 #pr-stj p{margin-top:10px}
 .roteiro{margin-top:22px;border:1px solid var(--linha);border-left:6px solid var(--azul);background:#fff;border-radius:0 10px 10px 0;padding:14px 18px;max-width:82ch}
 .roteiro h3{margin:0 0 6px;font-size:18px}
@@ -112,26 +112,26 @@ details.sx ol{padding-left:22px}
 #custo h2{margin-bottom:8px}
 #inicio h2+p.abre2{margin-top:8px}
 .selo.pd{background:#F3E8FA;color:#5B2A86;margin-left:8px}
-.selo{display:inline-block;background:var(--f);color:var(--c);font-size:14.5px;font-weight:650;border-radius:6px;padding:3px 9px;line-height:1.35}
+.selo{display:inline-block;background:var(--f);color:var(--c);font-size:15px;font-weight:650;border-radius:6px;padding:3px 9px;line-height:1.35}
 .meta{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin-top:10px;font-size:15px;color:var(--cinza)}
 .lev{border:1.5px solid var(--linha);background:#fff;border-radius:8px;padding:7px 12px;font-size:15px;white-space:nowrap;font-weight:600;color:var(--azul)}
 .lev:hover{border-color:var(--azul)}
-.falta{font-size:15.5px;color:var(--cinza);margin-top:8px}
+.falta{font-size:15px;color:var(--cinza);margin-top:8px}
 .et{width:19px;height:19px;border-radius:50%;border:2.5px solid var(--azul);display:inline-block;vertical-align:middle;background:#fff}
 .et.x1{background:var(--azul)}.et.x5{background:linear-gradient(90deg,var(--azul) 50%,#fff 50%)}.et.x0{border-color:#B4C3D1}
 #t-and td:not(:first-child),#t-and th:not(:first-child) span{text-align:center}.leg i.et{width:19px;height:19px;border-radius:50%;border:2.5px solid var(--azul);display:inline-block}.leg i.et.x0{border-color:#B4C3D1}.px{font-size:15px;color:var(--cinza)}
-#t-and th span{font-size:14.5px;line-height:1.25}#t-and td:first-child{min-width:270px}#t-and th:not(:first-child) span{padding:11px 6px}
+#t-and th span{font-size:15px;line-height:1.25}#t-and td:first-child{min-width:270px}#t-and th:not(:first-child) span{padding:11px 6px}
 .bars{margin-top:18px;background:var(--papel);border:1px solid var(--linha);border-radius:12px;padding:20px 22px}
 .bl{display:grid;grid-template-columns:minmax(150px,290px) minmax(0,1fr);gap:14px;align-items:center;padding:5px 0;font-size:16px;line-height:1.25}
 .bl div{display:flex;align-items:center;gap:9px}.bl u{height:16px;background:var(--azul);border-radius:0 4px 4px 0;min-width:2px}
 .bl:hover u{background:var(--marinho)}
 .frm{display:flex;flex-direction:column;gap:14px;background:var(--papel);border:1px solid var(--linha);border-radius:12px;padding:20px}
-.frm label{display:flex;flex-direction:column;gap:4px;font-weight:650;font-size:16px}.frm small{font-weight:400;color:var(--cinza);font-size:14.5px}
+.frm label{display:flex;flex-direction:column;gap:4px;font-weight:650;font-size:16px}.frm small{font-weight:400;color:var(--cinza);font-size:15px}
 .frm input,.frm select,.frm textarea{font:inherit;font-weight:400;background:#fff;border:1px solid #9FB3C6;border-radius:8px;padding:8px 11px;width:100%}
 .cel sup{font-size:10.5px;font-weight:600;margin-left:2px;opacity:.85}.cel.fora{opacity:.16}
 .ficha{display:grid;grid-template-columns:190px minmax(0,1fr);gap:10px 18px;margin:20px 0 0}
 .ficha dt{font-weight:650}.ficha dd{margin:0;max-width:70ch}
-.fontes{margin:18px 0 0;padding:0;list-style:none;font-size:15.5px;display:flex;flex-direction:column;gap:3px}
+.fontes{margin:18px 0 0;padding:0;list-style:none;font-size:15px;display:flex;flex-direction:column;gap:3px}
 .fontes li::before{content:"Fonte: ";color:var(--cinza)}
 
 /* índice e página da divergência */
@@ -139,60 +139,60 @@ details.sx ol{padding-left:22px}
 .nav .ng{margin:14px 0 2px;padding:12px 12px 2px;border-top:1px solid rgba(255,255,255,.16);font-size:14px;color:#B9D3EA}
 .ufs-l{display:inline-flex;flex-direction:column;gap:5px;font-size:15px;color:var(--cinza)}.ufs-l select{font:inherit;font-size:16px;color:var(--tinta);background:#fff;border:1px solid #9FB3C6;border-radius:8px;padding:8px 11px;min-height:44px;min-width:230px}#inicio [data-ufs]{margin-top:20px}
 details.placa{padding:0}details.placa>summary{cursor:pointer;list-style:none;padding:16px 52px 16px 22px;position:relative;border-radius:12px}details.placa>summary::-webkit-details-marker{display:none}details.placa>summary::after,.dob>summary::after{content:"";position:absolute;right:24px;top:24px;width:9px;height:9px;border-right:2px solid var(--azul);border-bottom:2px solid var(--azul);transform:rotate(45deg)}details.placa[open]>summary::after,.dob[open]>summary::after{transform:rotate(-135deg);margin-top:5px}details.placa>summary:hover h3{color:var(--azul)}details.placa>:not(summary){margin-left:22px;margin-right:22px}details.placa>.mz{margin-left:17px;width:calc(100% - 34px)}details.placa>.pe{padding-bottom:20px}details.placa .q{margin-top:0}
-.ass{margin:30px 0 0;font-size:19px;color:var(--azul)}#abertas .placa,#dv-l .placa{margin-top:10px}#abertas .placa h3,#dv-l .placa h3{font-size:18.5px;line-height:1.35;max-width:62ch;text-wrap:pretty}
+.ass{margin:30px 0 0;font-size:20px;color:var(--azul)}#abertas .placa,#dv-l .placa{margin-top:10px}#abertas .placa h3,#dv-l .placa h3{font-size:18px;line-height:1.35;max-width:62ch;text-wrap:pretty}
 .minha{display:flex;flex-wrap:wrap;gap:8px}.minha:empty{display:none}summary .minha{margin-top:10px}.mc{display:inline-flex;flex-wrap:wrap;gap:2px 8px;align-items:baseline;border:1px solid var(--linha);border-radius:7px;padding:4px 11px;font-size:15px;font-weight:600;color:var(--cinza)}.ent{background:#fff;border:1px solid var(--linha);border-radius:14px;padding:28px clamp(18px,3vw,34px) 26px}#inicio .ent h1{font-size:clamp(22px,2.1vw,28px);max-width:52ch;margin:0}.ent-f{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-start;margin-top:20px}.ent-f label{display:flex;flex-direction:column;gap:5px;font-size:15px;color:var(--cinza)}.ent-f .cresce{flex:1 1 320px}.ent-f input{font:inherit;font-size:18px;color:var(--tinta);border:2px solid var(--azul);border-radius:9px;padding:10px 14px;min-height:50px;width:100%;background:#fff}.ent-f .ufs-l select{min-height:50px}#inicio .ent [data-ufs]{margin:0}.ent-f .ufs-n{display:none}.ent .avu{margin-top:16px;max-width:none}.ent.busca .chs{display:none}.ent .chs{margin-top:14px}
 .er{list-style:none;margin:18px 0 0;padding:0;border-top:1px solid var(--linha)}.er a{display:block;padding:14px 4px;border-bottom:1px solid var(--linha);color:var(--tinta);text-decoration:none}.er a:hover b,.er a:focus b{color:var(--azul);text-decoration:underline}.er .minha{margin-top:8px}.er .rc{display:block;margin-top:4px}#eres .vazio{margin-top:16px}
 .mp{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px;max-width:330px}.mp button{font:inherit;font-size:15px;font-weight:650;aspect-ratio:1;border:0;border-radius:8px;color:#0A2A47;cursor:pointer;padding:0}.mp button.esc{color:#fff}.mp button.reg{box-shadow:0 0 0 2px #fff,0 0 0 4px #E39B2E}.mp button[aria-pressed=true]{box-shadow:0 0 0 2px #fff,0 0 0 5px #B45309}.mpw .falta{max-width:330px;margin-top:12px}.bl.meu span{font-weight:700;color:var(--azul)}
-.ac2{margin-top:16px}.ac2 button{font:inherit;font-size:15.5px;font-weight:600;background:#fff;color:var(--azul);border:1px solid #9FB3C6;border-radius:8px;padding:8px 15px;min-height:42px;cursor:pointer}.ac2 button:hover{border-color:var(--azul)}
-.mr{font-size:15px;color:var(--cinza);align-self:center}.rc{margin:8px 0 0;font-size:16.5px;max-width:68ch}.rcg{font-size:19px}.ufs-n{font-size:15px;color:var(--cinza);margin:8px 0 0;max-width:70ch;flex-basis:100%;order:9}.ufs-n:empty{display:none}.mc small{font-size:13.5px;font-weight:400}.mc.A{background:#E3EFF9;border-color:#9CC3E4;color:#0B4A80}.mc.B{background:#FBEBDD;border-color:#E8B48C;color:#8A3F0C}.mc.D{background:linear-gradient(115deg,#E3EFF9 50%,#FBEBDD 50%);border-color:#B9C6D2;color:var(--tinta)}.mc.P{border-style:dashed;font-weight:400}section>.minha{margin-top:14px}
+.ac2{margin-top:16px}.ac2 button{font:inherit;font-size:15px;font-weight:600;background:#fff;color:var(--azul);border:1px solid #9FB3C6;border-radius:8px;padding:8px 15px;min-height:42px;cursor:pointer}.ac2 button:hover{border-color:var(--azul)}
+.mr{font-size:15px;color:var(--cinza);align-self:center}.rc{margin:8px 0 0;font-size:17px;max-width:68ch}.rcg{font-size:20px}.ufs-n{font-size:15px;color:var(--cinza);margin:8px 0 0;max-width:70ch;flex-basis:100%;order:9}.ufs-n:empty{display:none}.mc small{font-size:14px;font-weight:400}.mc.A{background:#E3EFF9;border-color:#9CC3E4;color:#0B4A80}.mc.B{background:#FBEBDD;border-color:#E8B48C;color:#8A3F0C}.mc.D{background:linear-gradient(115deg,#E3EFF9 50%,#FBEBDD 50%);border-color:#B9C6D2;color:var(--tinta)}.mc.P{border-style:dashed;font-weight:400}section>.minha{margin-top:14px}
 .mz tr.meu th{box-shadow:inset 4px 0 0 var(--azul);padding-left:12px}.mz tr.meu td{border-width:2px;border-color:var(--azul)}
 .dob{border-top:1px solid var(--linha)}.dob:last-of-type{border-bottom:1px solid var(--linha)}.dob>summary{cursor:pointer;list-style:none;position:relative;padding:16px 48px 16px 0}.dob>summary::-webkit-details-marker{display:none}.dob>summary h3{font-size:20px;margin:0}.dob>summary:hover h3{color:var(--azul)}.dob[open]{padding-bottom:26px}.dob p.tx{margin-top:8px}
-#dv-f{display:block}.f1{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}.chs{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.chs button{font:inherit;font-size:15.5px;background:#fff;color:var(--azul);border:1px solid #9FB3C6;border-radius:8px;padding:8px 13px;min-height:42px;cursor:pointer}.chs button[aria-pressed=true]{background:var(--marinho);border-color:var(--marinho);color:#fff}.mf{margin-top:14px}.mf summary{cursor:pointer;font-weight:650;color:var(--azul)}.mf .f1{margin-top:12px}#lista-faq .f2{margin-top:44px}
-.placa h3{font-size:21px}.placa h3 a{color:inherit;text-decoration:none}.placa h3 a:hover{color:var(--azul);text-decoration:underline}
+#dv-f{display:block}.f1{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}.chs{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.chs button{font:inherit;font-size:15px;background:#fff;color:var(--azul);border:1px solid #9FB3C6;border-radius:8px;padding:8px 13px;min-height:42px;cursor:pointer}.chs button[aria-pressed=true]{background:var(--marinho);border-color:var(--marinho);color:#fff}.mf{margin-top:14px}.mf summary{cursor:pointer;font-weight:650;color:var(--azul)}.mf .f1{margin-top:12px}#lista-faq .f2{margin-top:44px}
+.placa h3{font-size:20px}.placa h3 a{color:inherit;text-decoration:none}.placa h3 a:hover{color:var(--azul);text-decoration:underline}
 .placa .q{margin-top:6px;color:var(--cinza);max-width:76ch}.placa .rs{margin-top:10px;max-width:78ch}
 .lds{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
 .ld{border-left:5px solid var(--p);background:var(--fundo);padding:11px 14px;border-radius:0 8px 8px 0}.ld>b{color:var(--p)}.ld p{margin-top:3px}
 .qs{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
 .qs li{background:#fff;border:1px solid var(--linha);border-radius:6px;padding:2px 9px;font-size:15px;line-height:1.45}.qs li.nada{border-style:dashed;color:var(--cinza)}
 .pe{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin-top:16px}.ler{font-weight:650}
-.gr{margin-top:38px;color:var(--c);font-size:25px}.gr span{font-weight:400}
+.gr{margin-top:38px;color:var(--c);font-size:24px}.gr span{font-weight:400}
 .volta{display:inline-block;margin-bottom:16px;font-weight:600}.volta::before{content:"← "}
-#tema h1{margin-top:12px;max-width:34ch;font-size:clamp(25px,2.7vw,34px);line-height:1.22}#tema .meta{margin-top:14px}.perg{font-size:21px;line-height:1.45;max-width:62ch;margin-top:14px}
+#tema h1{margin-top:12px;max-width:34ch;font-size:clamp(25px,2.7vw,34px);line-height:1.22}#tema .meta{margin-top:14px}.perg{font-size:20px;line-height:1.45;max-width:62ch;margin-top:14px}
 .tip{margin-top:18px}#sobre details.item{margin-top:18px;border:0}#sobre summary,.tip summary{cursor:pointer;font-weight:650;color:var(--azul)}
 #observatorio ul.tx{padding-left:20px}#observatorio ul.tx li{margin-top:6px}
 #observatorio .tx,#sobre .tx,#tema .tx{color:var(--tinta);max-width:70ch;margin-top:10px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-.mz{border-collapse:separate;border-spacing:5px;margin:14px 0 0 -5px;width:100%;max-width:820px;table-layout:fixed}.mz small{display:block;font-size:13.5px;font-weight:400;line-height:1.3}.mz td,.mz th{border:0}.mz th{background:none!important;font-size:15px;font-weight:600;color:var(--cinza);text-align:left;padding:2px 0}.mz thead th{vertical-align:bottom}.mz thead th:first-child{width:190px}.mz tbody th{color:var(--tinta);padding-right:8px}.mz tbody th small{color:var(--cinza)}.prat{margin-top:14px;max-width:74ch}.placa .q{font-size:15.5px}.tec{margin-top:14px}.tec summary{cursor:pointer;font-weight:650;color:var(--azul)}.tec>p{margin-top:12px;max-width:74ch}.nts{margin-top:16px}.nts a{display:inline-block;border-radius:7px;padding:2px 9px;margin:2px 4px 2px 0;font-weight:700;text-decoration:none;background:var(--f);color:var(--c)}
-.mz tbody td{height:38px;padding:6px 12px;vertical-align:middle;font-size:15.5px;line-height:1.25;font-weight:600;border-radius:7px;border:1px solid var(--linha);color:var(--cinza)}.mz tbody th{vertical-align:middle}.mz td.A{background:#E3EFF9;border-color:#9CC3E4;color:#0B4A80}.mz td.B{background:#FBEBDD;border-color:#E8B48C;color:#8A3F0C}.mz td.D{background:linear-gradient(115deg,#E3EFF9 50%,#FBEBDD 50%);border-color:#B9C6D2;color:var(--tinta)}.mz tbody td.P{border-style:dashed;font-weight:400}
+.mz{border-collapse:separate;border-spacing:5px;margin:14px 0 0 -5px;width:100%;max-width:820px;table-layout:fixed}.mz small{display:block;font-size:14px;font-weight:400;line-height:1.3}.mz td,.mz th{border:0}.mz th{background:none!important;font-size:15px;font-weight:600;color:var(--cinza);text-align:left;padding:2px 0}.mz thead th{vertical-align:bottom}.mz thead th:first-child{width:190px}.mz tbody th{color:var(--tinta);padding-right:8px}.mz tbody th small{color:var(--cinza)}.prat{margin-top:14px;max-width:74ch}.placa .q{font-size:15px}.tec{margin-top:14px}.tec summary{cursor:pointer;font-weight:650;color:var(--azul)}.tec>p{margin-top:12px;max-width:74ch}.nts{margin-top:16px}.nts a{display:inline-block;border-radius:7px;padding:2px 9px;margin:2px 4px 2px 0;font-weight:700;text-decoration:none;background:var(--f);color:var(--c)}
+.mz tbody td{height:38px;padding:6px 12px;vertical-align:middle;font-size:15px;line-height:1.25;font-weight:600;border-radius:7px;border:1px solid var(--linha);color:var(--cinza)}.mz tbody th{vertical-align:middle}.mz td.A{background:#E3EFF9;border-color:#9CC3E4;color:#0B4A80}.mz td.B{background:#FBEBDD;border-color:#E8B48C;color:#8A3F0C}.mz td.D{background:linear-gradient(115deg,#E3EFF9 50%,#FBEBDD 50%);border-color:#B9C6D2;color:var(--tinta)}.mz tbody td.P{border-style:dashed;font-weight:400}
 .ldo{display:block;margin-top:4px}.ldo .A{color:#0B4A80}.ldo .B{color:#8A3F0C}
 .rsm{display:grid;grid-template-columns:210px minmax(0,1fr);gap:8px 14px;margin:16px 0 0}.rsm dt{font-weight:650}.rsm dd{margin:0}
-.mz tbody td.nt{border:0;padding:0;text-align:center;background:none}.mz .nt a{display:inline-block;min-width:40px;border-radius:7px;padding:3px 8px;font-weight:700;text-decoration:none;background:var(--f);color:var(--c)}.ntx{font-size:15px;color:var(--cinza);margin-top:8px}.gv{font-weight:600;font-size:15.5px}.prd .sb dt,.prd .sb dd{font-weight:650}.prd dt{font-weight:400}.linha .lev{align-self:start}.linha .nota{margin:0 10px 0 0;display:inline-grid;width:40px;height:34px;font-size:20px;border-radius:8px;vertical-align:middle}
+.mz tbody td.nt{border:0;padding:0;text-align:center;background:none}.mz .nt a{display:inline-block;min-width:40px;border-radius:7px;padding:3px 8px;font-weight:700;text-decoration:none;background:var(--f);color:var(--c)}.ntx{font-size:15px;color:var(--cinza);margin-top:8px}.gv{font-weight:600;font-size:15px}.prd .sb dt,.prd .sb dd{font-weight:650}.prd dt{font-weight:400}.linha .lev{align-self:start}.linha .nota{margin:0 10px 0 0;display:inline-grid;width:40px;height:34px;font-size:20px;border-radius:8px;vertical-align:middle}
 .es{display:inline-block;border-radius:6px;padding:1px 9px;font:600 14.5px/1.5 var(--sans);border:1px solid var(--linha);white-space:nowrap}.es.s{background:#FCE9ED;border-color:#E7A9B6;color:#8E1B36}.es.n{background:#E6F3EC;border-color:#A5CFB8;color:#1D5B3A}.es.m{background:#FFF3D6;border-color:#E3C27A;color:#6B4700}.es.q{border-style:dashed;color:var(--cinza)}
-.t3{background:var(--papel);border:1px solid var(--linha);border-radius:12px;margin-top:16px}.t3i{padding:16px 20px;border-top:1px solid var(--linha)}.t3g{margin:0;padding:12px 20px 0;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;opacity:.7}.t3g+.t3i{border-top:0}.t3g:not(:first-child){border-top:1px solid var(--linha);padding-top:14px}.t3i:first-child{border-top:0}.t3i h3{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;font-size:19px}.t3i ul{margin:8px 0 0;padding-left:20px}.t3i li{margin-top:4px;max-width:72ch}.t3i p{margin-top:10px;max-width:74ch}.dn{font-weight:600;font-size:15.5px}
+.t3{background:var(--papel);border:1px solid var(--linha);border-radius:12px;margin-top:16px}.t3i{padding:16px 20px;border-top:1px solid var(--linha)}.t3g{margin:0;padding:12px 20px 0;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;opacity:.7}.t3g+.t3i{border-top:0}.t3g:not(:first-child){border-top:1px solid var(--linha);padding-top:14px}.t3i:first-child{border-top:0}.t3i h3{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;font-size:20px}.t3i ul{margin:8px 0 0;padding-left:20px}.t3i li{margin-top:4px;max-width:72ch}.t3i p{margin-top:10px;max-width:74ch}.dn{font-weight:600;font-size:15px}
 .caso{border:1px solid var(--linha);background:var(--papel);border-radius:12px;padding:18px 20px;margin-top:18px}.caso>p{margin-top:4px;max-width:74ch}
 .crs{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px;align-items:start}
 .cr{background:var(--papel);border:1px solid var(--linha);border-top:6px solid var(--p);border-radius:0 0 12px 12px;padding:18px 20px 22px}
-.cr h3{color:var(--p);font-size:22px}.cr h3+p{margin-top:6px}.cr h4{font:650 16px/1.3 var(--sans);margin:18px 0 0}
+.cr h3{color:var(--p);font-size:20px}.cr h3+p{margin-top:6px}.cr h4{font:650 16px/1.3 var(--sans);margin:18px 0 0}
 .cr blockquote{margin:8px 0 0;padding:12px 14px;background:var(--fundo);border-radius:8px;font-size:16px}
-.rz{margin-top:10px}.rz>b{font-size:15.5px}.rz .fd{margin-top:2px}.rz .fd li{margin-top:4px}.fl{display:block;font-size:15px;margin-top:2px}
+.rz{margin-top:10px}.rz>b{font-size:15px}.rz .fd{margin-top:2px}.rz .fd li{margin-top:4px}.fl{display:block;font-size:15px;margin-top:2px}
 .fd{margin:8px 0 0;padding-left:19px}.fd li{margin-top:8px}.fd a,.cr blockquote a{display:block;font-size:15px;margin-top:2px}
 .rgs{background:var(--papel);border:1px solid var(--linha);border-radius:12px;margin-top:16px}
 .rg{display:grid;grid-template-columns:78px minmax(0,1fr);gap:16px;padding:16px 20px;border-top:1px solid var(--linha)}.rg:first-child{border-top:0}
 .dc+.dc{margin-top:16px}.dc p{margin-top:6px;max-width:74ch}
 .pz{display:inline-block;border:1px solid var(--linha);border-radius:6px;padding:2px 10px;font-size:15px;font-weight:650}
 .pz.A{background:#E3EFF9;border-color:#9CC3E4;color:#0B4A80}.pz.B{background:#FBEBDD;border-color:#E8B48C;color:#8A3F0C}.pz.D{background:linear-gradient(115deg,#E3EFF9 50%,#FBEBDD 50%);border-color:#B9C6D2}.pz.P{border-style:dashed;color:var(--cinza)}
-.ets{list-style:none;margin:24px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:12px 24px}.ets li{display:flex;gap:9px;align-items:flex-start;line-height:1.25;font-size:16px}.ets small{display:block;color:var(--cinza);font-size:14.5px}.ets .et{flex:none;margin-top:1px}
+.ets{list-style:none;margin:24px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:12px 24px}.ets li{display:flex;gap:9px;align-items:flex-start;line-height:1.25;font-size:16px}.ets small{display:block;color:var(--cinza);font-size:15px}.ets .et{flex:none;margin-top:1px}
 .ff .fontes{margin-top:8px}.vz{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:30px}.vz a{border:1px solid var(--linha);background:var(--papel);border-radius:10px;padding:12px 16px;text-decoration:none;font-weight:600;line-height:1.3}.vz a:hover{border-color:var(--azul)}.vz small{display:block;font-weight:400;color:var(--cinza);font-size:15px}
 
 /* triagem */
 .passo{background:var(--papel);border:1px solid var(--linha);border-radius:14px;padding:26px;margin-top:24px;max-width:780px}
 .passo .cont{font-size:15px;color:var(--cinza)}
-.passo h2{font-size:25px;margin:6px 0 8px}
+.passo h2{font-size:24px;margin:6px 0 8px}
 .trilha{display:flex;gap:6px;margin-bottom:16px}.trilha i{height:6px;flex:1;border-radius:3px;background:var(--linha)}.trilha i.f{background:var(--azul)}
 .result{border-left:6px solid var(--c);background:var(--f);padding:18px 20px;border-radius:0 10px 10px 0;margin-top:6px}
 .result h2{color:var(--c)}
 .result ul{margin:12px 0 0;padding-left:20px}
-.resps{margin-top:18px;font-size:15.5px;color:var(--cinza)}
+.resps{margin-top:18px;font-size:15px;color:var(--cinza)}
 
 /* tabelas */
 .rol{overflow-x:auto;border:1px solid var(--linha);border-radius:12px;background:var(--papel);margin-top:16px}
@@ -207,29 +207,29 @@ td{padding:11px 13px;border-top:1px solid var(--linha);vertical-align:top}
 /* região */
 .n-alta{--c:var(--aberta);--f:var(--aberta-f)}.n-media{--c:var(--espera);--f:var(--espera-f)}.n-baixa{--c:var(--confirmar);--f:var(--confirmar-f)}
 .nota{display:grid;place-items:center;width:52px;height:52px;border-radius:12px;background:var(--f);color:var(--c);font:650 27px/1 var(--serif);flex:none}
-.nv{display:inline-block;background:var(--f);color:var(--c);font-size:14.5px;font-weight:650;border-radius:6px;padding:2px 9px;margin-right:6px}
+.nv{display:inline-block;background:var(--f);color:var(--c);font-size:15px;font-weight:650;border-radius:6px;padding:2px 9px;margin-right:6px}
 .prt{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:12px;margin-top:18px}
 .prl{display:flex;gap:14px;background:var(--papel);border:1px solid var(--linha);border-radius:12px;padding:15px 16px;text-decoration:none;color:var(--tinta);line-height:1.35}.prl:hover{border-color:var(--azul)}
 .pr3{background:var(--papel);border:1px solid var(--linha);border-radius:12px;padding:18px}.pr3 h3{margin:0 0 4px}.pr3 ol{list-style:none;margin:0;padding:0}.pr3 li{display:flex;gap:12px;padding:10px 0;border-top:1px solid var(--linha);line-height:1.35}.pr3 li:first-child{border-top:0}.pr3 small{display:block;font-size:15px;color:var(--cinza);margin-top:3px}.pr3 p{font-size:15px;line-height:1.45;margin-top:10px}
 .prl strong{display:block;font:650 17px/1.3 var(--serif)}.prl small{display:block;font-size:15px;color:var(--cinza);margin-top:5px}
 #pr-plano{scroll-margin-top:76px}
-#pr-reg .prr{font-size:19px;margin-top:20px;max-width:64ch}
+#pr-reg .prr{font-size:20px;margin-top:20px;max-width:64ch}
 .prf{list-style:none;padding:0;margin:22px 0 0}.prc{display:grid;grid-template-columns:52px minmax(0,1fr);gap:18px;padding:18px 0;border-top:1px solid var(--linha)}
-.prc h3{font-size:19px}.prc p{margin-top:6px;max-width:70ch;color:var(--cinza)}.prc .prm{color:var(--tinta)}
-.prc details{margin-top:8px}.prc summary{cursor:pointer;color:var(--azul);font-size:15.5px;min-height:28px}
-.prd{margin:8px 0 0;max-width:440px}.prd div{display:flex;justify-content:space-between;gap:16px;border-top:1px solid var(--linha);padding:6px 0;font-size:15.5px}.prd dt,.prd dd{margin:0}.prd dd{white-space:nowrap;font-weight:650}
+.prc h3{font-size:20px}.prc p{margin-top:6px;max-width:70ch;color:var(--cinza)}.prc .prm{color:var(--tinta)}
+.prc details{margin-top:8px}.prc summary{cursor:pointer;color:var(--azul);font-size:15px;min-height:28px}
+.prd{margin:8px 0 0;max-width:440px}.prd div{display:flex;justify-content:space-between;gap:16px;border-top:1px solid var(--linha);padding:6px 0;font-size:15px}.prd dt,.prd dd{margin:0}.prd dd{white-space:nowrap;font-weight:650}
 .prh{font-size:20px;margin-top:30px}.prs{color:var(--cinza);margin-top:4px;max-width:70ch}.prul{margin:10px 0 0;padding-left:20px}.prul li{margin:6px 0}.prul small{display:block;color:var(--cinza);font-size:15px}
 .prq th span{display:block;padding:10px 13px}.prq th[scope=row]{background:none;font-weight:400;padding:11px 13px;border-top:1px solid var(--linha);vertical-align:middle}
-.prq td{text-align:center;vertical-align:middle;min-width:92px}.prq td.q{background:var(--f)}.prq td.q a{color:var(--c);font:650 20px/1 var(--serif);text-decoration:none;display:block;padding:6px 0}.prq td.q0{font-size:14.5px;color:var(--cinza)}
+.prq td{text-align:center;vertical-align:middle;min-width:92px}.prq td.q{background:var(--f)}.prq td.q a{color:var(--c);font:650 20px/1 var(--serif);text-decoration:none;display:block;padding:6px 0}.prq td.q0{font-size:15px;color:var(--cinza)}
 .passos{margin:16px 0 0;padding-left:24px;max-width:70ch}.passos li{margin:9px 0;padding-left:4px}
 .abas{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
 .abas button{border:1.5px solid var(--linha);background:#fff;border-radius:8px;padding:8px 17px;font-weight:650}
 .abas button:hover{border-color:var(--azul)}
 .abas button[aria-selected=true]{background:var(--marinho);border-color:var(--marinho);color:#fff}
 .quem{background:var(--papel);border:1px solid var(--linha);border-radius:14px;padding:22px;margin-top:16px;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px}
-.quem h2{font-size:26px}.quem .ufs{color:var(--cinza);margin-top:2px}
+.quem h2{font-size:24px}.quem .ufs{color:var(--cinza);margin-top:2px}
 .placar{display:flex;flex-direction:column;gap:7px;align-self:center}
-.barra{display:grid;grid-template-columns:130px 1fr 26px;gap:10px;align-items:center;font-size:15.5px}
+.barra{display:grid;grid-template-columns:130px 1fr 26px;gap:10px;align-items:center;font-size:15px}
 .barra u{display:block;height:13px;border-radius:3px;background:var(--azul);min-width:3px}
 .linha{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 16px;padding:14px 0;border-top:1px solid var(--linha)}
 .linha:first-of-type{border-top:0}
@@ -239,11 +239,11 @@ td{padding:11px 13px;border-top:1px solid var(--linha);vertical-align:top}
 /* mapa 28 temas */
 .mapa{min-width:700px;display:grid;grid-template-columns:minmax(240px,1fr) repeat(6,62px);gap:4px;padding:14px;align-items:center}
 .mapa .cab{font-weight:650;text-align:center;font-size:15px}
-.mapa .nm{font-size:15.5px;line-height:1.3;padding-right:8px}
+.mapa .nm{font-size:15px;line-height:1.3;padding-right:8px}
 .cel{height:34px;border-radius:6px;border:1px solid transparent;font-size:15px;font-weight:650}
 .cel.Co{background:#CFE3F4;color:#0B3D6B}.cel.Di{background:#A8324A;color:#fff}.cel.In{background:#F7E4BC;color:#5E3D00}.cel.No{background:#fff;border-color:var(--linha);color:#7B8DA0}
 .cel[aria-pressed=true]{box-shadow:0 0 0 3px var(--tinta)}
-.leg{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:15.5px;margin-top:14px}
+.leg{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:15px;margin-top:14px}
 .leg span{display:flex;align-items:center;gap:7px}.leg i{width:26px;height:22px;border-radius:5px;border:1px solid transparent;font-style:normal;font-size:13px;display:grid;place-items:center;font-weight:650}
 .det{background:var(--papel);border:1px solid var(--linha);border-radius:12px;padding:20px;margin-top:14px}
 .det p{margin-top:8px;max-width:76ch}
@@ -257,13 +257,13 @@ td{padding:11px 13px;border-top:1px solid var(--linha);vertical-align:top}
 .esc input{width:19px;height:19px;margin:2px 0 0;accent-color:var(--azul)}
 .esc small{display:block;color:var(--cinza);font-size:15px}
 .folha{background:#fff;border:1px solid var(--linha);border-radius:4px;padding:30px 32px;box-shadow:0 12px 30px -22px rgba(16,38,59,.6)}
-.folha h2{font-size:23px}.folha h3{font-size:18px;margin-top:20px}
+.folha h2{font-size:24px}.folha h3{font-size:18px;margin-top:20px}
 .folha p{margin-top:6px}.folha .m{color:var(--cinza);font-size:16px}
 .vazio{color:var(--cinza);padding:14px 0}
 
 .item{padding:16px 0;border-top:1px solid var(--linha);max-width:80ch}
 .item:first-of-type{border-top:0}
-.item h3{font-size:19px}.item p{margin-top:5px}
+.item h3{font-size:20px}.item p{margin-top:5px}
 .item .ef{color:var(--cinza)}
 details.faq{border-top:1px solid var(--linha);max-width:80ch}
 details.faq summary{padding:15px 0;font-weight:650;font-size:18px;cursor:pointer}
@@ -271,7 +271,7 @@ details.faq p{padding:0 0 18px}
 .aviso{border:1px solid var(--linha);border-left:6px solid var(--azul);background:var(--papel);padding:16px 20px;border-radius:0 10px 10px 0;margin-top:22px;max-width:82ch}
 .destaque{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:center;margin-top:22px;background:var(--papel);border:1px solid var(--linha);border-radius:12px;padding:20px 22px}
 .destaque b{font:650 46px/1 var(--serif);color:var(--aberta)}
-.rodape{margin-top:60px;border-top:1px solid var(--linha);padding-top:18px;font-size:15.5px;color:var(--cinza);max-width:84ch}
+.rodape{margin-top:60px;border-top:1px solid var(--linha);padding-top:18px;font-size:15px;color:var(--cinza);max-width:84ch}
 
 /* busca */
 dialog{border:0;border-radius:14px;padding:0;width:min(680px,94vw);color:var(--tinta);box-shadow:0 30px 80px rgba(8,28,48,.45)}
@@ -287,11 +287,11 @@ dialog::backdrop{background:rgba(8,28,48,.55)}
 @media(max-width:960px){
  .moldura{display:block}
  .topo{display:flex;position:sticky;top:0;z-index:30;background:var(--marinho);color:#fff;padding:9px 14px;gap:10px;align-items:center}
- .topo .marca{flex:1;min-width:0}.topo .marca img{width:42px;height:42px}.topo .marca b{font-size:13.5px;line-height:1.2}
+ .topo .marca{flex:1;min-width:0}.topo .marca img{width:42px;height:42px}.topo .marca b{font-size:14px;line-height:1.2}
 .topo .marca div{min-width:0}
 .topo .marca span:not(.cjf){display:none}
-.topo .marca span.cjf{font-size:12px}
-@media(max-width:380px){.topo .marca b{font-size:12.5px}}.topo .marca span{font-size:13px}
+.topo .marca span.cjf{font-size:13px}
+@media(max-width:380px){.topo .marca b{font-size:13px}}.topo .marca span{font-size:13px}
  .topo button{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:8px;padding:8px 12px;min-height:42px}
  .lado{display:none;position:fixed;inset:62px 0 0;height:auto;z-index:29;padding-top:14px}.lado .busca-bt{display:none}
  .lado.on{display:flex}.lado>.marca{display:none}
@@ -300,10 +300,10 @@ dialog::backdrop{background:rgba(8,28,48,.55)}
 }
 @media(max-width:620px){
  .faixa{flex-direction:column-reverse;align-items:flex-start;gap:12px}.faixa img{width:180px}body:not([data-p=inicio]) .faixa{display:none}
- body{font-size:16.5px}
+ body{font-size:17px}
  .destaque{grid-template-columns:1fr;gap:8px}.rol table{min-width:760px}
- .mz{border-spacing:3px;margin-left:-3px}.mz tbody td{padding:5px 8px;font-size:14.5px}.mz .nt a{min-width:32px;padding:3px 2px}.mz{display:block;margin-left:0}.mz thead,.mz tbody{display:block}.mz tr{display:grid;grid-template-columns:1fr 1fr;gap:4px}.mz tbody tr{margin-top:12px}.mz thead th:first-child{display:none}.mz tbody th{grid-column:1/-1}.mz tbody th small{display:inline;margin-left:6px}.mz tbody td{display:flex;align-items:center}.rsm{grid-template-columns:minmax(0,1fr);gap:2px}.rsm dd{margin-bottom:10px}
- .lds,.crs,.vz{grid-template-columns:minmax(0,1fr)}.vz span{display:none}details.placa>summary{padding:15px 44px 15px 16px}details.placa>summary::after{right:18px;top:22px}details.placa>:not(summary),details.placa>.mz{margin-left:16px;margin-right:16px;width:auto}.ufs-l,.ufs-l select{width:100%}.cr{padding:16px}.rg{grid-template-columns:minmax(0,1fr);gap:8px;padding:16px}.perg{font-size:19px}
+ .mz{border-spacing:3px;margin-left:-3px}.mz tbody td{padding:5px 8px;font-size:15px}.mz .nt a{min-width:32px;padding:3px 2px}.mz{display:block;margin-left:0}.mz thead,.mz tbody{display:block}.mz tr{display:grid;grid-template-columns:1fr 1fr;gap:4px}.mz tbody tr{margin-top:12px}.mz thead th:first-child{display:none}.mz tbody th{grid-column:1/-1}.mz tbody th small{display:inline;margin-left:6px}.mz tbody td{display:flex;align-items:center}.rsm{grid-template-columns:minmax(0,1fr);gap:2px}.rsm dd{margin-bottom:10px}
+ .lds,.crs,.vz{grid-template-columns:minmax(0,1fr)}.vz span{display:none}details.placa>summary{padding:15px 44px 15px 16px}details.placa>summary::after{right:18px;top:22px}details.placa>:not(summary),details.placa>.mz{margin-left:16px;margin-right:16px;width:auto}.ufs-l,.ufs-l select{width:100%}.cr{padding:16px}.rg{grid-template-columns:minmax(0,1fr);gap:8px;padding:16px}.perg{font-size:20px}
  .ficha{grid-template-columns:1fr;gap:2px}.ficha dd{margin-bottom:12px}
 .lev{justify-self:start}
  .folha{padding:20px 18px}.passo{padding:20px 18px}
@@ -328,7 +328,7 @@ body[data-p=inicio] .faixa b{color:#fff;font-size:clamp(25px,2.7vw,35px);line-he
 body[data-p=inicio] .faixa .lema{margin-top:12px;font-size:clamp(16.5px,1.3vw,18px);line-height:1.45;color:#D3E3F1;max-width:44ch}
 body[data-p=inicio] .vias{display:block;position:absolute;right:0;top:0;height:100%;width:37%;fill:none;stroke-width:1.4;-webkit-mask-image:linear-gradient(90deg,transparent,#000 30%);mask-image:linear-gradient(90deg,transparent,#000 30%)}
 .vias path{stroke:#5E8DB8}.vias .j{stroke-dasharray:5 6;opacity:.75}.vias path{vector-effect:non-scaling-stroke}.vias .u{stroke:#F0C27A;stroke-width:3}.vias .no{stroke:#F0C27A;stroke-width:11;stroke-linecap:round}
-body[data-p=inicio] .naof{background:#082C4F;color:#C9DAEA;border:0;text-align:left;padding:0 clamp(20px,4vw,60px) 22px;max-width:none;font-size:15.5px}
+body[data-p=inicio] .naof{background:#082C4F;color:#C9DAEA;border:0;text-align:left;padding:0 clamp(20px,4vw,60px) 22px;max-width:none;font-size:15px}
 body[data-p=inicio] .naof::before{content:"";display:block;border-top:1px solid rgba(255,255,255,.16);margin-bottom:16px}
 #inicio>h1{font-size:clamp(27px,3.2vw,36px)}
 @media(max-width:960px){body[data-p=inicio] .faixa,body[data-p=inicio] .naof{padding-left:18px;padding-right:18px}}
@@ -354,20 +354,20 @@ body[data-p=inicio] .naof::before{content:"";display:block;border-top:1px solid 
 #inicio .idg>div:first-child{grid-column:1/-1}#inicio .idg p{margin:0}#inicio .idg .mpw .falta{margin-top:14px}#inicio .idg p+p{margin-top:14px}
 #ini-idjp .bl{grid-template-columns:200px minmax(0,1fr)}#ini-idjp .bl small{display:block;line-height:1.3}#custo .tec{margin-top:26px}#custo .tec dd p+p{margin-top:10px}#ini-idjp .falta:first-of-type{margin-top:16px;padding-top:14px;border-top:1px solid var(--linha)}
 @media(max-width:1180px) and (min-width:961px),(max-width:820px){#inicio .ln{grid-template-columns:minmax(0,1fr);row-gap:8px}#inicio .painel{row-gap:14px}#inicio .idg{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:760px){#inicio .sec,#inicio>.bloco{margin-top:38px;padding-top:24px}#inicio .roteiro{padding:18px}#inicio .roteiro ol{grid-template-columns:minmax(0,1fr)}#inicio .roteiro li,#inicio .roteiro li:first-child,#inicio .roteiro li:last-child{border:0;padding:0 0 0 38px;position:relative}#inicio .roteiro li+li{margin-top:16px}#inicio .roteiro li::before{position:absolute;left:0;top:0;font-size:25px}}
+@media(max-width:760px){#inicio .sec,#inicio>.bloco{margin-top:38px;padding-top:24px}#inicio .roteiro{padding:18px}#inicio .roteiro ol{grid-template-columns:minmax(0,1fr)}#inicio .roteiro li,#inicio .roteiro li:first-child,#inicio .roteiro li:last-child{border:0;padding:0 0 0 38px;position:relative}#inicio .roteiro li+li{margin-top:16px}#inicio .roteiro li::before{position:absolute;left:0;top:0;font-size:24px}}
 @media(max-width:480px){#ini-idjp .bl{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr)}}
 /* fontes, filtros ativos, matriz e busca */
-.pqn{text-decoration-style:dotted}.pq{display:inline-block;font-size:13.5px;color:var(--cinza);border:1px solid var(--linha);border-radius:5px;padding:0 6px;margin-left:4px;line-height:1.5}
-.dcf{font-size:15.5px;margin-top:8px;max-width:78ch;color:var(--cinza)}.dcf .pq{font-size:12.5px}.fd .ct,.cr blockquote .ct{display:block;font-size:15px;margin-top:2px}.fd .ct a,.cr blockquote .ct a{display:inline}
+.pqn{text-decoration-style:dotted}.pq{display:inline-block;font-size:14px;color:var(--cinza);border:1px solid var(--linha);border-radius:5px;padding:0 6px;margin-left:4px;line-height:1.5}
+.dcf{font-size:15px;margin-top:8px;max-width:78ch;color:var(--cinza)}.dcf .pq{font-size:13px}.fd .ct,.cr blockquote .ct{display:block;font-size:15px;margin-top:2px}.fd .ct a,.cr blockquote .ct a{display:inline}
 .ff h4{font:650 16px/1.3 var(--sans);margin:20px 0 0;color:var(--marinho)}.ff .fontes li::before{content:none}.ff .fontes li{margin-top:3px}
 .ativos{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 12px;font-size:15px;color:var(--cinza)}.ativos:empty{display:none}.ativos button{font:inherit;font-weight:600;background:var(--claro);border:1px solid #9CC3E4;color:#0B4A80;border-radius:8px;padding:6px 11px;min-height:38px}.ativos button i{font-style:normal;margin-left:4px}.ativos .lp{background:#fff;color:var(--azul)}.ativos button:hover{border-color:var(--azul)}
-tr.alvo td{background:#FFF3D6}tr.alvo td:first-child{box-shadow:inset 5px 0 0 #E39B2E}#t-inc tr:focus{outline:3px solid #F0A63A;outline-offset:-3px}.pn{display:block;font-size:13.5px;color:var(--cinza);white-space:nowrap}
+tr.alvo td{background:#FFF3D6}tr.alvo td:first-child{box-shadow:inset 5px 0 0 #E39B2E}#t-inc tr:focus{outline:3px solid #F0A63A;outline-offset:-3px}.pn{display:block;font-size:14px;color:var(--cinza);white-space:nowrap}
 .barra{grid-template-columns:158px 1fr 26px}
 .cel.No{color:var(--cinza)}.cel[aria-expanded=true]{box-shadow:0 0 0 3px var(--tinta)}.cel[hidden],.nm[hidden]{display:none}
 .gm{container-type:inline-size}.mapa .cab{position:sticky;top:0;z-index:2;background:var(--papel);padding:9px 0;box-shadow:0 1px 0 var(--linha)}.mapa .c0{text-align:left}.mapa .nm{position:sticky;left:0;background:var(--papel);z-index:1}
 .gm .det{grid-column:1/-1;margin:6px 0 14px;border:2px solid var(--azul);position:sticky;left:14px;width:calc(100cqw - 28px);max-width:none;scroll-margin:60px}.mapa .cel{scroll-margin:70px 0}
 @media(min-width:1101px){.gm{overflow:visible}}
-.res h3{font:650 15px/1.3 var(--sans);color:var(--cinza);margin:16px 12px 4px}.res .chs{margin:0 0 4px;gap:6px}.res .chs button{font-size:14.5px;padding:5px 10px;min-height:36px}.res .mais{font:inherit;font-weight:600;font-size:15px;color:var(--azul);background:none;border:0;padding:8px 12px}
+.res h3{font:650 15px/1.3 var(--sans);color:var(--cinza);margin:16px 12px 4px}.res .chs{margin:0 0 4px;gap:6px}.res .chs button{font-size:15px;padding:5px 10px;min-height:36px}.res .mais{font:inherit;font-weight:600;font-size:15px;color:var(--azul);background:none;border:0;padding:8px 12px}
 .erro{color:#8E1B36;font-weight:600;margin-top:12px}.erro:empty{display:none}.frm [aria-invalid=true]{border:2px solid #A8324A}#fpre{margin-top:20px}#fpre .bt{margin-top:10px}
 .dds .bt{font-size:16px}.dds span{margin-top:7px}.sop{display:none}
 @media(max-width:620px){.barra{grid-template-columns:140px 1fr 24px}.res{max-height:62vh}#t-cob{min-width:620px}}
@@ -379,7 +379,7 @@ tr.alvo td{background:#FFF3D6}tr.alvo td:first-child{box-shadow:inset 5px 0 0 #E
 .lado .marca,.lado .busca-bt,.lado small{margin-left:22px;margin-right:20px}
 .lado .marca{align-items:flex-start;flex-direction:column;gap:14px}
 .lado .marca img{width:54px;height:54px}
-.lado .marca b{font-size:16.5px;line-height:1.25;color:var(--marinho)}
+.lado .marca b{font-size:17px;line-height:1.25;color:var(--marinho)}
 .lado .marca span,.lado .marca span.cjf{color:var(--cinza);font-weight:400;letter-spacing:0;margin-top:6px}
 .lado .busca-bt{width:auto;background:#fff;border:1px solid #8FA3B6;border-radius:2px;color:var(--cinza)}.lado .busca-bt:hover{background:var(--suave);border-color:var(--marinho)}
 .lado .nav{gap:0}
@@ -391,7 +391,7 @@ tr.alvo td{background:#FFF3D6}tr.alvo td:first-child{box-shadow:inset 5px 0 0 #E
 
 body:not([data-p=inicio]) .faixa{background:var(--marinho);color:#D3E3F1;border:0;padding-top:14px;padding-bottom:14px}
 body:not([data-p=inicio]) .faixa b{color:#fff;font-size:18px}body:not([data-p=inicio]) .faixa .eixo{color:#F0C27A}
-body:not([data-p=inicio]) .faixa .lema{font-size:15.5px}
+body:not([data-p=inicio]) .faixa .lema{font-size:15px}
 body:not([data-p=inicio]) .naof{background:#fff}
 h1{font-size:clamp(28px,3.2vw,38px)}
 h2{font-size:clamp(23px,2.3vw,27px)}
@@ -442,17 +442,17 @@ details.placa>:not(summary){margin-left:0;margin-right:0}details.placa>.mz{margi
 .cf{display:grid;grid-template-columns:minmax(0,1fr) 34px minmax(0,1fr);align-items:stretch;margin-top:12px;max-width:860px}
 .cf>span{display:block;padding:9px 14px 10px;line-height:1.35;color:var(--tinta)}
 .cf .A{background:#D9E9F7;border-top:4px solid #0E62A8}.cf .B{background:#FCE3D0;border-top:4px solid #C2611F}
-.cf b{display:block;font-size:16.5px;font-weight:650}.cf .A b{color:#0A3F70}.cf .B b{color:#7A350A}
-.cf small{display:block;font-size:14.5px;color:#33475B;margin-top:3px}
+.cf b{display:block;font-size:17px;font-weight:650}.cf .A b{color:#0A3F70}.cf .B b{color:#7A350A}
+.cf small{display:block;font-size:15px;color:#33475B;margin-top:3px}
 .cf .x{display:grid;place-items:center;padding:0;font:650 24px/1 var(--serif)}
-.cf .dd{grid-column:1/-1;padding:7px 0 0;font-size:14.5px;color:var(--cinza)}
+.cf .dd{grid-column:1/-1;padding:7px 0 0;font-size:15px;color:var(--cinza)}
 .ex{margin-top:20px}.ex p{font-size:17px;line-height:1.4}.ex .cf{max-width:none}.ex .cf b{font:650 clamp(19px,1.9vw,23px)/1.25 var(--serif)}.ex .cf>.A,.ex .cf>.B{padding:14px 18px 15px}
 .ex .fim{margin-top:12px;font-size:16px}.ex+.ent-f{margin-top:26px;padding-top:22px;border-top:1px solid var(--linha)}
 #tm .cf{margin-top:14px}
 .mz tbody td.A,.mc.A,.pz.A{background:#D9E9F7!important;border-color:#9CC3E4!important;color:#0A3F70!important}
 .mz tbody td.B,.mc.B,.pz.B{background:#FCE3D0!important;border-color:#E8B48C!important;color:#7A350A!important}
 .mz tbody td.D,.mc.D,.pz.D{background:linear-gradient(90deg,#D9E9F7 50%,#FCE3D0 50%)!important;border-color:#B9C6D2!important;color:var(--tinta)!important}
-@media(max-width:560px){.cf{grid-template-columns:minmax(0,1fr) 22px minmax(0,1fr)}.cf>span{padding:8px 10px 9px}.cf b{font-size:15.5px}.cf .x{font-size:19px}.ex .cf b{font-size:18px}.ex .cf>.A,.ex .cf>.B{padding:10px 12px 12px}}
+@media(max-width:560px){.cf{grid-template-columns:minmax(0,1fr) 22px minmax(0,1fr)}.cf>span{padding:8px 10px 9px}.cf b{font-size:15px}.cf .x{font-size:20px}.ex .cf b{font-size:18px}.ex .cf>.A,.ex .cf>.B{padding:10px 12px 12px}}
 /* cores das duas respostas: azul-marinho e dourado, as mesmas da faixa do topo */
 :root{--pa:#0B3D6B;--pb:#8A5F00}
 .pz a{color:inherit}.ldo .A{color:#0B3D6B}.ldo .B{color:#8A5F00}
@@ -463,6 +463,53 @@ details.placa>:not(summary){margin-left:0;margin-right:0}details.placa>.mz{margi
 .mz tbody td.A,.mc.A,.pz.A{background:#0B3D6B!important;border-color:#0B3D6B!important;color:#fff!important;box-shadow:none!important}
 .mz tbody td.B,.mc.B,.pz.B{background:#F6E3B8!important;border-color:#D9A53A!important;color:#4A3300!important;box-shadow:none!important}
 .mz tbody td.D,.mc.D,.pz.D{background:linear-gradient(90deg,#DCE6F0 50%,#FAF0D9 50%)!important;border-color:#9FB0C0!important;color:#10263B!important}
+/* diagramação do texto: título na coluna esquerda, leitura na direita, uma só medida, cor e entrelinha */
+:root{--col:232px;--medida:674px}
+p,li,dd,td,small,blockquote{text-wrap:pretty}
+.t3g{text-transform:none;letter-spacing:0;font-size:15px;opacity:1;color:var(--cinza)}
+.pg>h1+p,.pg>p.abre2,.pg>h2+p.abre{font:400 20px/1.5 var(--serif);color:#33475B;margin-top:14px;max-width:62ch}
+.bloco>p{color:var(--tinta)}
+.tx,#sintese p,#sintese ol,.lst,.item>p,.item>ul,.item>ol,details.faq>p,#inicio .ln p,.caso>p:not([class]),.bloco>p:not([class]){font-family:var(--serif)!important;font-size:18px!important;line-height:1.6!important;color:var(--tinta)!important}
+#sobre .tx,#observatorio .tx,#tema .tx,.bloco>p:not([class]),.item>p,#inicio .ln p,#sintese p,#sintese ol,.lst,details.faq>p{max-width:var(--medida)}
+.item>.ef{color:#44586C!important;padding-left:16px;border-left:2px solid #D9A53A}
+#sintese li,.lst li,ul.tx li{margin:8px 0;padding-left:5px}#sintese li::marker,.lst li::marker,ul.tx li::marker{color:var(--marinho);font-weight:600}
+.enc th{padding:11px 13px}
+table:not(.mz) th:first-child:not(:has(button,span)),table:not(.mz) td:first-child,table:not(.mz) th:first-child :is(button,span){padding-left:0}
+.rol+h3{margin-top:44px}
+#sobre>.bloco,#observatorio>.bloco{margin-top:52px}
+.ficha dt{font:650 17px/1.45 var(--serif)}
+details.faq{max-width:none}details.faq>p{margin-top:2px}
+@media(min-width:761px){
+ 
+ .tx:not(ul):not(ol),.bloco>p:not([class]),#sintese p,.item>p,details.faq>p,#inicio .ln p{text-align:justify;hyphens:auto;-webkit-hyphens:auto;hyphenate-limit-chars:7 3 3}
+}
+@media(min-width:1100px),print{
+ #sobre>.bloco,#observatorio>.bloco{display:grid;grid-template-columns:var(--col) minmax(0,1fr);border-top:2px solid var(--regua);padding-top:22px;max-width:906px}
+ #sobre>.bloco>*,#observatorio>.bloco>*{grid-column:2;min-width:0}
+ #sobre>.bloco>h2,#observatorio>.bloco>h2{grid-column:1;grid-row:span 5;font-size:24px;line-height:1.22;padding-right:28px;margin:0}
+ #sobre>.bloco>h2+*,#observatorio>.bloco>h2+*{margin-top:0}
+ #sobre>.bloco>.rol,#sobre>.bloco>.ficha,#observatorio>.bloco>.ficha,#sobre>#sintese>h2{grid-column:1/-1}
+ #sobre>.bloco>.ficha,#observatorio>.bloco>.ficha,#sobre>.bloco>.rol{margin-top:18px}
+ #sobre>.bloco>h2:has(+.ficha),#observatorio>.bloco>h2:has(+.ficha){grid-column:1/-1;grid-row:auto}
+ #sobre>#sintese>h2{grid-row:auto;margin-bottom:18px}
+ #sobre>.bloco>h3{grid-column:1;grid-row:span 5;font-size:19px;line-height:1.3;margin:0;padding:18px 28px 0 0;border-top:1px solid var(--linha)}
+ #sobre #sintese>p+p,#sobre .tx+.tx,#observatorio .tx+.tx,.item>p+p{margin-top:12px}
+ #sobre>.bloco>:is(ol,ul)>li:first-child{margin-top:0}
+ #sobre>.bloco>h3+*{margin-top:0;padding-top:16px;border-top:1px solid var(--linha);max-width:none}
+ #sobre #sintese>*:has(+h3){margin-bottom:24px}
+ #sobre>.bloco>.rol+h3{margin-top:36px}#sobre>.bloco>.rol+h3+*{margin-top:36px}
+ .ficha{grid-template-columns:var(--col) minmax(0,1fr)!important;column-gap:0!important;row-gap:0!important}
+ .ficha dt,.ficha dd{border-top:1px solid var(--linha);padding:11px 0;margin:0;max-width:none}.ficha dt{padding-right:28px}
+ .item{max-width:906px;display:grid;grid-template-columns:var(--col) minmax(0,1fr);padding:20px 0}
+ .item>.selo{grid-column:1;grid-row:span 3;justify-self:start;align-self:start;margin-top:3px;margin-right:20px}.item>.selo+p{margin-top:0}
+ .item>*{grid-column:2;min-width:0;max-width:var(--medida)}.item>h3{grid-column:1;grid-row:span 9;padding-right:28px;font-size:19px;line-height:1.3}.item>h3+*{margin-top:0}
+ .item .ficha{grid-template-columns:200px minmax(0,1fr)!important}
+ #inicio .ln{grid-template-columns:var(--col) minmax(0,var(--medida));column-gap:0}#inicio .ln>:first-child{padding-right:28px}
+}
+.lado .marca b{font-size:16.5px}
+@media(max-width:700px){.topo .marca b{font-size:13.5px;line-height:1.2}.topo .marca span.cjf{font-size:12px}
+ .tx,#sintese p,#sintese ol,.lst,.item>p,.item>ul,.item>ol,details.faq>p,#inicio .ln p,.caso>p:not([class]),.bloco>p:not([class]){font-size:17px!important;line-height:1.55!important}
+ .mz tbody td{padding-top:7px;padding-bottom:7px;line-height:1.25}}
 </style>
 </head>
 <body>
@@ -494,28 +541,28 @@ details.placa>:not(summary){margin-left:0;margin-right:0}details.placa>.mz{margi
  <div class="sec ln painel"><h2>O que você encontra aqui</h2><div><p class="tx">Duas pessoas com o mesmo histórico de trabalho e os mesmos documentos podem receber respostas diferentes da Justiça. Isso pode depender da região do país e de a ação correr no Juizado ou na vara comum.</p><p class="tx">Este painel reúne as perguntas em que isso ainda acontece. Para cada uma, mostra o que se decide em cada região e o que pode ser feito para que a resposta seja uma só.</p><p class="tx">As informações são gerais e não substituem a orientação de um advogado ou da Defensoria Pública da União.</p></div></div>
  <div class="roteiro"><h3>Como usar o painel</h3><ol>
 <li><a href="#divergencias"><b>Procure a sua dúvida.</b> Cada pergunta traz a resposta do Juizado e a do tribunal, com os estados de cada região.</a></li>
-<li><a href="#impacto"><b>Veja onde as respostas mais variam.</b> Cada região tem uma nota de 0 a 10.</a></li>
+<li><a href="#impacto"><b>Veja onde as respostas mais variam.</b> Cada região tem uma nota de 0 a 10.</a></li>
 <li><a href="#prioridade"><b>Veja o que cada tribunal pode resolver.</b> A lista mostra as perguntas que ele pode levar a um julgamento válido para toda a sua região.</a></li></ol></div>
  <div class="bloco"><h2 id="ini-perg">As perguntas ainda sem resposta única</h2><p>São perguntas que a Justiça ainda responde de modos diferentes, sem palavra final do STF ou do STJ. Escolha o seu estado e toque em uma pergunta para ver a resposta em cada região.</p><details class="tres"><summary>Como ler os quadros</summary><dl class="ficha"><dt>Juizado</dt><dd>Julga as causas federais de até 60 salários mínimos, com procedimento mais simples.</dd><dt>Vara comum e tribunal</dt><dd>As demais causas começam na vara comum. O recurso vai para o Tribunal Regional Federal (TRF) da região.</dd><dt>Tempo especial</dt><dd>Trabalho com risco à saúde ou à integridade física. Pode permitir a aposentadoria mais cedo.</dd><dt>PPP</dt><dd>Formulário em que a empresa informa a que riscos o trabalhador ficou exposto. É a principal prova do tempo especial.</dd><dt>Cores</dt><dd>Cores iguais no mesmo quadro indicam a mesma resposta.</dd><dt>Decisões nos dois sentidos</dt><dd>O mesmo tribunal, ou os Juizados da mesma região, já decidiram das duas formas.</dd><dt>Em exame</dt><dd>Há decisões, mas ainda sem posição conclusiva.</dd><dt>Sem decisão localizada</dt><dd>A pesquisa não encontrou nenhuma decisão.</dd><dt>Não se aplica</dt><dd>Em regra, a pergunta não surge ali. A explicação está na página do tema.</dd><dt>Detalhes para quem atua na área</dt><dd>Traz a questão jurídica, os cinco tipos de divergência e a nota de prioridade. Três tipos ocorrem na mesma região: dentro do tribunal, dentro dos juizados e entre o tribunal e os juizados. Dois ocorrem entre regiões: entre tribunais e entre juizados. "Em parte" indica que os que têm posição firme concordam, mas algum outro tem decisões nos dois sentidos. "Falta pesquisar" indica que ainda não há dados suficientes.</dd></dl></details><div data-ufs></div><div id="abertas"></div></div>
-<div class="bloco sec" id="ini-idjp-b"><h2>Onde as respostas mais variam</h2><div class="idg"><div><p class="tx">Cada região tem uma nota de 0 a 10. Quanto maior a nota, mais as respostas variam dentro da região e em comparação com o resto do país.</p><p class="tx">A nota não diz se um tribunal decide bem ou mal. O nome técnico dela é Índice de Divergência Jurisprudencial Previdenciária (IDJP).</p><p class="tx"><a href="#impacto">Ver como a nota é calculada</a></p></div><div class="mpw"><div class="mp" id="mp" role="group" aria-label="Escolha o seu estado no mapa"></div><p class="falta">Toque no seu estado. Quanto mais escura a cor, maior a nota da região.</p></div><div id="ini-idjp"></div></div></div>
+<div class="bloco sec" id="ini-idjp-b"><h2>Onde as respostas mais variam</h2><div class="idg"><div><p class="tx">Cada região tem uma nota de 0 a 10. Quanto maior a nota, mais as respostas variam dentro da região e em comparação com o resto do país.</p><p class="tx">A nota não diz se um tribunal decide bem ou mal. O nome técnico dela é Índice de Divergência Jurisprudencial Previdenciária (IDJP).</p><p class="tx"><a href="#impacto">Ver como a nota é calculada</a></p></div><div class="mpw"><div class="mp" id="mp" role="group" aria-label="Escolha o seu estado no mapa"></div><p class="falta">Toque no seu estado. Quanto mais escura a cor, maior a nota da região.</p></div><div id="ini-idjp"></div></div></div>
  <div id="custo" class="sec"><h2>Quem perde quando as respostas são diferentes</h2><div class="linhas"><section class="ln"><h3>Quem pede o benefício</h3><p class="tx">O resultado pode depender da região ou do caminho que a ação seguiu, e não só do direito da pessoa. Pela Constituição, todos são iguais perante a lei. Casos iguais deveriam ter a mesma resposta.</p></section><section class="ln"><h3>O INSS</h3><p class="tx">O INSS atende o país inteiro. Em regra, não muda o seu modo de decidir por causa do entendimento de uma só região. Sem uma resposta nacional, o pedido pode continuar a ser negado, e a pessoa precisa ir à Justiça.</p></section><section class="ln"><h3>O dinheiro público</h3><p class="tx">Segundo a OAB, é na aposentadoria especial que as decisões mais variam e que estão os maiores valores. Sem resposta definitiva, não dá para calcular quanto o poder público terá de pagar.</p></section><section class="ln"><h3>A Justiça</h3><p class="tx">Respostas diferentes geram mais recursos e mais processos. Com uma resposta única, o advogado pode explicar ao cliente, antes da ação, o que esperar.</p></section></div><details class="tec"><summary>Fundamentos para quem atua na área</summary><dl class="ficha"><dt>O segurado</dt><dd>A divergência de entendimentos tem custo, e esse custo recai, antes de tudo, sobre o segurado. Quando a mesma questão de direito recebe respostas opostas conforme a ação tramite no Juizado ou na vara, ou numa região e não em outra, o resultado passa a depender do caminho processual, e não do direito aplicável. Duas pessoas com o mesmo histórico de trabalho e o mesmo documento podem, assim, obter respostas contrárias. Ficam comprometidos a igualdade perante a lei, prevista no art. 5º da Constituição, e o dever, imposto pelo art. 926 do CPC, de manter a jurisprudência estável, íntegra e coerente.</dd><dt>A Administração</dt><dd>O custo alcança, em seguida, a Administração. O INSS executa uma política pública de alcance nacional e, como registrou a AGU na 2ª reunião do eixo, não leva à via administrativa o entendimento de uma só região, salvo quando obrigado por ação civil pública; nesses casos, cumprir orientações regionais distintas exige tratamento individualizado. Sem tese nacional, por isso, o indeferimento administrativo se repete e devolve ao Judiciário a mesma controvérsia. O Comitê EFETIVA-PREV, criado em novembro de 2026 para levar ao INSS os entendimentos firmados na Justiça, depende da existência de entendimento consolidado.</dd><dt>As contas públicas</dt><dd>A divergência tem, além disso, repercussão fiscal. Na mesma reunião, a OAB observou que a aposentadoria especial concentra as maiores divergências e os maiores impactos financeiros, inclusive nos precatórios de valor mais alto. Enquanto a questão de direito não se resolve, o valor desse passivo não se pode estimar.</dd><dt>O sistema de justiça</dt><dd>No sistema de justiça, por fim, a divergência atua como incentivo à litigância. Estimula recursos, novas ações depois da improcedência e a escolha do foro mais favorável, que a competência delegada ainda permite. O Des. Federal Marcelo Albernaz advertiu, nesse sentido, que jurisprudências regionais diversas e estagnadas favorecem o uso alternativo de juízos concorrentes e até a litigância abusiva. A uniformização, ao contrário, oferece à advocacia parâmetros para orientar o cliente antes do processo.</dd><dt>O painel</dt><dd><p>Este painel consiste em um rol das questões previdenciárias que tribunais e juizados federais decidem de modos diferentes. Para cada questão, mostra a posição do tribunal e a dos juizados em cada uma das seis regiões, as decisões que a demonstram e o caminho possível para uniformizá-la. Foi preparado no Eixo 3 do Observatório para apoiar a escolha dos temas que cada tribunal poderá levar a IRDR ou IAC.</p><p>A mesma causa pode correr no Juizado ou na vara, e cada sistema segue seus próprios precedentes. Por isso a mesma pergunta pode receber respostas opostas.</p></dd></dl></details></div>
  <div class="bloco"><h2>Todas as perguntas, por situação</h2><p>Toque em uma linha para ver a lista.</p><div class="funil" id="funil"></div></div>
 </section>
 
-<section class="pg" id="impacto"><h1>Índice de Divergência Jurisprudencial Previdenciária (IDJP)</h1><p>Uma nota de 0 a 10 para cada região. Quanto maior, mais as respostas variam dentro da região e em comparação com o resto do país. A nota não diz se um tribunal decide bem ou mal.</p>
+<section class="pg" id="impacto"><h1>Índice de Divergência Jurisprudencial Previdenciária (IDJP)</h1><p>Uma nota de 0 a 10 para cada região. Quanto maior, mais as respostas variam dentro da região e em comparação com o resto do país. A nota não diz se um tribunal decide bem ou mal.</p>
 
 <div class="bloco">
 <div class="rol"><table id="t-ir"></table></div>
 
 <p class="tx" id="ir-nota"></p><details class="dob"><summary><h3>O que significa cada coluna</h3></summary><dl class="ficha"><dt>Temas pesquisados</dt><dd>Temas em que já se localizou como o tribunal da região decide.</dd><dt>Dentro do tribunal</dt><dd>Temas em que turmas do mesmo tribunal decidem em sentidos opostos.</dd><dt>Dentro dos juizados</dt><dd>Temas processuais em que Turmas Recursais da mesma região decidem em sentidos opostos.</dd><dt>Entre tribunal e juizados</dt><dd>Temas em que o tribunal decide de um jeito e as Turmas Recursais da região, de outro.</dd><dt>Entre tribunais</dt><dd>Temas em que o tribunal decide diferente da maioria dos outros tribunais.</dd><dt>Entre juizados</dt><dd>Temas processuais em que os juizados da região decidem diferente da maioria dos juizados das outras regiões.</dd><dt>Exposição à dupla via</dt><dd>De 0 a 1. Quanto mais perto de 1, mais as ações da região se dividem entre Juizado e vara.</dd><dt>IDJP</dt><dd>Índice com as duas correções. Entre parênteses, o valor sem correção.</dd></dl></details><details class="dob"><summary><h3>Como a nota é calculada</h3></summary><p class="tx">O IDJP mede quanto cada região diverge nas questões em que o tribunal já tem posição localizada. Em matéria processual, considera cinco dimensões: dentro do tribunal, dentro dos juizados, entre o tribunal e os juizados da região, entre tribunais de regiões diferentes e entre juizados de regiões diferentes. Em direito material, considera três, sem as duas que comparam juizados entre si, porque essas divergências já têm caminho próprio: a Turma Regional de Uniformização, na mesma região, e a TNU, entre regiões (art. 14, §§ 1º e 2º, da Lei 10.259/2001). A matéria processual não chega à TNU (Súmula 43). As divergências materiais entre juizados continuam nos quadros, com o caminho indicado.</p>
-<p class="tx">Cada dimensão vale um ponto por tema, ou meio ponto quando um dos lados está dividido. Vale também meio ponto quando as demais regiões se dividem ao meio e não há maioria com que comparar. Os pontos são divididos pelo número de dimensões aplicáveis ao tema: cinco, três ou, quando a questão não se decide nos juizados, duas. O índice é a média por tema, na escala de 0 a 10. Onde a posição dos juizados não foi localizada, a dimensão vale zero. Por isso, uma nota baixa pode refletir falta de pesquisa.</p>
+<p class="tx">Cada dimensão vale um ponto por tema, ou meio ponto quando um dos lados está dividido. Vale também meio ponto quando as demais regiões se dividem ao meio e não há maioria com que comparar. Os pontos são divididos pelo número de dimensões aplicáveis ao tema: cinco, três ou, quando a questão não se decide nos juizados, duas. O índice é a média por tema, na escala de 0 a 10. Onde a posição dos juizados não foi localizada, a dimensão vale zero. Por isso, uma nota baixa pode refletir falta de pesquisa.</p>
 <p class="tx"><b>Mudança de método em 28/12/2026.</b> Até então, todos os temas eram divididos por cinco dimensões. Também não se contava o empate entre as demais regiões. As notas subiram por causa da nova conta, e não porque a divergência aumentou. Os valores anteriores (TRF1 1,6; TRF2 1,7; TRF3 1,3; TRF4 2,3; TRF5 1,8; TRF6 1,6; nacional 1,7) não são comparáveis com os atuais.</p>
 <p class="tx">Duas correções aproximam o índice do efeito real. A primeira pondera a divergência entre tribunal e juizados pela exposição da região à dupla via: ela pesa mais onde as ações se repartem entre os dois sistemas e menos onde um deles concentra o acervo. O fator é 4p(1 − p), em que p é a parcela das ações de tempo especial que corre na vara, segundo o Painel da Judicialização Previdenciária. Vale 1 quando as ações se dividem ao meio. A segunda corrige a cobertura desigual da pesquisa: o índice de cada região é aproximado da média nacional na medida da incerteza, como se cada região tivesse três temas adicionais com o valor médio. Regiões com poucos temas pesquisados se movem mais.</p><p class="tx"><b>Para refazer a conta.</b> A planilha traz, em cada tema e região, os pontos de cada dimensão e o divisor. A nota da região é a média das contribuições, multiplicada por 10. A correção de cobertura é (n × nota + 3 × média) ÷ (n + 3), em que n é o número de temas pesquisados.</p><div class="acoes"><button type="button" class="bt" data-exp="idjp">Baixar o cálculo em planilha</button></div>
-</details><details class="dob"><summary><h3>Os três números do painel</h3></summary><dl class="ficha"><dt>Nota do tema</dt><dd>De 0 a 10. Ordena os temas dentro de um tribunal, somando a gravidade da divergência e a viabilidade do incidente. Aparece nos quadros e em Prioridade por TRF.</dd><dt>IDJP</dt><dd>De 0 a 10. Mostra quanto uma região diverge no conjunto dos temas pesquisados.</dd><dt>Dispersão</dt><dd>De 0 a 10. Mostra quão dividido está o país numa única questão, somando tribunais, juizados e TNU.</dd></dl></details></div>
+</details><details class="dob"><summary><h3>Os três números do painel</h3></summary><dl class="ficha"><dt>Nota do tema</dt><dd>De 0 a 10. Ordena os temas dentro de um tribunal, somando a gravidade da divergência e a viabilidade do incidente. Aparece nos quadros e em Prioridade por TRF.</dd><dt>IDJP</dt><dd>De 0 a 10. Mostra quanto uma região diverge no conjunto dos temas pesquisados.</dd><dt>Dispersão</dt><dd>De 0 a 10. Mostra quão dividido está o país numa única questão, somando tribunais, juizados e TNU.</dd></dl></details></div>
 <div class="bloco"><h2>IDJP nacional</h2><p class="tx" id="in-nac"></p></div>
 <div class="bloco"><h2>Quem pode resolver cada divergência</h2><dl class="ficha"><dt>Dentro do tribunal</dt><dd>IAC ou IRDR, conforme os requisitos de cada um (arts. 947 e 976 do CPC).</dd><dt>Entre tribunal e juizados</dt><dd>A tese fixada em IRDR ou IAC vincula também os juizados da região. O art. 985, I, do CPC os menciona expressamente no IRDR. No IAC, a vinculação decorre dos arts. 927, III, e 947, § 3º. Outra questão é saber se esse conflito basta para instaurar o incidente. A 1ª Seção do TRF6 entende que não: é preciso haver também divergência entre as turmas do tribunal e processo pendente.</dd><dt>Entre tribunais</dt><dd>STJ, por recurso especial, ou STF, se a questão for constitucional. A TNU não uniformiza os tribunais.</dd><dt>Entre juizados, em matéria processual</dt><dd>A TNU não conhece do pedido (Súmula 43). Resta o incidente em cada região e, a partir dele, o STJ.</dd></dl></div>
 
-<div class="bloco"><h2>Dispersão nacional por tema</h2><p class="tx">Mede, em cada questão, quanto as posições se repartem no país, somando tribunais, juizados e TNU. Usa o índice de diversidade de Simpson (Edward H. Simpson, Measurement of diversity, Nature, 1949), convertido para a escala de 0 a 10: zero quando todos decidem no mesmo sentido, dez quando se dividem ao meio. Só recebe índice a questão com pelo menos cinco posições localizadas.</p><p class="tx" id="in-media"></p><div id="in-barras"></div></div>
+<div class="bloco"><h2>Dispersão nacional por tema</h2><p class="tx">Mede, em cada questão, quanto as posições se repartem no país, somando tribunais, juizados e TNU. Usa o índice de diversidade de Simpson (Edward H. Simpson, Measurement of diversity, Nature, 1949), convertido para a escala de 0 a 10: zero quando todos decidem no mesmo sentido, dez quando se dividem ao meio. Só recebe índice a questão com pelo menos cinco posições localizadas.</p><p class="tx" id="in-media"></p><div id="in-barras"></div></div>
 <div class="bloco"><h2>Divergência entre a TNU e o STJ ou o STF</h2><p class="tx">Os índices acima comparam tribunais e juizados. Há uma terceira dimensão: a tese da TNU pode divergir da do STJ ou do STF. Nesses casos, cabe pedido de uniformização ao STJ quando a TNU contraria súmula ou jurisprudência dominante daquele tribunal (art. 14, § 4º, da Lei 10.259/2001). Nos cruzamentos localizados até agora, a divergência vertical tende a se resolver no tribunal superior. A divergência horizontal, entre regiões e dentro de cada região, é a que nenhum tribunal superior alcançou ainda.</p><div class="rol"><table id="t-vert"></table></div></div>
 <div class="aviso"><p>Os índices medem as posições localizadas na pesquisa, e não o número de processos em que cada questão aparece. Parte das divergências pode ser mais aparente que real, como observou o Juiz Federal Ivanir Ireno na 2ª reunião. Servem para comparar regiões e escolher onde olhar primeiro, e não como medida de qualidade dos tribunais.</p></div>
 </section>
@@ -553,7 +600,7 @@ details.placa>:not(summary){margin-left:0;margin-right:0}details.placa>.mz{margi
 <h3>O problema</h3><p>O mesmo segurado, com o mesmo documento, pode ter o tempo especial reconhecido ou negado conforme a ação corra no Juizado ou na vara, ou conforme a região. A diferença não vem da lei, mas da dupla via de uniformização: as Turmas Recursais seguem a TNU, e as turmas do tribunal seguem o próprio tribunal e o STJ. Quando as duas vias leem a mesma regra de modo diferente, o resultado depende do caminho, e não do direito.</p><p>O volume dá a medida do problema. A portaria do Observatório registra 4.508.390 processos previdenciários pendentes em abril de 2026, cerca de 77% na Justiça Federal.</p>
 <h3>As lacunas atuais</h3><p>Nenhum órgão une hoje as duas vias. A TNU uniformiza os Juizados, mas sua tese não está entre os precedentes obrigatórios do art. 927 do CPC. O STJ uniformiza a lei federal, mas não reexamina prova (Súmula 7) e, segundo a AGU, não aprecia critérios técnicos fixados em norma infralegal. A 1ª Seção do STJ não admite reclamação contra decisão de Juizado para aplicar precedente qualificado. E os tribunais têm usado pouco os incidentes: mais da metade dos IRDRs e IACs previdenciários reunidos neste painel não foi admitida.</p>
 <h3>A hipótese</h3><p>A hipótese do trabalho é que boa parte da divergência nasce da dupla via, e não da lei, e pode ser reduzida em duas etapas. Primeiro, dentro de cada região, por IRDR ou IAC, cuja tese vincula juizados e varas. O Regimento Interno da TNU já faz o pedido de uniformização ceder ao IRDR e ao IAC que irradiem efeitos sobre a região (art. 14, III, c, e IV, c). Depois, entre regiões, pelo recurso especial contra o acórdão do incidente, para que o STJ fixe a tese nacional e o INSS a internalize.</p><p>A hipótese tem um risco, apontado pela AGU na 2ª reunião: incidentes regionais que decidam em sentidos opostos podem aumentar a desigualdade entre regiões, se não chegarem ao STJ. Por isso o método prevê, desde o início, acórdãos preparados para o recurso especial.</p>
-<h3>O método</h3><ol><li>Mapear, em cada região, a posição do tribunal e a dos juizados sobre a mesma questão, com as decisões e o link de cada uma.</li><li>Classificar a divergência em cinco tipos. Na mesma região: dentro do tribunal, dentro dos juizados e entre o tribunal e os juizados. Entre regiões: entre tribunais e entre juizados.</li><li>Dar a cada tema uma nota de 0 a 10, que soma a gravidade da divergência e a viabilidade do incidente.</li><li>Afastar o que já tem tese ou está afetado no STF e no STJ.</li><li>Propor três temas a cada tribunal, que escolhe um, dois ou os três.</li><li>Instruir o incidente com audiência pública e acórdão preparado para o recurso especial.</li></ol>
+<h3>O método</h3><ol><li>Mapear, em cada região, a posição do tribunal e a dos juizados sobre a mesma questão, com as decisões e o link de cada uma.</li><li>Classificar a divergência em cinco tipos. Na mesma região: dentro do tribunal, dentro dos juizados e entre o tribunal e os juizados. Entre regiões: entre tribunais e entre juizados.</li><li>Dar a cada tema uma nota de 0 a 10, que soma a gravidade da divergência e a viabilidade do incidente.</li><li>Afastar o que já tem tese ou está afetado no STF e no STJ.</li><li>Propor três temas a cada tribunal, que escolhe um, dois ou os três.</li><li>Instruir o incidente com audiência pública e acórdão preparado para o recurso especial.</li></ol>
 <h3>O fundamento</h3><p>O dever de uniformizar está no art. 926 do CPC: a jurisprudência deve ser estável, íntegra e coerente. A integridade remete a Ronald Dworkin, em O império do direito (1986): casos iguais pedem a mesma resposta, porque o direito deve falar com uma só voz. A divergência que depende do caminho processual é o que Eduardo Cambi chamou de jurisprudência lotérica (Revista dos Tribunais, v. 786, 2001). Luiz Guilherme Marinoni, em Precedentes obrigatórios (2010), liga o respeito aos precedentes à igualdade e à segurança jurídica.</p><p>No direito previdenciário, essas ideias pesam mais, porque uma única autarquia aplica a mesma lei a milhões de pessoas e não consegue cumprir respostas diferentes em cada região.</p>
 <h3>Em que ponto está o trabalho</h3><p>O trabalho nasceu no grupo de trabalho interinstitucional da <a href="https://www.cjf.jus.br/publico/biblioteca/PCG_640-2025.pdf" target="_blank" rel="noopener">Portaria CJF 640</a>, de novembro de 2025, passou pela <a href="https://www.cjf.jus.br/publico/biblioteca/Rec_004-2026.pdf" target="_blank" rel="noopener">Recomendação CJF 4</a> e pela <a href="https://www.cjf.jus.br/cjf/wp-content/uploads/2026/11/Notatcnican.01.2026DuplaCompetnciaassinada.pdf" target="_blank" rel="noopener">Nota Técnica Conjunta 2</a>, de 2026, e ganhou lugar próprio no Observatório, instituído em setembro de 2026. Na 2ª reunião do eixo, em 15 de dezembro, o mapeamento deste painel foi apresentado e se decidiu começar pela uniformização regional.</p><p>Hoje o rol tem <b data-n="temas"></b> temas, dos quais <b data-n="mapa"></b> com a posição de tribunais e juizados mapeada. A próxima etapa é a escolha dos temas em fevereiro de 2027 e a conversa com as Seções dos seis tribunais.</p>
 <h3>O que fica fora</h3><p>A divisão da competência entre Juizados e varas, a parte mais polêmica, ficou para outro momento. Os critérios técnicos da via administrativa são discutidos em paralelo no Observatório. O painel não decide casos nem fala pelos tribunais: é material de estudo, que pode conter erros e está aberto a correções.</p>
@@ -599,7 +646,7 @@ details.placa>:not(summary){margin-left:0;margin-right:0}details.placa>.mz{margi
 
 <section class="pg" id="triagem"><a class="volta" href="#apoio">Material de apoio</a><h1>Cabe IRDR ou IAC?</h1><p>Seis perguntas, na ordem em que o tribunal costuma examiná-las. O resultado é orientação de estudo e não antecipa o juízo de admissibilidade.</p><div id="quiz"></div></section>
 
-<section class="pg" id="prioridade"><h1>Prioridade por TRF</h1><p>Cada região escolherá três temas para IAC ou IRDR. Esta página mostra os candidatos mais fortes. A nota vai de 0 a 10 e sai das decisões reunidas neste rol.</p>
+<section class="pg" id="prioridade"><h1>Prioridade por TRF</h1><p>Cada região escolherá três temas para IAC ou IRDR. Esta página mostra os candidatos mais fortes. A nota vai de 0 a 10 e sai das decisões reunidas neste rol.</p>
  <div class="bloco"><h2>Três candidatos por região</h2><p>São sugestões, pela ordem da nota. O caminho indicado, IAC ou IRDR, também é sugestão: nenhum desses candidatos tem incidente em curso na região sobre a mesma questão, segundo as listas dos tribunais. A escolha é de cada tribunal. <span id="pr-prov"></span></p><div id="pr-topo" class="prt"></div><div class="aviso" id="pr-stj"><h3>Como a questão chega ao STJ ou ao STF</h3><p><b>Depois do IRDR.</b> Do julgamento de mérito cabe recurso especial ou extraordinário, com efeito suspensivo e repercussão geral presumida. A tese que o tribunal superior fixar vale em todo o país (art. 987 do CPC). No IAC, cabe o recurso especial comum.</p><p><b>Sem incidente regional.</b> A Vice-Presidência de cada TRF pode escolher dois ou mais recursos especiais representativos da controvérsia e enviá-los ao STJ, com suspensão dos processos na região (art. 1.036, § 1º, do CPC). A via serve quando as turmas do STJ já decidem, mas não há repetitivo, como na competência do Juizado em caso com perícia complexa. Ela e o IRDR excluem um ao outro: em 2025, o TRF5 não conheceu de IRDR porque já tinha enviado recursos representativos da mesma questão, que se tornaram o Tema 1.308 do STJ.</p><p><b>Nos juizados.</b> Não há recurso especial. A divergência com o STJ sobe pelo pedido de uniformização à TNU e, dela, ao STJ (art. 14, § 4º, da Lei 10.259/2001).</p><p>Os temas que já dependem de julgamento no STJ ou no STF têm a marca roxa nas páginas das divergências.</p></div></div>
  <div class="bloco" id="pr-plano"><h2>Plano de cada região</h2><div class="abas" role="tablist" aria-label="Região" id="pr-abas"></div><div id="pr-reg"></div></div>
  <div class="bloco"><h2>As seis regiões em um quadro</h2><p>Só recebe nota o tema com conflito dentro da região, que é o que o próprio tribunal pode resolver.</p><div class="rol"><table id="pr-q" class="prq"></table></div><p class="falta">Incidente: já há IRDR ou IAC na região. Outras: a divergência é só com outros tribunais. Pesquisar: falta decisão conclusiva do tribunal.</p></div>
@@ -739,7 +786,7 @@ const pratica=t=>{const o=onde(t),q=TR.filter(x=>[...o.op,...o.jd.filter(y=>t.re
  if(q.length)f.push(`${na(q)}, ${f.length?'também pode mudar':'a resposta pode mudar'} entre o Juizado e o tribunal.`);
  if(dd.length)f.push(`${na(dd)}, há decisões nos dois sentidos, e o resultado pode depender de quem julga.`);
  return f.length?`<p class="prat"><b>Na prática:</b> ${f.join(' ')}</p>`:''};
-const notas=t=>{const l=TR.filter(x=>NT(t,x));return l.length?`<p class="nts"><b>Nota de prioridade, de 0 a 10:</b> ${l.map(x=>{const y=NT(t,x);return `<a class="n-${y.nivel}" href="#prioridade/${x}" title="${GV(y)}">${x}: ${NTs(t,x)}</a>`}).join(' ')}</p>${l.some(x=>t.juiz[x][0]==='P'&&!naoA(t.juiz[x]))?'<p class="ntx">O asterisco indica nota provisória, porque falta a posição dos juizados.</p>':''}`:''};
+const notas=t=>{const l=TR.filter(x=>NT(t,x));return l.length?`<p class="nts"><b>Nota de prioridade, de 0 a 10:</b> ${l.map(x=>{const y=NT(t,x);return `<a class="n-${y.nivel}" href="#prioridade/${x}" title="${GV(y)}">${x}: ${NTs(t,x)}</a>`}).join(' ')}</p>${l.some(x=>t.juiz[x][0]==='P'&&!naoA(t.juiz[x]))?'<p class="ntx">O asterisco indica nota provisória, porque falta a posição dos juizados.</p>':''}`:''};
 const cam=(t,v,n)=>t.eixo==='material'&&(v===1||v===.7)?` <span class="es">Caminho: ${n}</span>`:'';
 const lados=(t,a,b)=>`<span class="ldo"><b class="A">${e(t.nA)}:</b> ${a}</span><span class="ldo"><b class="B">${e(t.nB)}:</b> ${b}</span>`;
 const resumo=t=>{const o=onde(t),q=[...o.op,...o.jd.filter(x=>t.regioes[x][0]!=='P'),...o.pj];
